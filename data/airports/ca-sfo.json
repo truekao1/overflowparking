@@ -1,0 +1,539 @@
+{
+  "slug": "ca-sfo",
+  "city": "San Francisco",
+  "citySlug": "sfo",
+  "state": "CA",
+  "stateName": "California",
+  "airportCode": "SFO",
+  "airportName": "San Francisco International Airport",
+  "focus": "",
+  "lastUpdated": "2026-11-28",
+  "intro": "This page covers SFO’s official parking: Long-Term Parking ($27 max per 24 hours, AirTrain to the terminals), the International Garages A and G ($37), the Domestic Garage ($41), reservation-only ParkFAST ($70, 8-hour minimum), with rates copied from flysfo.com on November 28, 2026 (SFO says its rates include taxes and fees and that the lowest rates are only available by booking online). SFO also sells prepaid valet at the Grand Hyatt at SFO through the same booking system, but its info page prints no rate, so it is not listed as a lot here. Below the official lots are eight off-airport options that publish their own pages: five independent shuttle lots in Burlingame, Millbrae and South San Francisco (Anza Parking, Park SFO, Park 'N Fly by The Parking Spot, Quik Park SFO and Burlingame Airport Parking) plus three Burlingame hotels whose own pages describe park-and-fly or long-term parking packages. It is not every lot near the airport. Only Anza publishes 24-hour lot hours and a 24/7 shuttle; Park SFO runs its shuttle 24/7, while Quik Park and Burlingame Airport Parking cut back or stop after midnight. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://parking.flysfo.com/book/SFO/Parking",
+  "officialLots": [
+    {
+      "name": "Long-Term Parking (SFO)",
+      "category": "official",
+      "area": "Long-Term Parking Garage, just north of the terminals off Highway 101 and Highway 380",
+      "address": "794 South Airport Boulevard, San Francisco, CA 94128",
+      "access": "AirTrain Blue Line from the station on Level 5 of the Long-Term garage; the official page says AirTrain runs 24 hours a day with departures as frequent as every 4 minutes",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not garage operating hours. AirTrain service to the terminals runs 24 hours a day."
+      },
+      "driveUpDailyMax": "$27 max per 24 hours",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$4 per 30 minutes",
+      "rateNotes": "Official rate per stall as listed on 2026-11-28; the page says rates include all taxes and fees and are subject to change. It also says the lowest rates are only available through SFO’s online booking system, which allows changes or cancellation up to 2 hours before the booked entry time.",
+      "heightRestriction": "Garage 1: 6'10\" (82\"); Garage 2: 8'2\" (98\")",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.flysfo.com/book/SFO/Parking",
+      "visitNotes": "Over-height vehicles needing accessible parking should check in with the Long-Term parking attendant. The main parking page showed a live space count for this garage; we do not copy live availability.",
+      "sources": [
+        {
+          "label": "Official SFO Long-Term Parking page",
+          "url": "https://www.flysfo.com/passengers/parking/long-term"
+        },
+        {
+          "label": "Official Parking at SFO page",
+          "url": "https://www.flysfo.com/passengers/parking"
+        }
+      ],
+      "rateAsOf": "2026-11-28",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "International Garages A and G (hourly)",
+      "category": "official",
+      "area": "International Parking Garages A and G, beside the International Terminal",
+      "address": "",
+      "access": "Pedestrian walkways to the International Terminal; AirTrain stations in both garages serve Domestic Terminals 1, 2 and 3 (about a 10-minute ride, per SFO)",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not garage operating hours."
+      },
+      "driveUpDailyMax": "$37 max per 24 hours",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$4 per 30 minutes",
+      "rateNotes": "Official rate per stall as listed on 2026-11-28; includes all taxes and fees and subject to change. Online booking is offered for the garages.",
+      "heightRestriction": "8'2\" (98\")",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.flysfo.com/book/SFO/Parking",
+      "visitNotes": "",
+      "sources": [
+        {
+          "label": "Official SFO International/Hourly Parking page",
+          "url": "https://www.flysfo.com/passengers/parking/international-hourly"
+        },
+        {
+          "label": "Official Parking at SFO page (height limits)",
+          "url": "https://www.flysfo.com/passengers/parking"
+        }
+      ],
+      "rateAsOf": "2026-11-28",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Domestic Garage (hourly)",
+      "category": "official",
+      "area": "Domestic Garage, in the center of the terminal loop",
+      "access": "Walk from the garage to Domestic Terminals 1, 2 and 3; follow signs to the section closest to your airline",
+      "address": "",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not garage operating hours."
+      },
+      "driveUpDailyMax": "$41 max per 24 hours",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$4 per 30 minutes",
+      "rateNotes": "Official rate per stall as listed on 2026-11-28; includes all taxes and fees and subject to change.",
+      "heightRestriction": "6'6\" (78\")",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.flysfo.com/book/SFO/Parking",
+      "visitNotes": "From U.S. 101, take the SFO exit and follow signs to the Domestic Terminals Departures Level roadway, then the “hourly” parking signs.",
+      "sources": [
+        {
+          "label": "Official SFO Domestic/Hourly Parking page",
+          "url": "https://www.flysfo.com/passengers/parking/domestic-hourly"
+        },
+        {
+          "label": "Official Parking at SFO page (height limits)",
+          "url": "https://www.flysfo.com/passengers/parking"
+        }
+      ],
+      "rateAsOf": "2026-11-28",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "ParkFAST (Domestic Garage, reservation only)",
+      "category": "official",
+      "area": "Dedicated section of the Domestic Garage with its own entry, opposite Harvey Milk Terminal 1",
+      "address": "",
+      "access": "Walk from the Domestic Garage to the domestic terminals; QR-code entry and exit emailed after booking",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not garage operating hours."
+      },
+      "driveUpDailyMax": "",
+      "prebookRate": "$70 max per 24 hours (online booking only, 8-hour minimum stay)",
+      "hourlyOrIncrement": "$4 per 30 minutes",
+      "rateNotes": "Official rate per stall as listed on 2026-11-28; includes all taxes and fees and subject to change. Car wash can be added for a fee when booking.",
+      "heightRestriction": "6'6\"",
+      "reservationRequired": true,
+      "bookingUrl": "https://parking.flysfo.com/book/SFO/Parking",
+      "visitNotes": "Capacity is capped; the ParkFAST page says a maximum of 236 parkers at any time while the main parking page says 166, so treat the number as approximate.",
+      "sources": [
+        {
+          "label": "Official SFO ParkFAST page",
+          "url": "https://www.flysfo.com/passengers/parking/parkfast"
+        }
+      ],
+      "rateAsOf": "2026-11-28",
+      "lastChecked": "2026-11-28"
+    }
+  ],
+  "listings": [
+    {
+      "name": "Anza Parking",
+      "category": "offsite",
+      "area": "Airport Blvd along the Burlingame bayfront; the operator says under 8 minutes to the airport",
+      "address": "615 Airport Blvd, Burlingame, CA 94010",
+      "phone": "(650) 348-8800",
+      "website": "https://www.anzaparking.com/",
+      "bookingUrl": "https://www.anzaparking.com/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The home page says self park is available 24 hours a day, 7 days a week, and the FAQ says Anza Parking is open 24/7."
+      },
+      "shuttle": "Free shuttles depart every 10 minutes and pick up at SFO continuously 24/7, per the operator. Drivers pick you up and drop you off at your car and help with luggage. At the airport, shuttles stop once at each terminal on the Departures Level, center island, blue and white curb, at the “Off Airport Parking” sign; call 650-348-8800 for pickup.",
+      "offers": [
+        "Self park (keep your keys)",
+        "Valet park at no additional charge",
+        "24/7 shuttle with luggage help",
+        "Frequent parker loyalty program"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Rental-car parking, pickup and drop-off are not allowed at the lot; the page says violators are towed plus a $100 fee. The FAQ suggests allowing 20 minutes to reach your terminal.",
+      "feeNotes": "No dated daily rate is printed on the pages we checked; the home page offers a free quote form.",
+      "sources": [
+        {
+          "label": "Anza Parking home page",
+          "url": "https://www.anzaparking.com/"
+        },
+        {
+          "label": "Anza Parking FAQ",
+          "url": "https://www.anzaparking.com/faq/"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    },
+    {
+      "name": "Park SFO",
+      "category": "offsite",
+      "area": "N Access Rd in South San Francisco, just north of the airport",
+      "address": "195 N Access Rd, South San Francisco, CA 94080",
+      "phone": "650-871-5571",
+      "website": "https://www.parksfo.com/",
+      "bookingUrl": "https://www.parksfo.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The services page says shuttles run continuously, 24/7, 365 days a year; it does not separately state lot hours."
+      },
+      "shuttle": "Shuttles run continuously 24/7 and pick up and drop off on the Departures Level; wait on the middle island at the designated “Off Airport” pickup location at any terminal or call 650-871-5571. The home page says pickups every 5–7 minutes.",
+      "offers": [
+        "Indoor and outdoor self-park",
+        "Indoor valet",
+        "Car wash and detailing for indoor valet customers",
+        "Free EV charging with valet"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "The services page describes a 7-level parking garage. Six Level 2 (SAE J1772) chargers are available to valet customers; tell the attendant you need a charge.",
+      "feeNotes": "As listed on 2026-11-28: self-park indoor or outdoor $20.95/day plus tax; indoor valet $30.95/day plus tax; a daily rate is a 24-hour period; lost ticket $15.00; third-party pickup $30.00.",
+      "sources": [
+        {
+          "label": "Park SFO home page",
+          "url": "https://www.parksfo.com/"
+        },
+        {
+          "label": "Park SFO services and rates page",
+          "url": "https://www.parksfo.com/services/"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    },
+    {
+      "name": "Park 'N Fly by The Parking Spot (SFO)",
+      "category": "offsite",
+      "area": "Produce Ave in South San Francisco, off the Bayshore Freeway near the I-380 junction; the operator lists it as 2.1 miles to the airport",
+      "address": "160 Produce Ave, South San Francisco, CA 94080",
+      "phone": "650.877.8438",
+      "website": "https://www.theparkingspot.com/locations/san-francisco",
+      "bookingUrl": "https://www.theparkingspot.com/locations/san-francisco",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The location page does not publish lot hours."
+      },
+      "shuttle": "Shuttle picks you up at your vehicle (or meet at the shuttle pickup location) and drops you at your terminal; the operator’s app tracks shuttles. Late-night frequency is not published.",
+      "offers": [
+        "Uncovered self-park",
+        "QR-code entry",
+        "Shuttle pickup at your space",
+        "Spot Club loyalty (Park 'N Fly free days transfer)"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "The FAQ says this location offers self-parking only, no valet. Park 'N Fly has combined with The Parking Spot; existing Park 'N Fly reservations are honored.",
+      "feeNotes": "No dated rate published on the location page; check the reservation tool.",
+      "sources": [
+        {
+          "label": "Park 'N Fly by The Parking Spot San Francisco page",
+          "url": "https://www.theparkingspot.com/locations/san-francisco"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    },
+    {
+      "name": "Quik Park SFO",
+      "category": "offsite",
+      "area": "E Millbrae Ave in Millbrae, just south of the airport; the operator says 3 minutes to SFO",
+      "address": "401 East Millbrae Avenue, Millbrae, CA 94030",
+      "phone": "(650) 522-0124",
+      "website": "https://www.quikparksfo.com/",
+      "bookingUrl": "https://www.quikparksfo.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Lot hours are not published; the shuttle schedule runs 4am–midnight with on-call service midnight–4am."
+      },
+      "shuttle": "Published schedule: 4am–9am every 15 minutes; 9am–5pm every 20 minutes; 5pm–12am every 15 minutes; 12am–4am call (650) 692-3500 for shuttle inquiries.",
+      "offers": [
+        "Self-park",
+        "Reservation and drive-up rates"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "The home page says the landscaped lot is closer to the terminals than SFO’s own long-term parking.",
+      "feeNotes": "As listed on 2026-11-28: reservations $10.00 per 24-hour period plus tax (internet rate only); non-reservation $25.00 a day per 24-hour period plus tax. The page says prices can change without notice.",
+      "sources": [
+        {
+          "label": "Quik Park SFO rates page",
+          "url": "https://www.quikparksfo.com/rates"
+        },
+        {
+          "label": "Quik Park SFO home page",
+          "url": "https://www.quikparksfo.com/"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    },
+    {
+      "name": "Burlingame Airport Parking",
+      "category": "offsite",
+      "area": "Airport Blvd in Burlingame, next to the Hilton SF Airport hotel",
+      "address": "620 Airport Boulevard, Burlingame, CA 94010",
+      "phone": "+1 650-373-4097",
+      "website": "https://parkbap.com/",
+      "bookingUrl": "https://parkbap.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Lot hours are not published; the shuttle runs about 4:00 AM – 12:30 AM."
+      },
+      "shuttle": "Complimentary shuttle every 30 minutes from 4:00 AM to about 12:30 AM; no call needed. The last shuttle leaves the lot at about 12:30 AM and makes a final terminal loop around 12:40–12:50 AM. Live shuttle tracking on the website.",
+      "offers": [
+        "Self-park",
+        "Online reservations (3-day minimum)",
+        "Live shuttle tracking"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "The page says it is not currently accepting 1- or 2-day reservations; anything under 3 days is cancelled and refunded. No shuttle between about 12:50 AM and 4:00 AM, so red-eye arrivals should plan around that.",
+      "feeNotes": "No booking or cancellation fee with at least 24 hours’ notice, per the page. No dated daily rate is published.",
+      "sources": [
+        {
+          "label": "Burlingame Airport Parking home page",
+          "url": "https://parkbap.com/"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    },
+    {
+      "name": "Crowne Plaza San Francisco Airport (Park N’ Fly)",
+      "category": "hotel",
+      "area": "Airport Blvd on the Burlingame bayfront",
+      "address": "1177 Airport Boulevard, Burlingame, CA 94010",
+      "phone": "(650) 342-9200",
+      "website": "https://sfocp.com/",
+      "bookingUrl": "https://sfocp.com/comfortable-hotel-suites-near-san-francisco-airport/amenities/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary shuttle to SFO and BART “from early morning to late evening,” per the hotel; exact times are not published. Crowne Plaza Burlingame is on SFO’s hotel courtesy-shuttle list (center island on the Departures level at the domestic terminals; Arrivals level at the International Terminal).",
+      "offers": [
+        "Park N’ Fly packages",
+        "On-site parking with in-and-out privileges",
+        "Complimentary SFO shuttle"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "visitNotes": "The amenities page says the hotel has Park N’ Fly packages for those flying out of SFO; package terms are not detailed on that page.",
+      "feeNotes": "As listed on 2026-11-28 for overnight guests: on-site parking $2.00 per hour or $24.00 per day; oversized vehicles $75.00 per day. Package prices are not published.",
+      "sources": [
+        {
+          "label": "Crowne Plaza SFO amenities page",
+          "url": "https://sfocp.com/comfortable-hotel-suites-near-san-francisco-airport/amenities/"
+        },
+        {
+          "label": "SFO hotel shuttles page",
+          "url": "https://www.flysfo.com/passengers/transportation/hotel-shuttles"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    },
+    {
+      "name": "Holiday Inn Express San Francisco-Airport South (Park & Fly)",
+      "category": "hotel",
+      "area": "Bayshore Hwy in Burlingame",
+      "address": "1250 Bayshore Hwy, Burlingame, CA 94010",
+      "phone": "650-347-2831",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/burlingame/urlbh/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/burlingame/urlbh/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary airport shuttle from 5am to 12:40am, per the hotel page. Holiday Inn Express Burlingame is on SFO’s hotel courtesy-shuttle list.",
+      "offers": [
+        "Park & Fly package",
+        "Self-parking",
+        "Complimentary airport shuttle"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "visitNotes": "The hotel page invites guests leaving a car while they fly to book its Park & Fly package. Phone shown is from SFO’s hotel shuttle list.",
+      "feeNotes": "As listed on 2026-11-28: self-parking $30.00 per day. Package prices are not published.",
+      "sources": [
+        {
+          "label": "Holiday Inn Express SFO South hotel page",
+          "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/burlingame/urlbh/hoteldetail"
+        },
+        {
+          "label": "SFO hotel shuttles page",
+          "url": "https://www.flysfo.com/passengers/transportation/hotel-shuttles"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    },
+    {
+      "name": "Vagabond Inn Executive San Francisco Airport Bayfront (long-term parking packages)",
+      "category": "hotel",
+      "area": "Old Bayshore Hwy in Burlingame; the hotel says 1.5 miles from SFO",
+      "address": "1640 Old Bayshore Highway, Burlingame, CA 94010",
+      "phone": "650-692-4040",
+      "website": "https://www.vagabondinn.com/vagabond-inn-executive-san-francisco-airport-bayfront-sfo",
+      "bookingUrl": "https://www.vagabondinn.com/vagabond-inn-executive-san-francisco-airport-bayfront-sfo",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary airport shuttle that “operates on a limited schedule,” per the hotel; times are not published. The hotel is on SFO’s hotel courtesy-shuttle list.",
+      "offers": [
+        "Packages with long-term parking",
+        "Free parking during your stay",
+        "Complimentary airport shuttle (limited schedule)"
+      ],
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "visitNotes": "The hotel page advertises packages with long-term parking for extended trips; terms are on its specials page.",
+      "feeNotes": "Package prices are not published on the hotel page.",
+      "sources": [
+        {
+          "label": "Vagabond Inn Executive SFO hotel page",
+          "url": "https://www.vagabondinn.com/vagabond-inn-executive-san-francisco-airport-bayfront-sfo"
+        },
+        {
+          "label": "SFO hotel shuttles page",
+          "url": "https://www.flysfo.com/passengers/transportation/hotel-shuttles"
+        }
+      ],
+      "lastChecked": "2026-11-28",
+      "offersNotes": ""
+    }
+  ]
+}
