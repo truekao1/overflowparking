@@ -1,0 +1,563 @@
+{
+  "slug": "nj-ewr",
+  "city": "Newark",
+  "citySlug": "ewr",
+  "state": "NJ",
+  "stateName": "New Jersey",
+  "airportCode": "EWR",
+  "airportName": "Newark Liberty International Airport",
+  "focus": "",
+  "lastUpdated": "2026-11-29",
+  "intro": "This page covers EWR’s four official parking areas: Terminal A Short-Term ($65 max per 24 hours drive-up), Terminals B & C Short-Term ($70), the P4 Daily garage ($60, AirTrain to the terminals) and P6 Economy ($35 for the first 24 hours, free 24/7 shuttle), with drive-up and “as low as” prebook rates copied from the Port Authority’s EWR parking page on November 29, 2026. Below the official lots are eight off-airport options that publish their own pages: six independent lots in Newark (Newark Airport Long Term Parking, The Parking Spot Haynes, SNAP, Victoria Parking, Vista Parking and MAAS Parking) plus two hotels whose own pages describe park-and-fly offers. All but MAAS are on the airport’s list of authorized off-airport providers; we did not cover every operator on that list or every lot near the airport. SNAP, Victoria, Vista, MAAS and Newark Airport Long Term Parking say they are open 24/7. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://parking.newarkairport.com/book/EWR/Parking",
+  "officialLots": [
+    {
+      "name": "Terminal A Short-Term Parking",
+      "category": "official",
+      "area": "Short-term garage at Terminal A",
+      "address": "",
+      "access": "Walk to Terminal A; the official page calls it the closest and most convenient option if you’re using Terminal A",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not lot operating hours."
+      },
+      "driveUpDailyMax": "$65 max per 24 hours",
+      "prebookRate": "As low as $50 per day (prebook at least 3 hours ahead)",
+      "hourlyOrIncrement": "$5.25 first half hour; $10.50 each additional half hour or fraction (over three hours stay)",
+      "rateNotes": "Official drive-up and prebook rates as listed on 2026-11-29. The page says to book at least 3 hours in advance for the prebook rate and that booking saves money and guarantees a spot.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.newarkairport.com/book/EWR/Parking",
+      "visitNotes": "The official page lists 162 Level II EV charging ports on level 5 of the Terminal A Short-Term garage (ChargePoint and PowerFlex). Parking fees are charged separately when you leave.",
+      "sources": [
+        {
+          "label": "Official EWR Airport Parking page (Port Authority)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ],
+      "rateAsOf": "2026-11-29",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Terminals B & C Short-Term Parking",
+      "category": "official",
+      "area": "Short-term parking at Terminals B and C",
+      "address": "",
+      "access": "Walk to Terminals B and C; the official page calls it the closest and most convenient option for those terminals",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not lot operating hours."
+      },
+      "driveUpDailyMax": "$70 max per 24 hours",
+      "prebookRate": "As low as $50 per day (prebook at least 3 hours ahead)",
+      "hourlyOrIncrement": "$5.25 first half hour; $10.50 each additional half hour or fraction (over three hours stay)",
+      "rateNotes": "Official drive-up and prebook rates as listed on 2026-11-29. The page says to book at least 3 hours in advance for the prebook rate and that booking saves money and guarantees a spot.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.newarkairport.com/book/EWR/Parking",
+      "visitNotes": "",
+      "sources": [
+        {
+          "label": "Official EWR Airport Parking page (Port Authority)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ],
+      "rateAsOf": "2026-11-29",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "P4 Daily Parking (garage)",
+      "category": "official",
+      "area": "P4 Daily Parking Garage, central airport parking",
+      "address": "",
+      "access": "AirTrain to the terminals, per the official page",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not lot operating hours."
+      },
+      "driveUpDailyMax": "$60 max per 24 hours",
+      "prebookRate": "As low as $40 per day (prebook at least 3 hours ahead)",
+      "hourlyOrIncrement": "$4.25 first half hour; $8.50 each additional half hour or fraction (over three hours stay)",
+      "rateNotes": "Official drive-up and prebook rates as listed on 2026-11-29. The page says to book at least 3 hours in advance for the prebook rate and that booking saves money and guarantees a spot.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.newarkairport.com/book/EWR/Parking",
+      "visitNotes": "The official page lists 13 Level II EV charging ports (ChargePoint) in the P4 garage.",
+      "sources": [
+        {
+          "label": "Official EWR Airport Parking page (Port Authority)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ],
+      "rateAsOf": "2026-11-29",
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "P6 Economy Parking",
+      "category": "official",
+      "area": "P6 Economy Lot",
+      "address": "",
+      "access": "Free courtesy shuttle bus between P6 and Terminals A, B and C; the official page says it runs 24 hours, 7 days a week and arrives approximately every 10 minutes",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking page publishes rates and access details but not lot operating hours."
+      },
+      "driveUpDailyMax": "$35 for the first 24 hours",
+      "prebookRate": "As low as $30 per day (prebook at least 3 hours ahead)",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Official drive-up and prebook rates as listed on 2026-11-29. The page says to book at least 3 hours in advance for the prebook rate and that booking saves money and guarantees a spot.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.newarkairport.com/book/EWR/Parking",
+      "visitNotes": "Return pickup for the P6 shuttle, per the official page: Terminal A Level 1 (across two roadways), Terminal B Level 1 (across two roadways), Terminal C Level 1 (across one roadway). Follow the Parking P6 signs.",
+      "sources": [
+        {
+          "label": "Official EWR Airport Parking page (Port Authority)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ],
+      "rateAsOf": "2026-11-29",
+      "lastChecked": "2026-11-29"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "phone": "1-973-466-9100",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The home page describes a “24 Hour EWR Parking Lot” and says the lot is open 24/7/365."
+      },
+      "shuttle": "Shuttle service to the terminals; the operator describes a quick 2–3 minute ride. Terminal pickup details are on the operator’s site.",
+      "offers": [
+        "Self park",
+        "Shuttle to the terminals",
+        "EV charging stations"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The home page says the lot is fully fenced with more than 30 security cameras. It also says that until further notice it cannot park all full-size pickups, vans and SUVs; check before booking a large vehicle.",
+      "feeNotes": "The home page advertises savings off a “regular $16.50 rate” (as listed on 2026-11-29); the reservation rate is shown only in the booking tool.",
+      "lastChecked": "2026-11-29",
+      "name": "Newark Airport Long Term Parking",
+      "area": "Frelinghuysen Ave, Newark; the operator says a 2–3 minute shuttle ride to the terminals",
+      "address": "422 Frelinghuysen Ave., Newark, NJ 07114",
+      "website": "https://www.newarklongtermparking.com/",
+      "bookingUrl": "https://reservations.newarklongtermparking.com/",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": true,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Newark Airport Long Term Parking home page",
+          "url": "https://www.newarklongtermparking.com/"
+        },
+        {
+          "label": "Official EWR parking page (authorized off-airport list)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "973.621.2329",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The location page mentions 24/7 service and customer service but does not publish lot hours as such."
+      },
+      "shuttle": "Free shuttle to Newark Liberty, per the operator; the shuttle picks you up at your vehicle and staff help with luggage from your car to the shuttle.",
+      "offers": [
+        "Uncovered self park",
+        "Uncovered valet",
+        "Free shuttle with pickup at your car"
+      ],
+      "offersNotes": "",
+      "visitNotes": "Use the local lanes of US Hwy 1/9; the entrance is off the local artery near the intersection of Station Road. Entry is by scanning your reservation QR code. Reservations can be modified up to 1 hour before check-in.",
+      "feeNotes": "No daily rate is printed on the location page; prices appear only in the reservation tool.",
+      "lastChecked": "2026-11-29",
+      "name": "The Parking Spot Haynes",
+      "area": "Route 1 & 9 South near Haynes Ave and Station Road, Newark; the operator says 0.8 miles to the airport",
+      "address": "498-512 Route 1 & 9 South, Newark, NJ 07114",
+      "website": "https://www.theparkingspot.com/locations/newark",
+      "bookingUrl": "https://www.theparkingspot.com/locations/newark",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "The Parking Spot Newark (EWR) location page",
+          "url": "https://www.theparkingspot.com/locations/newark"
+        },
+        {
+          "label": "Official EWR parking page (authorized off-airport list)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "(973) 732-5856",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The FAQ says “We are always open, 24/7, 365 days a year.”"
+      },
+      "shuttle": "Free on-demand shuttle vans 24/7, per the operator. Return pickup per the FAQ: Terminal A Baggage Level Lane #18; Terminal B Parking Level, cross two streets to Lane #5; Terminal C Baggage Level center island Lane #1. Live shuttle tracking is offered.",
+      "offers": [
+        "Indoor valet parking (100% valet; no self-park)",
+        "Free 24/7 on-demand shuttle",
+        "Hand car washes available",
+        "Live shuttle tracker"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The operator describes the only indoor parking facility at EWR, a gated 230,000-square-foot structure with 24/7 CCTV. Reservations are not required, but the FAQ says the facility fills during peak travel season.",
+      "feeNotes": "No dated daily rate is printed on the pages we checked. The FAQ says the daily rate runs in 24-hour increments with a 2-hour grace period.",
+      "lastChecked": "2026-11-29",
+      "name": "SNAP (Secure Newark Airport Parking)",
+      "area": "Frelinghuysen Ave, Newark; the operator says about 2 miles, approximately 5 minutes from the airport",
+      "address": "98 Frelinghuysen Ave., Newark, NJ 07114",
+      "website": "https://snap-parking.com/",
+      "bookingUrl": "https://reservation.snap-parking.com/",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "SNAP home page",
+          "url": "https://snap-parking.com/"
+        },
+        {
+          "label": "SNAP FAQ",
+          "url": "https://snap-parking.com/faq/"
+        },
+        {
+          "label": "SNAP contact page",
+          "url": "https://snap-parking.com/contact-us/"
+        },
+        {
+          "label": "Official EWR parking page (authorized off-airport list)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "(973) 796-8922",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The FAQ says “We are open and running 24/7, 365 days a year.”"
+      },
+      "shuttle": "Free shuttle to every Newark Liberty terminal, per the operator. The FAQ says both that shuttles run on demand 24 hours a day and that they run 24/7 every 15 minutes. For pickup, call (973) 796-8922.",
+      "offers": [
+        "Free 24/7 shuttle",
+        "Automated self check-in and check-out for online bookings",
+        "Valet at no extra cost if the lot is full"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The home page says valet service is offered at no additional cost if the lot is full at the time. The FAQ says limited space due to construction means oversized vehicles pay extra.",
+      "feeNotes": "As listed on 2026-11-29 in the FAQ: trucks, vehicles with hitches, extra-large SUVs and other oversized vehicles pay an additional $5 a day. Billing is in 24-hour intervals.",
+      "lastChecked": "2026-11-29",
+      "name": "Victoria Parking",
+      "area": "Haynes Ave, Newark, near the airport",
+      "address": "146 Haynes Ave, Newark, NJ 07114",
+      "website": "https://www.victoriaairportparking.com/",
+      "bookingUrl": "https://www.victoriaairportparking.com/reservation/book/",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Victoria Parking home page",
+          "url": "https://www.victoriaairportparking.com/"
+        },
+        {
+          "label": "Victoria Parking FAQ",
+          "url": "https://www.victoriaairportparking.com/faq/"
+        },
+        {
+          "label": "Official EWR parking page (authorized off-airport list)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "1-973-465-9400",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The contact page says “Parking Lot Open 24 Hrs,” and the home page says the facility is open 24/7."
+      },
+      "shuttle": "Free on-demand shuttle vans to Newark Liberty only, per the FAQ (tips appreciated). After you claim your luggage, call the dispatcher at 973-465-9400. The FAQ says the ride is 5–10 minutes without traffic.",
+      "offers": [
+        "Outdoor valet parking (leave your car in the valet lane)",
+        "Free 24/7 shuttle with luggage help",
+        "Frequent Parker Program",
+        "Corporate parking packages"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The FAQ describes Vista as a 24/7 outdoor valet parking facility and recommends arriving 2.5 hours before your flight. Directions on the operator’s site use the Frontage Road exit from Routes 1 & 9 or Route 78.",
+      "feeNotes": "As listed on 2026-11-29 in the FAQ: $19.00 per day plus a $6.00 per-transaction online reservation fee; a $6.00 service charge plus 15% city tax is added at the lot unless otherwise noted. Billing is in 24-hour intervals with a 2-hour grace period.",
+      "lastChecked": "2026-11-29",
+      "name": "Vista Parking",
+      "area": "Frontage Rd off Routes 1 & 9, Newark; shares a driveway with the Howard Johnson hotel",
+      "address": "20 Frontage Rd, Newark, NJ 07114",
+      "website": "https://vistaparking.com/",
+      "bookingUrl": "https://vistaparking.com/reservation/",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Vista Parking contact page",
+          "url": "https://vistaparking.com/contact/"
+        },
+        {
+          "label": "Vista Parking FAQ",
+          "url": "https://vistaparking.com/about-us/faq/"
+        },
+        {
+          "label": "Vista Parking home page",
+          "url": "https://vistaparking.com/"
+        },
+        {
+          "label": "Official EWR parking page (authorized off-airport list)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "862-704-0770",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The FAQ says MAAS Parking is open 24/7 with staff on site around the clock."
+      },
+      "shuttle": "Free 24/7 shuttle to every EWR terminal, leaving every few minutes, per the operator; it drops you at your airline’s departure level. On return, call the dispatcher after baggage claim and your car is pulled into a “Ready Zone.”",
+      "offers": [
+        "Staffed check-in with claim ticket",
+        "Free 24/7 terminal shuttle",
+        "Free reservation and cancellation; pay at the lot",
+        "3-hour grace period when booked direct"
+      ],
+      "offersNotes": "",
+      "visitNotes": "A team member checks you in and hands you a claim ticket, per the operator. The lot is fenced with digital surveillance. MAAS is not on the airport’s authorized off-airport list.",
+      "feeNotes": "No dated daily rate is printed on the pages we checked. Fees are based on actual time parked, with a 3-hour grace period after each 24-hour day when booked directly.",
+      "lastChecked": "2026-11-29",
+      "name": "MAAS Parking",
+      "area": "Frelinghuysen Ave, Newark; the operator says about 0.8 miles from the terminals, around a 5-minute shuttle ride",
+      "address": "646-696 Frelinghuysen Ave, Newark, NJ 07114",
+      "website": "https://maasparking.com/",
+      "bookingUrl": "https://maasparking.com/",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "MAAS Parking home page",
+          "url": "https://maasparking.com/"
+        },
+        {
+          "label": "MAAS Parking FAQ",
+          "url": "https://maasparking.com/faq"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "phone": "+1 973-623-0006",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary shuttle to and from all EWR terminals, per the hotel.",
+      "offers": [
+        "Park Here, Fly There: one night plus 8 days of self-parking (including the first night)",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "",
+      "visitNotes": "Package parking is self-park only; nights beyond the package are charged standard hotel parking rates, per the package page. The hotel says it has no EV charging stations.",
+      "feeNotes": "As listed on 2026-11-29 on the hotel page: on-site parking $13.00 hourly and $39.00 daily. Package prices are not printed on the package page.",
+      "lastChecked": "2026-11-29",
+      "name": "Newark Liberty International Airport Marriott (Park Here, Fly There package)",
+      "area": "On airport grounds; the hotel lists EWR as 1.0 mile away",
+      "address": "1 Hotel Road, Newark, NJ 07114",
+      "website": "https://www.marriott.com/en-us/hotels/ewrap-newark-liberty-international-airport-marriott/overview/",
+      "bookingUrl": "https://www.marriott.com/en-us/hotels/ewrap-newark-liberty-international-airport-marriott/overview/park-here-fly-there/",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": true
+      },
+      "sources": [
+        {
+          "label": "Marriott Park Here, Fly There package page",
+          "url": "https://www.marriott.com/en-us/hotels/ewrap-newark-liberty-international-airport-marriott/overview/park-here-fly-there/"
+        },
+        {
+          "label": "Newark Liberty International Airport Marriott overview",
+          "url": "https://www.marriott.com/en-us/hotels/ewrap-newark-liberty-international-airport-marriott/overview/"
+        },
+        {
+          "label": "Official EWR parking page (authorized off-airport list)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "phone": "+1 908-351-3900",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Free airport shuttle that runs 24/7, picking up at Station P3, per the hotel page.",
+      "offers": [
+        "Park, Stay & Go offer listed on the hotel’s offers page",
+        "Covered, secured self-parking",
+        "Free 24/7 airport shuttle"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The hotel’s offers page lists “Park, Stay, & Go” (parking plus shuttle service) but its text says the offer is available at participating hotels, so confirm when booking. It also lists a Park & Stay offer. The hotel says valet parking and EV charging are not available.",
+      "feeNotes": "As listed on 2026-11-29 on the hotel page: on-site self-parking $28.00 per day plus tax.",
+      "lastChecked": "2026-11-29",
+      "name": "Hilton Newark Airport (Park, Stay & Go offer)",
+      "area": "Spring Street, Elizabeth; the hotel lists Newark airport as 1 mile away",
+      "address": "1170 Spring Street, Elizabeth, NJ 07201",
+      "website": "https://www.hilton.com/en/hotels/ewrahhh-hilton-newark-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/ewrahhh-hilton-newark-airport/offers/",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Hilton Newark Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/ewrahhh-hilton-newark-airport/offers/"
+        },
+        {
+          "label": "Hilton Newark Airport hotel page",
+          "url": "https://www.hilton.com/en/hotels/ewrahhh-hilton-newark-airport/"
+        },
+        {
+          "label": "Official EWR parking page (authorized off-airport list)",
+          "url": "https://www.newarkairport.com/transportation/airport-parking"
+        }
+      ]
+    }
+  ]
+}
