@@ -1,0 +1,624 @@
+{
+  "slug": "tx-iah",
+  "city": "Houston",
+  "citySlug": "iah",
+  "state": "TX",
+  "stateName": "Texas",
+  "airportCode": "IAH",
+  "airportName": "George Bush Intercontinental Airport",
+  "focus": "",
+  "lastUpdated": "2026-11-30",
+  "intro": "This page covers IAH’s official parking: the Terminal A/B and C/D/E garages ($25 daily max with tax), ecopark on JFK Boulevard ($10 uncovered / $12 covered per 24 hours with tax, 24/7 shuttle), ecopark2 on Will Clayton Parkway ($12 covered, reservation-only since June 1, 2026) and terminal valet ($35 per 24 hours), with rates copied from Houston Airports’ official IAH rates page on November 30, 2026. The official page says that once the garages reach 85% capacity only pre-booked reservations can park. Below the official lots are nine off-airport options that publish their own pages: five independent shuttle lots (The Parking Spot’s three IAH lots, Fast Park & Relax and Fine Airport Parking) and four hotels — two whose own pages describe park-and-fly or Stay & Fly packages and two that list long-term parking. IAH does not publish an authorized off-airport list we could check, so none is flagged as authorized. This is a sample, not every lot near the airport. Fast Park and Fine say they are open 24/7; The Parking Spot runs on-call shuttles from 10 PM to 6 AM. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.fly2houston.com/iah/parking/",
+  "officialLots": [
+    {
+      "name": "Terminal A/B Garage Parking",
+      "category": "official",
+      "area": "Terminal garages serving Terminals A and B",
+      "address": "",
+      "access": "Terminal garage at the terminals",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking pages publish rates and access details but not lot operating hours."
+      },
+      "driveUpDailyMax": "$25.00 daily max (with tax)",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$1.00 for 0–10 min; $5.00 for 11 min–1 hr; $2.50 each additional 30 min (with tax)",
+      "rateNotes": "Official rates as listed on 2026-11-30 (with tax; the pre-tax daily max is $23.09). The official parking page says that once garage parking capacity reaches 85%, only pre-booked reservations are permitted to park.",
+      "heightRestriction": "6'7\" (official parking FAQ for terminal garages)",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.fly2houston.com/iah/parking/",
+      "visitNotes": "Payment is by debit or credit card, Apple Pay or Google Pay; the FAQ says cash is not accepted at the exits.",
+      "sources": [
+        {
+          "label": "Official IAH parking rates (Houston Airports)",
+          "url": "https://www.fly2houston.com/parking/iah-parking-rates/"
+        },
+        {
+          "label": "Official IAH parking page",
+          "url": "https://www.fly2houston.com/iah/parking/"
+        },
+        {
+          "label": "Official IAH parking FAQ",
+          "url": "https://www.fly2houston.com/iah/parking/faq/"
+        }
+      ],
+      "rateAsOf": "2026-11-30",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Terminal C/D/E Garage Parking",
+      "category": "official",
+      "area": "Terminal garages serving Terminals C, D and E",
+      "address": "",
+      "access": "Terminal garage at the terminals",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking pages publish rates and access details but not lot operating hours."
+      },
+      "driveUpDailyMax": "$25.00 daily max (with tax)",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$1.00 for 0–10 min; $5.00 for 11 min–1 hr; $2.50 each additional 30 min (with tax)",
+      "rateNotes": "Official rates as listed on 2026-11-30 (with tax; the pre-tax daily max is $23.09). The official parking page says that once garage parking capacity reaches 85%, only pre-booked reservations are permitted to park.",
+      "heightRestriction": "6'7\" (official parking FAQ for terminal garages)",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.fly2houston.com/iah/parking/",
+      "visitNotes": "",
+      "sources": [
+        {
+          "label": "Official IAH parking rates (Houston Airports)",
+          "url": "https://www.fly2houston.com/parking/iah-parking-rates/"
+        },
+        {
+          "label": "Official IAH parking page",
+          "url": "https://www.fly2houston.com/iah/parking/"
+        },
+        {
+          "label": "Official IAH parking FAQ",
+          "url": "https://www.fly2houston.com/iah/parking/faq/"
+        }
+      ],
+      "rateAsOf": "2026-11-30",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "ecopark (JFK Boulevard)",
+      "category": "official",
+      "area": "Economy lot on John F. Kennedy Blvd",
+      "address": "16152 John F. Kennedy Blvd, Houston, TX 77032",
+      "access": "Shuttle to all terminals; the official page says shuttle service operates 24/7",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official ecopark page says the shuttle operates 24/7 but does not publish lot hours as such."
+      },
+      "driveUpDailyMax": "$10.00 uncovered / $12.00 covered per 24 hrs (with tax)",
+      "prebookRate": "",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Official rates as listed on 2026-11-30 on the IAH parking rates page (the table shows $9.24 pre-tax / $10.00 with tax uncovered and $11.09 / $12.00 covered, under “0–15 min.” and “16 min–24 hrs.” headings). The separate ecopark information page shows a different, lower pre-tax table (0–3 hrs $5.54 uncovered / $7.39 covered; 3–24 hrs $7.39 / $9.24); we used the rates page and suggest confirming at booking.",
+      "heightRestriction": "Oversized vehicles up to 13'6\" (campers and large trucks) enter through the main entrance",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.fly2houston.com/iah/parking/",
+      "visitNotes": "Free Blink EV charging (row 10 on the south side of the tower), per the official EV charging page. The FAQ says to note your row and space and keep the location slip from the bus driver.",
+      "sources": [
+        {
+          "label": "Official IAH parking rates (Houston Airports)",
+          "url": "https://www.fly2houston.com/parking/iah-parking-rates/"
+        },
+        {
+          "label": "Official ecopark page",
+          "url": "https://www.fly2houston.com/iah/parking/ecopark/"
+        },
+        {
+          "label": "Official IAH EV charging page",
+          "url": "https://www.fly2houston.com/iah/parking/ev-charging/"
+        }
+      ],
+      "rateAsOf": "2026-11-30",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "ecopark2 (Will Clayton Parkway)",
+      "category": "official",
+      "area": "Covered economy lot on Will Clayton Parkway",
+      "address": "5021 Will Clayton Parkway, Houston, TX 77032",
+      "access": "Shuttle to the terminals; the official ecopark page says shuttle service operates 24/7",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official pages do not publish lot hours. Reservation required for entry since June 1, 2026."
+      },
+      "driveUpDailyMax": "",
+      "prebookRate": "Covered $12.00 per 24 hrs (with tax), reservation only",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Official rate as listed on 2026-11-30 on the IAH parking rates page (with tax; pre-tax $11.09). The official ecopark2 page says that effective June 1, 2026 ecopark2 is reservation-only: drive-up parking is no longer accepted and a reservation is required for entry.",
+      "heightRestriction": "Oversized vehicles up to 13'6\" enter through the main entrance",
+      "reservationRequired": true,
+      "bookingUrl": "https://www.fly2houston.com/iah/parking/",
+      "visitNotes": "Free Blink EV charging near the ecopark2 office building, per the official EV charging page. One official page lists the ZIP as 77082; we used 77032 from the main ecopark page.",
+      "sources": [
+        {
+          "label": "Official ecopark2 page",
+          "url": "https://www.fly2houston.com/iah/parking/ecopark2/"
+        },
+        {
+          "label": "Official IAH parking rates (Houston Airports)",
+          "url": "https://www.fly2houston.com/parking/iah-parking-rates/"
+        },
+        {
+          "label": "Official ecopark page",
+          "url": "https://www.fly2houston.com/iah/parking/ecopark/"
+        },
+        {
+          "label": "Official IAH EV charging page",
+          "url": "https://www.fly2houston.com/iah/parking/ev-charging/"
+        }
+      ],
+      "rateAsOf": "2026-11-30",
+      "lastChecked": "2026-11-30"
+    },
+    {
+      "name": "Terminal Valet Parking",
+      "category": "official",
+      "area": "Valet at Terminal A street level, Terminal C level 4 Blue Garage and Terminal E Purple Garage",
+      "address": "",
+      "access": "Valet drop-off near the terminal entrances",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official parking pages publish rates and access details but not lot operating hours."
+      },
+      "driveUpDailyMax": "$35.00 for 0–24 hrs (with tax)",
+      "prebookRate": "",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Official valet rate as listed on 2026-11-30 on the valet page ($35.00 with tax for 0–24 hrs at A/B and C/D/E). The rates page shows the same $35.00 with tax.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.fly2houston.com/iah/parking/iah-valet-parking/",
+      "visitNotes": "The valet page recommends reserving in advance and lists covered spaces and car-wash services. Valet booth phones: Terminal A 281-233-3267, Terminal C 281-233-3280, Terminals D and E 281-233-3281.",
+      "sources": [
+        {
+          "label": "Official IAH valet parking page",
+          "url": "https://www.fly2houston.com/iah/parking/iah-valet-parking/"
+        },
+        {
+          "label": "Official IAH parking rates (Houston Airports)",
+          "url": "https://www.fly2houston.com/parking/iah-parking-rates/"
+        }
+      ],
+      "rateAsOf": "2026-11-30",
+      "lastChecked": "2026-11-30"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "phone": "281.540.7644",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The operator page describes 24/7 shuttle service but does not publish lot hours as such."
+      },
+      "shuttle": "Shuttle picks you up at your vehicle. The IAH page says “Our shuttle services are 24/7” and that between 10:00 PM and 6:00 AM shuttles run on call (request through the app or call the facility).",
+      "offers": [
+        "Standard covered parking",
+        "Premium covered parking (first dropped off on return)",
+        "Shuttle pickup at your car"
+      ],
+      "offersNotes": "",
+      "visitNotes": "Located off I-69, exit 147, just past the Ramada and before the IAH cell phone lot; the operator calls it its closest facility on the east side of IAH. Carport clearance 6'8\" (yellow carports 8'). The page says EV charging is not currently available at its IAH facilities. Reservations can be modified up to 1 hour before check-in.",
+      "feeNotes": "The IAH page says rates start as low as $7.50 at IAH across its three lots (as listed on 2026-11-30); the actual rate is shown only in the reservation tool.",
+      "lastChecked": "2026-11-30",
+      "name": "The Parking Spot 1 on Will Clayton",
+      "area": "Will Clayton Pkwy, Humble; the operator says 2.0 miles to the airport",
+      "address": "5727 Will Clayton Parkway, Humble, TX 77338",
+      "website": "https://www.theparkingspot.com/locations/houston/iah",
+      "bookingUrl": "https://www.theparkingspot.com/locations/houston/iah",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "The Parking Spot Houston IAH page",
+          "url": "https://www.theparkingspot.com/locations/houston/iah"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "281.449.8585",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The operator page describes 24/7 shuttle service but does not publish lot hours as such."
+      },
+      "shuttle": "Shuttle picks you up at your vehicle. The IAH page says “Our shuttle services are 24/7” and that between 10:00 PM and 6:00 AM shuttles run on call (request through the app or call the facility).",
+      "offers": [
+        "Standard uncovered parking",
+        "Standard covered parking",
+        "Extra-wide covered and uncovered spaces",
+        "Shuttle pickup at your car"
+      ],
+      "offersNotes": "The former Park ’N Fly on JFK Blvd is now part of this location.",
+      "visitNotes": "Two entrances: 15850 JFK Blvd, just south of Greens Rd, for uncovered and extra-wide uncovered parking; 15800 JFK Blvd, just south of the SpringHill Suites, for covered and extra-wide covered parking. Covered clearance 12'. Extra-wide spaces fit dual-axle trucks; reserve ahead. The page says EV charging is not currently available at its IAH facilities.",
+      "feeNotes": "The IAH page says rates start as low as $7.50 at IAH across its three lots (as listed on 2026-11-30); the actual rate is shown only in the reservation tool.",
+      "lastChecked": "2026-11-30",
+      "name": "The Parking Spot JFK",
+      "area": "John F. Kennedy Blvd off Beltway 8; the operator says 2.4 miles to the airport",
+      "address": "15800 John F Kennedy Blvd., Houston, TX 77032",
+      "website": "https://www.theparkingspot.com/locations/houston/iah",
+      "bookingUrl": "https://www.theparkingspot.com/locations/houston/iah",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "The Parking Spot Houston IAH page",
+          "url": "https://www.theparkingspot.com/locations/houston/iah"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "281.548.0000",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The operator page describes 24/7 shuttle service but does not publish lot hours as such."
+      },
+      "shuttle": "Shuttle picks you up at your vehicle; Basic Parking customers walk to the Basic Shuttle Pickup Area and are returned there. The IAH page says “Our shuttle services are 24/7” and that between 10:00 PM and 6:00 AM shuttles run on call (request through the app or call the facility).",
+      "offers": [
+        "Standard uncovered parking",
+        "Standard covered parking",
+        "Extra-wide uncovered spaces",
+        "Basic uncovered parking (pay now, non-refundable)"
+      ],
+      "offersNotes": "",
+      "visitNotes": "Off I-69, exit 147, across the street from the Comfort Inn. Uncovered entrance on Will Clayton; covered entrance around the corner on McKay Dr. Clearance: carports 8', canopies 10'. The page says EV charging is not currently available at its IAH facilities.",
+      "feeNotes": "The IAH page says rates start as low as $7.50 at IAH across its three lots (as listed on 2026-11-30); the actual rate is shown only in the reservation tool. Basic Parking is pay-now and non-refundable.",
+      "lastChecked": "2026-11-30",
+      "name": "The Parking Spot 2 on Will Clayton",
+      "area": "Will Clayton Pkwy at I-69, Humble; the operator says 3.2 miles to the airport",
+      "address": "6877 Will Clayton Pkwy, Humble, TX 77338",
+      "website": "https://www.theparkingspot.com/locations/houston/iah",
+      "bookingUrl": "https://www.theparkingspot.com/locations/houston/iah",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "The Parking Spot Houston IAH page",
+          "url": "https://www.theparkingspot.com/locations/houston/iah"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "281-446-8636",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The location page says the lot is “Open & Staffed 24/7.”"
+      },
+      "shuttle": "Free shuttle; the driver pulls up to your car and helps with luggage, with the same door-to-door service on return. The page cites an average 4-minute ride to the airport in normal conditions.",
+      "offers": [
+        "Covered long-term parking",
+        "Free shuttle with pickup at your car",
+        "Luggage assistance",
+        "Emergency car care services"
+      ],
+      "offersNotes": "",
+      "visitNotes": "Card only (credit/debit). The page says it expects to fill up at times toward the end of December and that a reservation is the only way to guarantee a space.",
+      "feeNotes": "The location page shows a $9.77 daily parking rate excluding taxes and airport fees (as listed on 2026-11-30).",
+      "lastChecked": "2026-11-30",
+      "name": "Fast Park & Relax (IAH)",
+      "area": "Will Clayton Pkwy, Humble; the operator cites a 4-minute average shuttle ride",
+      "address": "6655 Will Clayton Parkway, Humble, TX 77338",
+      "website": "https://www.thefastpark.com/airport-parking/houston-bush-intercontinental-iah",
+      "bookingUrl": "https://www.thefastpark.com/airport-parking/houston-bush-intercontinental-iah",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Fast Park & Relax Houston IAH page",
+          "url": "https://www.thefastpark.com/airport-parking/houston-bush-intercontinental-iah"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "phone": "(281) 442-5600",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The IAH page says “Open 24/7, Year-Round” and that the facility is staffed 24/7, 365 days a year."
+      },
+      "shuttle": "Complimentary shuttle to every terminal about every 7–10 minutes, 24/7; picks you up at your car (or at the valet stand). Return pickups: Terminal A door A114 Zone 2; Terminal C door C104 Zone 2 (also for Terminal B); Terminal E door E201, stalls 4A and 4B (also for Terminal D).",
+      "offers": [
+        "Valet parking",
+        "Covered parking (2,000+ spaces)",
+        "Uncovered parking (fits oversized vehicles)",
+        "EV charging",
+        "Hand wash and auto detailing"
+      ],
+      "offersNotes": "",
+      "visitNotes": "Cross streets Greens Rd and Milner Rd; the operator says it is about half a mile from IAH. 20 uncovered EV charging spaces first-come, first-served; valet guests get guaranteed EV charging. Turo vehicles are not allowed. Pets allowed on shuttles in a cage or on a leash.",
+      "feeNotes": "Starting rates as listed on 2026-11-30: valet $14.75/day ($103.25/week), covered $9.99/day ($69.93/week), uncovered $6.99/day ($48.93/week). The page says final rates depend on dates, availability and discounts.",
+      "lastChecked": "2026-11-30",
+      "name": "Fine Airport Parking (IAH)",
+      "area": "Greens Rd at Milner Rd, Houston; the operator says about 1/2 mile from IAH",
+      "address": "3100 Greens Rd, Houston, TX 77032",
+      "website": "https://fineairportparking.com/iah/",
+      "bookingUrl": "https://fineairportparking.com/iah/",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Fine Airport Parking IAH page",
+          "url": "https://fineairportparking.com/iah/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "phone": "+1 281-848-4000",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Free shuttle to and from the airport, per the hotel page.",
+      "offers": [
+        "Park and fly packages (per the hotel page)",
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The hotel page says it is two miles from the IAH terminals and offers “park and fly packages.” Its offers page lists Hilton’s Park, Stay, & Go (parking plus shuttle) but says it is available at participating hotels, so confirm when booking. Self-parking is not covered or secured per the hotel’s parking policy (lot patrolled overnight); no valet.",
+      "feeNotes": "As listed on 2026-11-30 on the hotel page: on-site self-parking $15.00 per day.",
+      "lastChecked": "2026-11-30",
+      "name": "DoubleTree by Hilton Houston Intercontinental Airport (park and fly packages)",
+      "area": "John F. Kennedy Blvd near Beltway 8; the hotel says two miles from the terminals",
+      "address": "15747 John F. Kennedy Blvd, Houston, TX 77032",
+      "website": "https://www.hilton.com/en/hotels/houapdt-doubletree-houston-intercontinental-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/houapdt-doubletree-houston-intercontinental-airport/offers/",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "sources": [
+        {
+          "label": "DoubleTree Houston Intercontinental Airport hotel page",
+          "url": "https://www.hilton.com/en/hotels/houapdt-doubletree-houston-intercontinental-airport/"
+        },
+        {
+          "label": "DoubleTree Houston Intercontinental Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/houapdt-doubletree-houston-intercontinental-airport/offers/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "phone": "(281) 318-5096",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Free 24-hour airport transportation, per the hotel page.",
+      "offers": [
+        "Stay & Fly packages (per the hotel page)",
+        "Free 24-hour airport transportation"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The hotel page says it provides “free, 24-hour airport transportation, as well as Stay & Fly packages.” Package terms (parking days included) are not published on the page; ask when booking.",
+      "feeNotes": "No parking or package price published on the hotel page.",
+      "lastChecked": "2026-11-30",
+      "name": "Sleep Inn & Suites Bush Intercontinental – IAH East (Stay & Fly packages)",
+      "area": "McKay Dr off Will Clayton Pkwy, Humble",
+      "address": "18150 McKay Drive, Humble, TX 77338",
+      "website": "https://www.choicehotels.com/texas/humble/sleep-inn-hotels/txb91",
+      "bookingUrl": "https://www.choicehotels.com/texas/humble/sleep-inn-hotels/txb91",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "sources": [
+        {
+          "label": "Sleep Inn & Suites Bush Intercontinental – IAH East hotel page (Choice Hotels)",
+          "url": "https://www.choicehotels.com/texas/humble/sleep-inn-hotels/txb91"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "phone": "281-446-5100",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Free airport shuttle, per the hotel page; shuttle hours are not published there.",
+      "offers": [
+        "Long-term parking ($6 per day, per the hotel page)",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The hotel page says guests park free and that “Long-term parking is also available for a $6 fee per day.” It does not describe a bundled stay-and-park package, so the park-and-fly flag is off; ask whether long-term parking requires a stay.",
+      "feeNotes": "As listed on 2026-11-30 on the hotel page: long-term parking $6 per day.",
+      "lastChecked": "2026-11-30",
+      "name": "Red Lion Inn & Suites IAH Airport – Humble (long-term parking)",
+      "area": "Will Clayton Pkwy near I-69, Humble; the hotel says 3 miles from IAH",
+      "address": "7010 Will Clayton Pkwy, Humble, TX 77338",
+      "website": "https://www.sonesta.com/hotels/tx7411-red-lion-inn-suites-iah-airport-east",
+      "bookingUrl": "https://www.sonesta.com/hotels/tx7411-red-lion-inn-suites-iah-airport-east",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Red Lion Inn & Suites IAH Airport – Humble hotel page (Sonesta)",
+          "url": "https://www.sonesta.com/hotels/tx7411-red-lion-inn-suites-iah-airport-east"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "phone": "281-987-2400",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Free airport shuttle, per the hotel page; shuttle hours are not published there.",
+      "offers": [
+        "Long-term parking for a daily fee (per the hotel page)",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "",
+      "visitNotes": "The hotel page says it offers free on-site parking to guests “as well as long-term parking for a daily fee.” The fee is not published and no bundled package is described, so the park-and-fly flag is off.",
+      "feeNotes": "Long-term parking fee not published on the hotel page.",
+      "lastChecked": "2026-11-30",
+      "name": "Sonesta Essential IAH Airport JFK Boulevard (long-term parking)",
+      "area": "John F. Kennedy Blvd, Houston",
+      "address": "15555B John F Kennedy Blvd, Houston, TX 77032",
+      "website": "https://www.sonesta.com/hotels/tx6841-sonesta-essential-iah-airport-jfk-boulevard",
+      "bookingUrl": "https://www.sonesta.com/hotels/tx6841-sonesta-essential-iah-airport-jfk-boulevard",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "sources": [
+        {
+          "label": "Sonesta Essential IAH Airport JFK Boulevard hotel page",
+          "url": "https://www.sonesta.com/hotels/tx6841-sonesta-essential-iah-airport-jfk-boulevard"
+        }
+      ]
+    }
+  ]
+}
