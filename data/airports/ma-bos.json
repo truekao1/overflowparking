@@ -1,0 +1,680 @@
+{
+  "slug": "ma-bos",
+  "city": "Boston",
+  "citySlug": "bos",
+  "state": "MA",
+  "stateName": "Massachusetts",
+  "airportCode": "BOS",
+  "airportName": "Boston Logan International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-01",
+  "intro": "This page covers Boston Logan’s official parking: the Central Parking and Terminal B garages ($46 per 24 hours), the Economy Parking Garage ($37 per 24 hours, free shuttle about every 3–5 minutes) and Massport’s limited $29-a-day Advance Parking Reservations, with rates copied from Massport’s pages on December 1, 2026. Massport says garages fill earliest on Tuesday and Wednesday mornings and during February and April school vacation weeks; if they are full, staff direct drivers to another on-airport garage or arrange valet. We also list Massport’s four Logan Express park-and-ride lots (Framingham, Woburn, Danvers and Braintree/Quincy, $3–$9 a day plus a $9 online bus fare), which are often the cheapest official overflow. Below are eight off-airport options that publish their own pages: three independent shuttle lots (Park Shuttle & Fly in East Boston, Park N Boston in Revere and PreFlight in Chelsea) and five hotels whose own pages list a park-and-fly or Park, Stay, & Go offer. Massport does not publish an authorized off-airport list we could check, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/parking",
+  "officialLots": [
+    {
+      "name": "Central Parking Garage",
+      "category": "official",
+      "area": "On-airport garage connected to Terminals A, B, C and E",
+      "address": "",
+      "access": "Walk: pedestrian bridges on Level 4 to all terminals (A, B, C and E); enclosed walkways to Terminals C and E",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Massport does not publish garage operating hours; its terminal parking page says parking attendants are on duty 24/7."
+      },
+      "driveUpDailyMax": "$46.00 per 24 hours (7–24 hrs)",
+      "prebookRate": "$29 per day (limited Advance Parking Reservation spaces)",
+      "hourlyOrIncrement": "$10 for 0–1 hr; $26 for 1–2 hrs; $31 for 2–3 hrs; $36 for 3–4 hrs; $40 for 4–7 hrs; $46 for 7–24 hrs; additional day $23 (0–6 hrs) or $46 (6–24 hrs)",
+      "rateNotes": "Official terminal parking rates as listed on 2026-12-01. Lost ticket: applicable fee + $5. Massport’s parking pages say a limited number of spaces are available for $29 per day with an Advance Parking Reservation (as listed on 2026-12-01). Massport’s FAQ says there are no weekly or monthly rates and that if garages are full, staff will direct you to another on-airport garage or arrange valet parking.",
+      "heightRestriction": "9'6\"",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/parking",
+      "visitNotes": "Massport says the garages are now cashless (site banner); the terminal parking page lists cards and prepaid reservations among accepted payments. EV charging: 18 ports near Terminals B & C and 20 near Terminals A & E on Level 6; normal parking rates apply and electricity is free. Massport says parking tends to fill earliest on Tuesday and Wednesday mornings and during February and April school vacation weeks.",
+      "sources": [
+        {
+          "label": "Massport terminal parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/parking/terminal-parking"
+        },
+        {
+          "label": "Massport Boston Logan parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-01",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Terminal B Parking Garage",
+      "category": "official",
+      "area": "On-airport garage at Terminal B",
+      "address": "",
+      "access": "Walk to Terminal B",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Massport does not publish garage operating hours; its terminal parking page says parking attendants are on duty 24/7."
+      },
+      "driveUpDailyMax": "$46.00 per 24 hours (7–24 hrs)",
+      "prebookRate": "$29 per day (limited Advance Parking Reservation spaces)",
+      "hourlyOrIncrement": "Same terminal parking table as Central: $10 for 0–1 hr up to $46 for 7–24 hrs; additional day $23 (0–6 hrs) or $46 (6–24 hrs)",
+      "rateNotes": "Official terminal parking rates as listed on 2026-12-01. Massport’s parking pages say a limited number of spaces are available for $29 per day with an Advance Parking Reservation (as listed on 2026-12-01).",
+      "heightRestriction": "6'6\"",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/parking",
+      "visitNotes": "10 EV charging ports on Level 3 (normal parking rates apply; no cost for electricity). Low 6'6\" clearance; taller vehicles should use Central (9'6\") or Economy (8'2\").",
+      "sources": [
+        {
+          "label": "Massport terminal parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/parking/terminal-parking"
+        },
+        {
+          "label": "Massport Boston Logan parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-01",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Economy Parking Garage",
+      "category": "official",
+      "area": "On-airport garage about 2 miles from the terminals",
+      "address": "",
+      "access": "Free shuttle bus to all terminals (A, B, C and E) from the stop on Level 1; Massport’s FAQ says buses run about every 3–5 minutes",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Massport does not publish garage operating hours; the economy parking page says parking attendants are on duty 24/7."
+      },
+      "driveUpDailyMax": "$37.00 per 24 hours (4–24 hrs)",
+      "prebookRate": "$29 per day (limited Advance Parking Reservation spaces)",
+      "hourlyOrIncrement": "$10 first hour; $26 for 1–2 hrs; $28 for 2–3 hrs; $31 for 3–4 hrs; $37 for 4–24 hrs; additional day $19 (0–6 hrs) or $37 (6–24 hrs)",
+      "rateNotes": "Official economy parking rates as listed on 2026-12-01. Lost ticket: applicable fee + $5. Massport’s parking pages say a limited number of spaces are available for $29 per day with an Advance Parking Reservation (as listed on 2026-12-01). Massport says weekly and monthly rates are not offered.",
+      "heightRestriction": "8'2\"",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/parking",
+      "visitNotes": "Massport says walking from Economy to the terminals is not recommended. 10 EV charging ports on Level 3 (normal rates apply; free electricity).",
+      "sources": [
+        {
+          "label": "Massport economy parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/parking/economy-parking"
+        },
+        {
+          "label": "Massport Boston Logan parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-01",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Logan Express Framingham (park-and-ride)",
+      "category": "official",
+      "area": "Framingham, MetroWest, about 20 miles west of Boston",
+      "address": "11 Burr St, Framingham, MA 01701",
+      "access": "Logan Express bus to Logan: early-bird trip 2:15 AM, then every half hour 3:00 AM–11:00 PM; from Logan every 20 minutes 6:20 AM–1:00 PM, every half hour 1:30 PM–midnight, last trip 1:15 AM",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Massport lists 24-hour operation including holidays."
+      },
+      "driveUpDailyMax": "$7 per day (pay on exit)",
+      "prebookRate": "",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Parking rate as listed on 2026-12-01 on Massport’s Logan Express parking page. The bus fare is separate: each location page says tickets are $9 when bought online and kids 17 and under ride free with a family member.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking",
+      "visitNotes": "Covered and open-air garage with 2,037 spaces; short- and long-term parking. Framingham has 10 EV charging ports (4 Level 3 fast chargers); free charging for Logan Express customers. Phone 508-872-8521.",
+      "sources": [
+        {
+          "label": "Massport Logan Express parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking"
+        },
+        {
+          "label": "Massport Logan Express Framingham page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/framingham"
+        }
+      ],
+      "rateAsOf": "2026-12-01",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Logan Express Woburn (park-and-ride)",
+      "category": "official",
+      "area": "Woburn, off I-93 Exit 30 at the Anderson Regional Transportation Center",
+      "address": "100 Atlantic Avenue, Woburn, MA 01801",
+      "access": "Logan Express bus to Logan: weekdays 2:15 AM early bird, then every half hour 3:00 AM–11:00 PM; weekends hourly 6:00 AM–noon and half-hourly otherwise. Last trip from Logan 1:15 AM.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Massport lists 24-hour operation including holidays."
+      },
+      "driveUpDailyMax": "$7 per day (pay at the cashier window before returning to your vehicle)",
+      "prebookRate": "",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Parking rate as listed on 2026-12-01 on Massport’s Logan Express parking page. The bus fare is separate: each location page says tickets are $9 when bought online and kids 17 and under ride free with a family member.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking",
+      "visitNotes": "Open-air lot with 870 spaces; short- and long-term parking. Phone 781-721-0373.",
+      "sources": [
+        {
+          "label": "Massport Logan Express parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking"
+        },
+        {
+          "label": "Massport Logan Express Woburn page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/woburn"
+        }
+      ],
+      "rateAsOf": "2026-12-01",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Logan Express Braintree (at MBTA Quincy Adams garage)",
+      "category": "official",
+      "area": "Quincy, off I-93 and Route 3 (temporary location during Braintree construction)",
+      "address": "Thomas E. Burgin Parkway & Centre Street, Quincy, MA 02169",
+      "access": "Logan Express bus to Logan, every half hour for most of the day; from Logan every half hour 6:30 AM–midnight, last trip 1:15 AM",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Massport lists 24-hour operation including holidays."
+      },
+      "driveUpDailyMax": "$9 per day weekdays; $3 per day weekends",
+      "prebookRate": "",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Parking rate as listed on 2026-12-01 on Massport’s Logan Express parking page. The bus fare is separate: each location page says tickets are $9 when bought online and kids 17 and under ride free with a family member.",
+      "heightRestriction": "",
+      "reservationRequired": true,
+      "bookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking",
+      "visitNotes": "Parking is by advance reservation only at this location (Massport links to SpotHero to reserve). Covered and open-air garage with 1,275 spaces. Phone 781-843-0283.",
+      "sources": [
+        {
+          "label": "Massport Logan Express parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking"
+        },
+        {
+          "label": "Massport Logan Express Braintree page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/braintree"
+        }
+      ],
+      "rateAsOf": "2026-12-01",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Logan Express Danvers (park-and-ride)",
+      "category": "official",
+      "area": "Danvers, Liberty Tree Mall near Route 128 and I-95",
+      "address": "300 Commonwealth Ave, Danvers, MA 01923",
+      "access": "Logan Express bus to Logan hourly at quarter past the hour, 3:15 AM–10:15 PM; from Logan hourly 4:15 AM–1:15 AM",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Massport lists 24-hour operation including holidays."
+      },
+      "driveUpDailyMax": "$7 per day (pay on exit)",
+      "prebookRate": "",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Parking rate as listed on 2026-12-01 on Massport’s Logan Express parking page. The bus fare is separate: each location page says tickets are $9 when bought online and kids 17 and under ride free with a family member.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking",
+      "visitNotes": "Open-air lot with 435 spaces; short- and long-term parking. Phone 978-896-3665.",
+      "sources": [
+        {
+          "label": "Massport Logan Express parking page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/parking"
+        },
+        {
+          "label": "Massport Logan Express Danvers page",
+          "url": "https://www.massport.com/logan-airport/getting-to-logan/logan-express/danvers"
+        }
+      ],
+      "rateAsOf": "2026-12-01",
+      "lastChecked": "2026-12-01"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "name": "Park Shuttle & Fly",
+      "area": "McClellan Hwy (Route 1A), East Boston; the operator says it is the closest off-site lot and on the airport side of the drawbridge",
+      "address": "320 William F. McClellan Hwy, Boston, MA 02128",
+      "phone": "617-569-4545",
+      "website": "https://www.parkshuttlefly.com/",
+      "bookingUrl": "https://www.parkshuttlefly.com/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The home page says “We are open 24 hours a day, everyday.”"
+      },
+      "shuttle": "Free 24/7 on-demand shuttle to all Logan terminals. On return, request a pickup through the digital claim ticket or call 617-569-4545; the FAQ says the wait could be 5 to 7 minutes. Pickups are at the red “Courtesy Bus Pickup” signs on the lower level of each terminal.",
+      "offers": [
+        "Free 24/7 on-demand shuttle",
+        "Free valet parking",
+        "Luggage assistance",
+        "Online reservations (not required; drive-ups accepted)",
+        "Car detailing",
+        "Parking rewards program"
+      ],
+      "offersNotes": "The FAQ says cars arriving before about 6 AM self-park; after that, keys are left for attendants to valet. The operator says cars never leave its fenced lot (no-move policy), except for detailing.",
+      "visitNotes": "Family owned since 1975, per the operator. Reservations are recommended for peak periods but not required. Wheelchair-friendly shuttles listed. The FAQ says unused days are refunded if you return early.",
+      "feeNotes": "As listed on 2026-12-01: extra hours $5 per hour (1-day minimum charge); prepay promo code SAVE10 for 10% off the regular rate online, vehicle must be parked by 1/31/2027; lost claim ticket $5. Daily rates are quoted only in the reservation tool.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "Park Shuttle & Fly home page",
+          "url": "https://www.parkshuttlefly.com/"
+        },
+        {
+          "label": "Park Shuttle & Fly rates page",
+          "url": "https://www.parkshuttlefly.com/rates/"
+        },
+        {
+          "label": "Park Shuttle & Fly FAQs",
+          "url": "https://www.parkshuttlefly.com/resources/faqs/"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "Park N Boston",
+      "area": "Railroad St, Revere; the operator says a 6-minute shuttle ride to Logan",
+      "address": "30 Railroad St, Revere, MA 02151",
+      "phone": "781-520-6145",
+      "website": "https://parknboston.com/",
+      "bookingUrl": "https://parknboston.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Lot hours are not published as such; the operator says the shuttle runs 24 hours a day and the gated lot has 24/7 security and on-site attendants."
+      },
+      "shuttle": "Free shuttle to every terminal, 24 hours a day, departing every 30 minutes on the hour and half hour. On return, call from the curb for pickup.",
+      "offers": [
+        "Free 24-hour shuttle every 30 minutes",
+        "Valet parking",
+        "Luggage loading",
+        "Rewards program",
+        "Car detailing (listed as coming soon)"
+      ],
+      "offersNotes": "The operator recommends arriving at the lot 2 hours before domestic and 4 hours before international flights.",
+      "visitNotes": "Family-owned; gated, camera-monitored lot. Rewards members get one free day and 10% off standard and oversized rates, per the home page.",
+      "feeNotes": "Rates are quoted only in the reservation tool; the operator says there are no third-party fees.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "Park N Boston home page",
+          "url": "https://parknboston.com/"
+        },
+        {
+          "label": "Park N Boston services page",
+          "url": "https://parknboston.com/services/"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "PreFlight Airport Parking BOS",
+      "area": "Eastern Ave, Chelsea; the operator says a 7- to 15-minute shuttle ride to Logan",
+      "address": "111 Eastern Avenue, Chelsea, MA 02150",
+      "phone": "617-884-2294",
+      "website": "https://www.preflightairportparking.com/site/location/BOS",
+      "bookingUrl": "https://www.preflightairportparking.com/site/location/BOS",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Lot hours are not published on the location page; it describes shuttle service and an overnight call-for-pickup rule."
+      },
+      "shuttle": "Free shuttle to and from each terminal every 7–12 minutes with real-time tracking. Between 11 PM and 8 AM, call 617.884.2294 for pickup at the airport (no call needed to go to the airport). Pickups at the Courtesy Bus areas; Terminal C riders exit baggage claim and go left to Door C102.",
+      "offers": [
+        "Free shuttle every 7–12 minutes",
+        "Luggage assistance",
+        "Wheelchair-accessible bus (call 24 hours ahead)",
+        "Public restroom",
+        "Auto services",
+        "Frequent flyer program ($5 off first stay)"
+      ],
+      "offersNotes": "",
+      "visitNotes": "EV charging is listed with a caveat: a 120V outlet based on availability, and you bring the charger. Prepaid reservations online.",
+      "feeNotes": "Rates are shown only in the reservation tool.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "PreFlight Airport Parking BOS location page",
+          "url": "https://www.preflightairportparking.com/site/location/BOS"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Comfort Inn & Suites Logan International Airport (Park & Fly packages)",
+      "area": "American Legion Hwy, Revere",
+      "address": "85 American Legion Highway, Revere, MA 02151",
+      "phone": "781-485-3600",
+      "website": "https://comfortinnboston.com/",
+      "bookingUrl": "https://comfortinnboston.com/logan-airport-park-fly-packages/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published; the hotel says its airport shuttle runs 24 hours."
+      },
+      "shuttle": "24-hour shuttle to Logan that leaves the hotel every half hour; for pickups at Logan, call the hotel at 781-485-3600 and allow 20 minutes. The FAQ says the shuttle is first come, first served and not wheelchair accessible.",
+      "offers": [
+        "Park & Fly packages (one night plus 2–9 parking days in the booking tool)",
+        "Parking-only booking option",
+        "24-hour airport shuttle"
+      ],
+      "offersNotes": "The FAQ says the shuttle is included in the hotel fees.",
+      "visitNotes": "The Park & Fly page says you stay one night, ride the shuttle to the airport and your car waits at the hotel.",
+      "feeNotes": "As listed on 2026-12-01 on the hotel FAQ: overnight-stay parking $20 per car per night. Package prices are quoted only in the booking tool.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "Comfort Inn & Suites Logan Park & Fly page",
+          "url": "https://comfortinnboston.com/logan-airport-park-fly-packages/"
+        },
+        {
+          "label": "Comfort Inn & Suites Logan FAQ",
+          "url": "https://comfortinnboston.com/frequently-asked-questions/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Embassy Suites by Hilton Boston at Logan Airport (Park, Stay, & Go)",
+      "area": "Porter St, East Boston, near the airport",
+      "address": "207 Porter Street, Boston, MA 02128",
+      "phone": "+1 617-567-5000",
+      "website": "https://www.hilton.com/en/hotels/bosapes-embassy-suites-boston-at-logan-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/bosapes-embassy-suites-boston-at-logan-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary shuttle to Boston Logan, booked through trackmyshuttle.com, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary Logan airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel information page lists valet-only parking that is covered and secured.",
+      "feeNotes": "As listed on 2026-12-01 on the hotel information page: valet parking $60.00; self-parking not available. Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "Embassy Suites by Hilton Boston at Logan Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/bosapes-embassy-suites-boston-at-logan-airport/offers/"
+        },
+        {
+          "label": "Embassy Suites by Hilton Boston at Logan Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/bosapes-embassy-suites-boston-at-logan-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hilton Garden Inn Boston Logan Airport (Park, Stay, & Go)",
+      "area": "Boardman St, East Boston",
+      "address": "100 Boardman Street, Boston, MA 02128",
+      "phone": "+1 617-567-6789",
+      "website": "https://www.hilton.com/en/hotels/boslogi-hilton-garden-inn-boston-logan-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/boslogi-hilton-garden-inn-boston-logan-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary shuttle to Boston Logan, per the hotel information page (hours not listed there).",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary Logan airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel information page lists on-site EV charging.",
+      "feeNotes": "As listed on 2026-12-01 on the hotel information page: self-parking $25.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "Hilton Garden Inn Boston Logan Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/boslogi-hilton-garden-inn-boston-logan-airport/offers/"
+        },
+        {
+          "label": "Hilton Garden Inn Boston Logan Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/boslogi-hilton-garden-inn-boston-logan-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hampton Inn Boston-Logan Airport (Park, Stay, & Go)",
+      "area": "Lee Burbank Hwy (Route 1A), Revere",
+      "address": "230 Lee Burbank Highway, Revere, MA 02151",
+      "phone": "+1 781-286-5665",
+      "website": "https://www.hilton.com/en/hotels/boslahx-hampton-boston-logan-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/boslahx-hampton-boston-logan-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary shuttle to Boston Logan, 3 AM–2 AM, every 15–20 minutes, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary Logan airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking.",
+      "feeNotes": "As listed on 2026-12-01 on the hotel information page: self-parking $30.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "Hampton Inn Boston-Logan Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/boslahx-hampton-boston-logan-airport/offers/"
+        },
+        {
+          "label": "Hampton Inn Boston-Logan Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/boslahx-hampton-boston-logan-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "DoubleTree by Hilton Boston Logan Airport Chelsea (Park, Stay, & Go)",
+      "area": "Everett Ave, Chelsea",
+      "address": "201 Everett Ave, Chelsea, MA 02150",
+      "phone": "+1 617-884-2900",
+      "website": "https://www.hilton.com/en/hotels/bosacdt-doubletree-boston-logan-airport-chelsea/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/bosacdt-doubletree-boston-logan-airport-chelsea/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary shuttle to Boston Logan, 5:00 AM–10:00 PM; call the hotel, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary Logan airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The shuttle does not run overnight, so check it against early or late flights.",
+      "feeNotes": "As listed on 2026-12-01 on the hotel information page: self-parking $30.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-01",
+      "sources": [
+        {
+          "label": "DoubleTree by Hilton Boston Logan Airport Chelsea offers page",
+          "url": "https://www.hilton.com/en/hotels/bosacdt-doubletree-boston-logan-airport-chelsea/offers/"
+        },
+        {
+          "label": "DoubleTree by Hilton Boston Logan Airport Chelsea hotel information page",
+          "url": "https://www.hilton.com/en/hotels/bosacdt-doubletree-boston-logan-airport-chelsea/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    }
+  ]
+}
