@@ -1,0 +1,789 @@
+{
+  "slug": "mn-msp",
+  "city": "Minneapolis–St. Paul",
+  "citySlug": "msp",
+  "state": "MN",
+  "stateName": "Minnesota",
+  "airportCode": "MSP",
+  "airportName": "Minneapolis–Saint Paul International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-02",
+  "intro": "This page covers MSP’s official parking, with rates copied from the Metropolitan Airports Commission’s parking pages on December 2, 2026: Terminal 1 Daily Parking ($30 daily maximum), Terminal 2 Value Parking in the Orange and Purple Ramps ($23), the Quick Ride Ramp on the airport campus ($19, free 24/7 shuttle), hourly parking at both terminals and Terminal 1 valet ($55). MSP says prebooking online at least 12 hours ahead guarantees a space at a lower rate than drive-up, and its parking home page shows live ramp availability; prebook prices are quoted only in its booking tool. Below are ten off-airport options that publish their own pages: EZ Air Park, an independent 24-hour shuttle lot in Eagan, and nine Hilton-brand hotels in Bloomington whose own offers pages list Hilton’s Park, Stay, & Go package (one night plus parking for up to 7 nights and the airport shuttle). Hotel shuttle hours vary, and several do not run overnight. MSP does not publish an authorized off-airport parking list we could check, so none is flagged as authorized. Other off-airport lots and non-Hilton hotel packages exist; this is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://onlineparking.mspairport.com/",
+  "officialLots": [
+    {
+      "name": "Terminal 1 Daily Parking (Green, Gold, Blue, Red, Silver, Pink and Brown Ramps)",
+      "category": "official",
+      "area": "On-airport ramps at Terminal 1",
+      "address": "",
+      "access": "Walk: Green and Gold Ramps connect by enclosed skyways on Level 3; Blue, Red, Silver, Pink and Brown Ramps connect via Level T (MSP mentions a brief tram ride from Level T)",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "MSP does not publish operating hours for its parking ramps."
+      },
+      "driveUpDailyMax": "$30 daily maximum",
+      "prebookRate": "Online prebook available at least 12 hours ahead; MSP says online rates are lower than drive-up but publishes no fixed prebook rate (price shown at booking).",
+      "hourlyOrIncrement": "$5 first hour; $3 each additional hour",
+      "rateNotes": "Official drive-up rates as listed on 2026-12-02, tax excluded. MSP’s parking pages say prebooking online (at least 12 hours ahead) guarantees a space and that online rates are lower than drive-up; prebook prices vary by lot, length of stay, dates and demand and are quoted only in the booking tool. The parking home page advertises a holiday sale of 15% or more off prebooked stays of five days or longer (as listed on 2026-12-02).",
+      "heightRestriction": "7'",
+      "reservationRequired": false,
+      "bookingUrl": "https://onlineparking.mspairport.com/",
+      "visitNotes": "Ramps are covered. EV charging on Level 8 of the Blue, Red and Silver Ramps; the FAQ says charging is free with no limit on length of stay and that the Silver Ramp has 50 chargers. Automated entry and exit: scan your prebook QR code or use the same credit or debit card in and out.",
+      "sources": [
+        {
+          "label": "MSP Airport parking page",
+          "url": "https://www.mspairport.com/parking/daily-parking"
+        },
+        {
+          "label": "MSP Airport parking home page",
+          "url": "https://www.mspairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-02",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Terminal 2 Value Parking (Orange and Purple Ramps)",
+      "category": "official",
+      "area": "On-airport ramps at Terminal 2",
+      "address": "",
+      "access": "Walk to Terminal 2; free light rail connects Terminal 2 to Terminal 1",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "MSP does not publish operating hours for its parking ramps."
+      },
+      "driveUpDailyMax": "$23 daily maximum",
+      "prebookRate": "Online prebook available at least 12 hours ahead; MSP says online rates are lower than drive-up but publishes no fixed prebook rate (price shown at booking).",
+      "hourlyOrIncrement": "$5 first hour; $3 each additional hour",
+      "rateNotes": "Official drive-up rates as listed on 2026-12-02, tax excluded. MSP’s parking pages say prebooking online (at least 12 hours ahead) guarantees a space and that online rates are lower than drive-up; prebook prices vary by lot, length of stay, dates and demand and are quoted only in the booking tool. The parking home page advertises a holiday sale of 15% or more off prebooked stays of five days or longer (as listed on 2026-12-02).",
+      "heightRestriction": "7'",
+      "reservationRequired": false,
+      "bookingUrl": "https://onlineparking.mspairport.com/",
+      "visitNotes": "Ramps are covered. EV charging on Level 7 of the Orange Ramp. Automated entry and exit with a prebook QR code or the same card in and out.",
+      "sources": [
+        {
+          "label": "MSP Airport parking page",
+          "url": "https://www.mspairport.com/parking/value-parking"
+        },
+        {
+          "label": "MSP Airport parking home page",
+          "url": "https://www.mspairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-02",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Quick Ride Ramp",
+      "category": "official",
+      "area": "On-airport ramp on the MSP campus, Northwest Drive (off Hwy 5 at Post Rd)",
+      "address": "5315 Northwest Drive, St. Paul, MN 55111",
+      "access": "Official shuttle: free 24/7 shuttle picks you up at your vehicle; every 20 minutes 6 AM – 10 PM, on demand at other hours (dispatch 612-794-4147). Terminal 1 stop: Brown Ramp lobby near the Ground Transport Center; Terminal 2 stop: Ground Transport Center, ground level of the Purple Ramp",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "MSP does not publish operating hours for its parking ramps."
+      },
+      "driveUpDailyMax": "$19 daily maximum",
+      "prebookRate": "Online prebook available at least 12 hours ahead; MSP says online rates are lower than drive-up but publishes no fixed prebook rate (price shown at booking).",
+      "hourlyOrIncrement": "$3 first hour",
+      "rateNotes": "Official drive-up rates as listed on 2026-12-02, tax excluded. MSP’s parking pages say prebooking online (at least 12 hours ahead) guarantees a space and that online rates are lower than drive-up; prebook prices vary by lot, length of stay, dates and demand and are quoted only in the booking tool. The parking home page advertises a holiday sale of 15% or more off prebooked stays of five days or longer (as listed on 2026-12-02).",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://onlineparking.mspairport.com/",
+      "visitNotes": "MSP calls this the best value at MSP. The rotation includes a wheelchair-lift van. Motorcycle parking is on the ground level. Live availability for this ramp is shown on MSP’s parking home page.",
+      "sources": [
+        {
+          "label": "MSP Airport parking page",
+          "url": "https://www.mspairport.com/parking/quick-ride-ramp"
+        },
+        {
+          "label": "MSP Airport parking home page",
+          "url": "https://www.mspairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-02",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Terminal 1 Hourly Parking (Gold Ramp, Level 3)",
+      "category": "official",
+      "area": "On-airport, Gold Ramp Level 3 at Terminal 1",
+      "address": "",
+      "access": "Walk: skyway to Terminal 1",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "MSP does not publish operating hours for its parking ramps."
+      },
+      "driveUpDailyMax": "$30 daily maximum",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$5 first hour; $3 each additional hour",
+      "rateNotes": "Official drive-up rates as listed on 2026-12-02, tax excluded. MSP says this is intended for visits shorter than 4 hours. Cards only; cash and checks not accepted.",
+      "heightRestriction": "7' (9'-2\" for oversized vehicles)",
+      "reservationRequired": false,
+      "bookingUrl": "https://onlineparking.mspairport.com/",
+      "visitNotes": "Covered. For pickups and drop-offs; use Daily Parking for trips.",
+      "sources": [
+        {
+          "label": "MSP Airport parking page",
+          "url": "https://www.mspairport.com/parking/terminal-1-hourly-parking"
+        },
+        {
+          "label": "MSP Airport parking home page",
+          "url": "https://www.mspairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-02",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Terminal 2 Hourly Parking (Orange and Purple Ramps)",
+      "category": "official",
+      "area": "On-airport ramps at Terminal 2",
+      "address": "",
+      "access": "Walk: skyway to Terminal 2",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "MSP does not publish operating hours for its parking ramps."
+      },
+      "driveUpDailyMax": "$23 daily maximum",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$5 first hour; $3 each additional hour",
+      "rateNotes": "Official drive-up rates as listed on 2026-12-02, tax excluded. MSP says this is intended for visits shorter than 4 hours. Cards only; cash and checks not accepted.",
+      "heightRestriction": "8'-2\"",
+      "reservationRequired": false,
+      "bookingUrl": "https://onlineparking.mspairport.com/",
+      "visitNotes": "Covered; next to the Express Lane drop-off and pick-up area.",
+      "sources": [
+        {
+          "label": "MSP Airport parking page",
+          "url": "https://www.mspairport.com/parking/terminal-2-hourly-parking"
+        },
+        {
+          "label": "MSP Airport parking home page",
+          "url": "https://www.mspairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-02",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Terminal 1 Valet",
+      "category": "official",
+      "area": "On-airport valet at Terminal 1",
+      "address": "",
+      "access": "Valet at Terminal 1; follow the inbound roadway past the Daily and Hourly parking exit",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "MSP does not publish operating hours for its parking ramps."
+      },
+      "driveUpDailyMax": "$55 daily maximum",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$10 first hour; $3 each additional hour",
+      "rateNotes": "Official drive-up rates as listed on 2026-12-02, tax excluded. MSP says there is no limit on length of stay and valet is paid by credit card only.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://onlineparking.mspairport.com/",
+      "visitNotes": "Indoor valet parking at Terminal 1.",
+      "sources": [
+        {
+          "label": "MSP Airport parking page",
+          "url": "https://www.mspairport.com/parking/valet-parking"
+        },
+        {
+          "label": "MSP Airport parking home page",
+          "url": "https://www.mspairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-02",
+      "lastChecked": "2026-12-02"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "name": "EZ Air Park",
+      "area": "Lexington Ave S, Eagan (off I-494 and I-35E); the operator says about a 10-minute ride to MSP",
+      "address": "2804 Lexington Ave S, Eagan, MN 55121",
+      "phone": "651-777-7275",
+      "website": "https://ezairpark.com/",
+      "bookingUrl": "https://ezairpark.com/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator says its airport parking facility is open 24 hours a day, seven days a week, including holidays."
+      },
+      "shuttle": "Free shuttle to Terminal 1 (Lindbergh) and Terminal 2 (Humphrey) running 24 hours, continuously dropping off and picking up, per the operator. On return, call 651-777-7275. Terminal 1: take the tram to the Transit Center/Car Rental/Silver Ramp stop and use the door marked Offsite Parking Shuttles. Terminal 2: pickup at the Ground Transport Center, 1st floor. The operator recommends arriving at the lot 30 minutes before you want to be at the terminal.",
+      "offers": [
+        "24-hour shuttle to both terminals",
+        "Drive-ups welcome; online reservations recommended",
+        "Luggage assistance",
+        "Free jump starts and air for flat tires",
+        "EZ Parker loyalty program with free parking rewards",
+        "Discounted week-long stays"
+      ],
+      "offersNotes": "The operator says guests keep their keys and the vehicle stays where they parked it (self-park). Reservations are recommended in winter and around major holidays.",
+      "visitNotes": "Scan your reservation code or take a ticket at the security gate, then wait in your car for the shuttle.",
+      "feeNotes": "As listed on 2026-12-02: daily rates starting at $13.50. Exact prices are quoted in the booking tool.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "EZ Air Park home page",
+          "url": "https://ezairpark.com/"
+        },
+        {
+          "label": "EZ Air Park find us page",
+          "url": "https://ezairpark.com/find-us/"
+        },
+        {
+          "label": "EZ Air Park how it works page",
+          "url": "https://ezairpark.com/how-msp-offsite-parking-works/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hilton Minneapolis-St. Paul Airport (Park, Stay, & Go)",
+      "area": "American Blvd E, Bloomington (airport area)",
+      "address": "3800 American Blvd E, Bloomington, MN 55425",
+      "phone": "+1 952-854-2100",
+      "website": "https://www.hilton.com/en/hotels/mspahhf-hilton-minneapolis-st-paul-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/mspahhf-hilton-minneapolis-st-paul-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary MSP shuttle, 4:30 AM – 11:00 PM daily, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1. The shuttle does not run overnight, so check it against early or late flights.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking $20.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Hilton Minneapolis-St. Paul Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/mspahhf-hilton-minneapolis-st-paul-airport/offers/"
+        },
+        {
+          "label": "Hilton Minneapolis-St. Paul Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/mspahhf-hilton-minneapolis-st-paul-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Embassy Suites by Hilton Minneapolis Airport (Park, Stay, & Go)",
+      "area": "34th Ave S, Bloomington (airport area)",
+      "address": "7901 34th Avenue South, Bloomington, MN 55425",
+      "phone": "+1 952-854-1000",
+      "website": "https://www.hilton.com/en/hotels/mspapes-embassy-suites-minneapolis-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/mspapes-embassy-suites-minneapolis-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary MSP shuttle, 3:30 AM – midnight, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking $16.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Embassy Suites by Hilton Minneapolis Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/mspapes-embassy-suites-minneapolis-airport/offers/"
+        },
+        {
+          "label": "Embassy Suites by Hilton Minneapolis Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/mspapes-embassy-suites-minneapolis-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "DoubleTree by Hilton Minneapolis Airport (Park, Stay, & Go)",
+      "area": "American Blvd E, Bloomington (airport area)",
+      "address": "2020 American Boulevard East, Bloomington, MN 55425",
+      "phone": "+1 952-854-7441",
+      "website": "https://www.hilton.com/en/hotels/mspmpdt-doubletree-minneapolis-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/mspmpdt-doubletree-minneapolis-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary 24-hour MSP shuttle, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking complimentary (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "DoubleTree by Hilton Minneapolis Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/mspmpdt-doubletree-minneapolis-airport/offers/"
+        },
+        {
+          "label": "DoubleTree by Hilton Minneapolis Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/mspmpdt-doubletree-minneapolis-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hilton Garden Inn Minneapolis Airport Mall of America (Park, Stay, & Go)",
+      "area": "East American Blvd, Bloomington (airport / Mall of America area)",
+      "address": "1601 East American Blvd, Bloomington, MN 55425",
+      "phone": "+1 952-854-1687",
+      "website": "https://www.hilton.com/en/hotels/mspmlgi-hilton-garden-inn-minneapolis-airport-mall-of-america/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/mspmlgi-hilton-garden-inn-minneapolis-airport-mall-of-america/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary 24-hour MSP shuttle, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking $15.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Hilton Garden Inn Minneapolis Airport Mall of America offers page",
+          "url": "https://www.hilton.com/en/hotels/mspmlgi-hilton-garden-inn-minneapolis-airport-mall-of-america/offers/"
+        },
+        {
+          "label": "Hilton Garden Inn Minneapolis Airport Mall of America hotel information page",
+          "url": "https://www.hilton.com/en/hotels/mspmlgi-hilton-garden-inn-minneapolis-airport-mall-of-america/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hampton Inn & Suites Minneapolis St. Paul Airport-Mall of America (Park, Stay, & Go)",
+      "area": "Metro Dr, Bloomington (airport / Mall of America area)",
+      "address": "2860 Metro Drive, Bloomington, MN 55425",
+      "phone": "+1 952-887-9200",
+      "website": "https://www.hilton.com/en/hotels/mspamhx-hampton-suites-minneapolis-st-paul-arpt-mall-of-america/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/mspamhx-hampton-suites-minneapolis-st-paul-arpt-mall-of-america/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary 24-hour courtesy shuttle to MSP, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking $15.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Hampton Inn & Suites Minneapolis St. Paul Airport-Mall of America offers page",
+          "url": "https://www.hilton.com/en/hotels/mspamhx-hampton-suites-minneapolis-st-paul-arpt-mall-of-america/offers/"
+        },
+        {
+          "label": "Hampton Inn & Suites Minneapolis St. Paul Airport-Mall of America hotel information page",
+          "url": "https://www.hilton.com/en/hotels/mspamhx-hampton-suites-minneapolis-st-paul-arpt-mall-of-america/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Homewood Suites by Hilton Minneapolis-Mall of America (Park, Stay, & Go)",
+      "area": "Killebrew Dr, Bloomington (Mall of America area)",
+      "address": "2261 Killebrew Drive, Bloomington, MN 55425",
+      "phone": "+1 952-854-0900",
+      "website": "https://www.hilton.com/en/hotels/msphwhw-homewood-suites-minneapolis-mall-of-america/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/msphwhw-homewood-suites-minneapolis-mall-of-america/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary MSP shuttle, 5 AM – 9:30 PM, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1. The shuttle does not run late at night, so check it against early or late flights.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking $15.00 per day (uncovered; no valet; no in/out privileges). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Homewood Suites by Hilton Minneapolis-Mall of America offers page",
+          "url": "https://www.hilton.com/en/hotels/msphwhw-homewood-suites-minneapolis-mall-of-america/offers/"
+        },
+        {
+          "label": "Homewood Suites by Hilton Minneapolis-Mall of America hotel information page",
+          "url": "https://www.hilton.com/en/hotels/msphwhw-homewood-suites-minneapolis-mall-of-america/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Home2 Suites by Hilton Minneapolis Mall of America (Park, Stay, & Go)",
+      "area": "East Old Shakopee Rd, Bloomington (Mall of America area)",
+      "address": "2415 East Old Shakopee Road Suite A, Bloomington, MN 55425",
+      "phone": "+1 952-213-4708",
+      "website": "https://www.hilton.com/en/hotels/msphtht-home2-suites-minneapolis-mall-of-america/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/msphtht-home2-suites-minneapolis-mall-of-america/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary MSP shuttle, 5 AM – 12 AM, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking $10.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Home2 Suites by Hilton Minneapolis Mall of America offers page",
+          "url": "https://www.hilton.com/en/hotels/msphtht-home2-suites-minneapolis-mall-of-america/offers/"
+        },
+        {
+          "label": "Home2 Suites by Hilton Minneapolis Mall of America hotel information page",
+          "url": "https://www.hilton.com/en/hotels/msphtht-home2-suites-minneapolis-mall-of-america/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Tru by Hilton Minneapolis Mall of America (Park, Stay, & Go)",
+      "area": "East Old Shakopee Rd, Bloomington (Mall of America area)",
+      "address": "2415 East Old Shakopee Rd. Suite B, Bloomington, MN 55425",
+      "phone": "+1 952-213-4782",
+      "website": "https://www.hilton.com/en/hotels/mspruru-tru-minneapolis-mall-of-america/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/mspruru-tru-minneapolis-mall-of-america/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary MSP shuttle, 5 AM – 12 AM, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1. Shares a building address with Home2 Suites (Suite A / Suite B).",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking $10.00 per day (uncovered; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Tru by Hilton Minneapolis Mall of America offers page",
+          "url": "https://www.hilton.com/en/hotels/mspruru-tru-minneapolis-mall-of-america/offers/"
+        },
+        {
+          "label": "Tru by Hilton Minneapolis Mall of America hotel information page",
+          "url": "https://www.hilton.com/en/hotels/mspruru-tru-minneapolis-mall-of-america/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hilton Minneapolis/Bloomington (Park, Stay, & Go)",
+      "area": "American Blvd W, Bloomington (west of I-35W, farther from the airport)",
+      "address": "3900 American Blvd West, Bloomington, MN 55437",
+      "phone": "+1 952-893-9500",
+      "website": "https://www.hilton.com/en/hotels/mspbwhf-hilton-minneapolis-bloomington/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/mspbwhf-hilton-minneapolis-bloomington/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary MSP shuttle, daily 4 AM – 11 PM, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Complimentary MSP airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel also appears on MSP’s hotel shuttle list; hotel shuttles pick up on Level 1 of the Gold Ramp at Terminal 1. The hotel information page lists covered parking and on-site EV charging. This hotel is in west Bloomington, farther from MSP than the others.",
+      "feeNotes": "As listed on 2026-12-02 on the hotel information page: self-parking complimentary; covered parking available; on-site EV charging; no valet. Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-02",
+      "sources": [
+        {
+          "label": "Hilton Minneapolis/Bloomington offers page",
+          "url": "https://www.hilton.com/en/hotels/mspbwhf-hilton-minneapolis-bloomington/offers/"
+        },
+        {
+          "label": "Hilton Minneapolis/Bloomington hotel information page",
+          "url": "https://www.hilton.com/en/hotels/mspbwhf-hilton-minneapolis-bloomington/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        },
+        {
+          "label": "MSP Airport hotel shuttles page",
+          "url": "https://www.mspairport.com/directions/ground-transportation/hotel-shuttles"
+        }
+      ]
+    }
+  ]
+}
