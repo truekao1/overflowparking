@@ -10,11 +10,6 @@ eleventyComputed:
   description: "Official {{ airport.airportCode }} parking lots with published daily rates, plus verified off-airport shuttle lots and hotel park-and-fly options. Rates are labeled with the date we copied them. We do not cache live prices or open spots."
   ogType: "article"
   extraJs: "/assets/filters.js"
-  breadcrumbs:
-    - name: Home
-      url: /
-    - name: "{{ airport.airportCode }}"
-      url: "/{{ airport.state | lower }}/{{ airport.citySlug }}/"
 ---
 {% set faqs = airport.faqs if airport.faqs else (airport | defaultAirportFaqs) %}
 
