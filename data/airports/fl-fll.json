@@ -1,0 +1,570 @@
+{
+  "slug": "fl-fll",
+  "city": "Fort Lauderdale",
+  "citySlug": "fll",
+  "state": "FL",
+  "stateName": "Florida",
+  "airportCode": "FLL",
+  "airportName": "Fort Lauderdale-Hollywood International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-03",
+  "intro": "This page covers FLL’s official parking, with rates copied on December 3, 2026 from Broward County’s FLL parking page and its November 23, 2026 holiday travel release: Long-Term Parking in the Palm, Hibiscus and Cypress garages ($2 per 20 minutes, $20 daily maximum), Short-Term Parking ($36 daily maximum), curbside valet ($30 per day) and the off-site Overflow Parking Lot ($10 per day, open only when the garages fill during peak periods). FLL warns that garages and valet can temporarily close at capacity during busy periods; the FLL Airport App shows live availability. Below are eight off-airport options that publish their own pages: two independent shuttle lots open around the clock (Park By The Ports in Dania Beach and Park ’N Go on Eller Drive) and six Hilton-brand hotels whose own offers pages list Hilton’s Park, Stay, & Go package (one night plus parking for up to 7 nights and the airport shuttle). Hotel shuttle hours vary, and one charges a shuttle fee. We could not check an FLL list of authorized off-airport operators, so none is flagged as authorized. Self Park FLL, another nearby lot, says its own lot is under construction, so it is not listed. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.broward.org/airport/passengers/Parking",
+  "officialLots": [
+    {
+      "name": "Long-Term Parking (Palm, Hibiscus and Cypress Garages)",
+      "category": "official",
+      "area": "On-airport garages: Palm Garage Levels 2–4, Hibiscus Garage Levels 3–7, Cypress Garage Levels 6–9",
+      "address": "",
+      "access": "Walk from the on-airport garages to the terminals",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "FLL’s parking page does not publish garage operating hours."
+      },
+      "driveUpDailyMax": "$20 maximum per day",
+      "prebookRate": "FLL’s parking page does not offer an online prebook rate; parking is pay on exit.",
+      "hourlyOrIncrement": "$2 per 20-minute interval",
+      "rateNotes": "Official rates as listed on 2026-12-03. Broward County says the first 20 minutes are free in short- and long-term parking. SunPass Plus can pay for parking in all three garages (enter and exit through a SunPass Plus lane; no ticket needed). FLL says curbside valet and self-parking may temporarily close during peak travel periods when they reach capacity and reopen when spaces become available; it posts updates on X and Facebook, and the FLL Airport App shows real-time parking availability.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.broward.org/airport/passengers/Parking",
+      "visitNotes": "The garage complex has over 11,000 spaces with a parking guidance system; green-light space finders show open spaces in the Palm and Hibiscus garages.",
+      "sources": [
+        {
+          "label": "Official FLL Parking page (Broward County Aviation Department)",
+          "url": "https://www.broward.org/airport/passengers/Parking"
+        },
+        {
+          "label": "Broward County news release “FLL Expects Robust Thanksgiving Travel Activity” (November 23, 2026)",
+          "url": "https://webapps.broward.org/newsrelease/View.aspx?intMessageId=16328"
+        }
+      ],
+      "rateAsOf": "2026-12-03",
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Short-Term Parking (garages)",
+      "category": "official",
+      "area": "On-airport garages",
+      "address": "",
+      "access": "Walk from the garages to the terminals",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "FLL’s parking page does not publish garage operating hours."
+      },
+      "driveUpDailyMax": "$36 maximum per day",
+      "prebookRate": "",
+      "hourlyOrIncrement": "$2 per 20-minute interval",
+      "rateNotes": "Official rates as listed on 2026-12-03. Intended for dropping off or picking up passengers. The first 20 minutes are free. FLL says curbside valet and self-parking may temporarily close during peak travel periods when they reach capacity and reopen when spaces become available; it posts updates on X and Facebook, and the FLL Airport App shows real-time parking availability.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.broward.org/airport/passengers/Parking",
+      "visitNotes": "For pickups and drop-offs; use Long-Term Parking for trips. The free Cell Phone Waiting Area (under 30 minutes) is under the main entrance roadway; if it is full, Broward County directs drivers to Short-Term Parking.",
+      "sources": [
+        {
+          "label": "Official FLL Parking page (Broward County Aviation Department)",
+          "url": "https://www.broward.org/airport/passengers/Parking"
+        },
+        {
+          "label": "Broward County news release “FLL Expects Robust Thanksgiving Travel Activity” (November 23, 2026)",
+          "url": "https://webapps.broward.org/newsrelease/View.aspx?intMessageId=16328"
+        }
+      ],
+      "rateAsOf": "2026-12-03",
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Curbside Valet Parking",
+      "category": "official",
+      "area": "Upper-level (Departures) roadway at the west ends of Terminal 1 and Terminal 4",
+      "address": "",
+      "access": "Valet stations at the curb: one serves Terminals 1 and 2, the other Terminals 3 and 4",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "FLL’s parking page does not publish garage operating hours."
+      },
+      "driveUpDailyMax": "$30 per day",
+      "prebookRate": "",
+      "hourlyOrIncrement": "Not published",
+      "rateNotes": "Official rates as listed on 2026-12-03. Valet may temporarily close when it reaches capacity during peak periods.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.broward.org/airport/passengers/Parking",
+      "visitNotes": "Two curbside valet stations on the Departures level.",
+      "sources": [
+        {
+          "label": "Official FLL Parking page (Broward County Aviation Department)",
+          "url": "https://www.broward.org/airport/passengers/Parking"
+        },
+        {
+          "label": "Broward County news release “FLL Expects Robust Thanksgiving Travel Activity” (November 23, 2026)",
+          "url": "https://webapps.broward.org/newsrelease/View.aspx?intMessageId=16328"
+        }
+      ],
+      "rateAsOf": "2026-12-03",
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "name": "Overflow Parking Lot (peak periods only)",
+      "category": "official",
+      "area": "West side of the airport, off SW 42nd St near Anglers Ave",
+      "address": "2755 SW 42nd St., Fort Lauderdale, FL 33312",
+      "access": "Free shuttle with stops on the upper-level airport roadway between Terminals 1 and 2 and between Terminals 3 and 4",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "FLL’s parking page does not publish garage operating hours."
+      },
+      "driveUpDailyMax": "$10 per day flat rate",
+      "prebookRate": "",
+      "hourlyOrIncrement": "Flat daily rate",
+      "rateNotes": "Official rates as listed on 2026-12-03. Seven-day maximum stay; credit card payment preferred. The lot accepts entries only when on-site parking reaches capacity during the peak season.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.broward.org/airport/passengers/Parking",
+      "visitNotes": "Allow at least 45–60 extra minutes to park and catch the shuttle. Directions from Broward County: south on Perimeter Road to Griffin Road, west on Griffin past I-95 to Anglers Avenue, right (north), then left (west) on SW 42nd Street and follow the orange signs. Watch FLL’s X and Facebook pages to see when it is open.",
+      "sources": [
+        {
+          "label": "Official FLL Parking page (Broward County Aviation Department)",
+          "url": "https://www.broward.org/airport/passengers/Parking"
+        },
+        {
+          "label": "Broward County news release “FLL Expects Robust Thanksgiving Travel Activity” (November 23, 2026)",
+          "url": "https://webapps.broward.org/newsrelease/View.aspx?intMessageId=16328"
+        }
+      ],
+      "rateAsOf": "2026-12-03",
+      "lastChecked": "2026-12-03"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "name": "Park By The Ports (FLL Airport Parking)",
+      "area": "Casino @ Dania Beach parking lot, Fronton Blvd, Dania Beach; the operator says about 5 minutes from FLL",
+      "address": "100 Fronton Blvd., Dania Beach, FL 33004",
+      "phone": "954.727.5566",
+      "website": "https://www.parkbytheports.com/fll-parking/",
+      "bookingUrl": "https://www.parkbytheports.com/fll-parking/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator’s FAQ says “We operate 24/7.” Its 2026 holiday notice lists shuttle closures: Christmas (Thursday, December 24 at 8:00 PM until Saturday, December 26 at 6:00 AM) and New Year’s (Thursday, December 31 at 8:00 PM until Friday, January 1 at 8:00 AM). During those closures you may still park (leave your printed reservation on the dashboard and take a rideshare to the airport); vehicle pick-up stays available 24/7."
+      },
+      "shuttle": "Complimentary on-demand shuttle to and from FLL 24/7 for up to four passengers per vehicle; each additional passenger is $10 round trip, per the operator. On return, request the shuttle through the link you get at check-in (do not call); pickup is only at the waiting areas between Terminals 1 and 2 and between Terminals 3 and 4 on the arrivals (ground) level.",
+      "offers": [
+        "Self parking (you keep your keys)",
+        "Guaranteed spot with reservation",
+        "Complimentary 24/7 on-demand shuttle",
+        "Luggage assistance",
+        "Jump starts and tire pumps"
+      ],
+      "offersNotes": "RV and boat-trailer parking is prohibited. The operator says reservations are not required but are highly recommended, and that it does sell out. Cancel at least 24 hours before the reservation start for a full refund.",
+      "visitNotes": "Check in at the orange trailer in the northeast corner of the Casino @ Dania Beach parking lot (by the white tent) before parking. The operator recommends arriving at the lot 30–45 minutes before you want to be at the airport. Casino security also patrols the lot, per the FAQ.",
+      "feeNotes": "The operator pages do not publish a dated rate; the price is quoted in the online booking tool.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Park By The Ports FLL Airport Parking page",
+          "url": "https://www.parkbytheports.com/fll-parking/"
+        },
+        {
+          "label": "Park By The Ports FLL FAQ",
+          "url": "https://www.parkbytheports.com/fll-parking/fll-faq/"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "Park ’N Go (Ft. Lauderdale Airport)",
+      "area": "Eller Drive off I-595 at the Port Everglades exit, Fort Lauderdale; 2.0 miles to the airport per The Parking Spot partner page",
+      "address": "1101 Eller Drive, Ft. Lauderdale, FL 33316",
+      "phone": "954-852-7700",
+      "website": "https://www.bookparkngo.com/locations/7",
+      "bookingUrl": "https://www.bookparkngo.com/locations/7",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator page says “Open 24/7/365.”"
+      },
+      "shuttle": "Free shuttle meets you at your vehicle and the driver helps with luggage, per the operator. Keep the yellow slip the attendant gives you. For the return, you must call for pickup; the shuttle does not stage at the airport pickup locations.",
+      "offers": [
+        "Free shuttle from your vehicle to the airport",
+        "Luggage help",
+        "Online reservations",
+        "Uncovered valet (listed on The Parking Spot partner page)"
+      ],
+      "offersNotes": "The operator says that during peak travel times the lot may be full and staff may valet park your car and hold your keys; a reservation guarantees parking but not self-parking. If a flight delay extends your stay, it honors your booked daily rate for the extra days and collects the balance at exit. The Parking Spot lists Park ’N Go as a partner location (not owned or operated by The Parking Spot).",
+      "visitNotes": "Rates may vary during peak travel times; the operator says booking ahead online usually gets the best price. Email: fll_general@parkngo.us.",
+      "feeNotes": "The operator page does not publish a dated rate; your price depends on dates in the reservation tool.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Park ’N Go Ft. Lauderdale Airport location page",
+          "url": "https://www.bookparkngo.com/locations/7"
+        },
+        {
+          "label": "The Parking Spot Fort Lauderdale partner page",
+          "url": "https://www.theparkingspot.com/locations/fort-lauderdale"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hotel Dello Fort Lauderdale Airport, Tapestry Collection by Hilton (Park, Stay, & Go)",
+      "area": "South Federal Hwy, Dania Beach (just south of FLL)",
+      "address": "28 South Federal Highway, Dania Beach, FL 33004",
+      "phone": "+1 954-773-7174",
+      "website": "https://www.hilton.com/en/hotels/fllipup-hotel-dello-fort-lauderdale-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/fllipup-hotel-dello-fort-lauderdale-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary FLL shuttle, per the hotel information page (hours not published).",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "FLL airport shuttle (see shuttle details)"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; some hotels also serve nearby cruise ports; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. Shuttle hours are not published, so confirm against early or late flights.",
+      "feeNotes": "As listed on 2026-12-03 on the hotel information page: self-parking $10.00 per day; covered and secured parking available; no valet; no EV charging. Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Hotel Dello Fort Lauderdale Airport, Tapestry Collection by Hilton offers page",
+          "url": "https://www.hilton.com/en/hotels/fllipup-hotel-dello-fort-lauderdale-airport/offers/"
+        },
+        {
+          "label": "Hotel Dello Fort Lauderdale Airport, Tapestry Collection by Hilton hotel information page",
+          "url": "https://www.hilton.com/en/hotels/fllipup-hotel-dello-fort-lauderdale-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hampton Inn Ft. Lauderdale Airport North Cruise Port (Park, Stay, & Go)",
+      "area": "SW 12th Ave, Fort Lauderdale (north of FLL)",
+      "address": "2301 SW 12th Avenue, Fort Lauderdale, FL 33315",
+      "phone": "+1 954-524-9900",
+      "website": "https://www.hilton.com/en/hotels/fllanhx-hampton-ft-lauderdale-airport-north-cruise-port/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/fllanhx-hampton-ft-lauderdale-airport-north-cruise-port/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary FLL shuttle, 6 AM – 11 PM, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "FLL airport shuttle (see shuttle details)"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; some hotels also serve nearby cruise ports; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The shuttle does not run overnight, so check it against early or late flights.",
+      "feeNotes": "As listed on 2026-12-03 on the hotel information page: self-parking $10.00 per day (uncovered; no valet); on-site EV charging. Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Hampton Inn Ft. Lauderdale Airport North Cruise Port offers page",
+          "url": "https://www.hilton.com/en/hotels/fllanhx-hampton-ft-lauderdale-airport-north-cruise-port/offers/"
+        },
+        {
+          "label": "Hampton Inn Ft. Lauderdale Airport North Cruise Port hotel information page",
+          "url": "https://www.hilton.com/en/hotels/fllanhx-hampton-ft-lauderdale-airport-north-cruise-port/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hampton Inn & Suites Ft. Lauderdale Airport/South Cruise Port (Park, Stay, & Go)",
+      "area": "Stirling Rd, Hollywood (southwest of FLL)",
+      "address": "2500 Stirling Road, Hollywood, FL 33020",
+      "phone": "+1 954-922-0011",
+      "website": "https://www.hilton.com/en/hotels/fllaphx-hampton-suites-ft-lauderdale-airport-south-cruise-port/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/fllaphx-hampton-suites-ft-lauderdale-airport-south-cruise-port/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary FLL shuttle, 5:30 AM – 11 PM, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "FLL airport shuttle (see shuttle details)"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; some hotels also serve nearby cruise ports; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The shuttle does not run overnight, so check it against early or late flights.",
+      "feeNotes": "As listed on 2026-12-03 on the hotel information page: self-parking complimentary (uncovered; no valet); on-site EV charging. Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Hampton Inn & Suites Ft. Lauderdale Airport/South Cruise Port offers page",
+          "url": "https://www.hilton.com/en/hotels/fllaphx-hampton-suites-ft-lauderdale-airport-south-cruise-port/offers/"
+        },
+        {
+          "label": "Hampton Inn & Suites Ft. Lauderdale Airport/South Cruise Port hotel information page",
+          "url": "https://www.hilton.com/en/hotels/fllaphx-hampton-suites-ft-lauderdale-airport-south-cruise-port/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Homewood Suites by Hilton Ft. Lauderdale Airport-Cruise Port (Park, Stay, & Go)",
+      "area": "Griffin Rd, Dania Beach (just south of FLL)",
+      "address": "2061 Griffin Road, Dania Beach, FL 33312",
+      "phone": "+1 954-967-9063",
+      "website": "https://www.hilton.com/en/hotels/fllarhw-homewood-suites-ft-lauderdale-airport-cruise-port/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/fllarhw-homewood-suites-ft-lauderdale-airport-cruise-port/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary 24-hour FLL shuttle, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "FLL airport shuttle (see shuttle details)"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; some hotels also serve nearby cruise ports; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking.",
+      "feeNotes": "As listed on 2026-12-03 on the hotel information page: self-parking $10.00 per day (uncovered, secured; no valet). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Homewood Suites by Hilton Ft. Lauderdale Airport-Cruise Port offers page",
+          "url": "https://www.hilton.com/en/hotels/fllarhw-homewood-suites-ft-lauderdale-airport-cruise-port/offers/"
+        },
+        {
+          "label": "Homewood Suites by Hilton Ft. Lauderdale Airport-Cruise Port hotel information page",
+          "url": "https://www.hilton.com/en/hotels/fllarhw-homewood-suites-ft-lauderdale-airport-cruise-port/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Tru by Hilton Ft. Lauderdale Airport (Park, Stay, & Go)",
+      "area": "North Federal Hwy, Dania Beach (just south of FLL)",
+      "address": "44 N Federal Highway, Dania Beach, FL 33004",
+      "phone": "+1 754-232-1200",
+      "website": "https://www.hilton.com/en/hotels/fllftru-tru-ft-lauderdale-aiport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/fllftru-tru-ft-lauderdale-aiport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary FLL shuttle, 24/7, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "FLL airport shuttle (see shuttle details)"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; some hotels also serve nearby cruise ports; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. The hotel information page lists valet only (no self-parking).",
+      "feeNotes": "As listed on 2026-12-03 on the hotel information page: self-parking not available; valet parking $15.00 (uncovered, secured). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Tru by Hilton Ft. Lauderdale Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/fllftru-tru-ft-lauderdale-aiport/offers/"
+        },
+        {
+          "label": "Tru by Hilton Ft. Lauderdale Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/fllftru-tru-ft-lauderdale-aiport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Embassy Suites by Hilton Fort Lauderdale 17th Street (Park, Stay, & Go)",
+      "area": "SE 17th St, Fort Lauderdale (near Port Everglades, north of FLL)",
+      "address": "1100 SE 17th Street, Fort Lauderdale, FL 33316",
+      "phone": "+1 954-527-2700",
+      "website": "https://www.hilton.com/en/hotels/fllsoes-embassy-suites-fort-lauderdale-17th-street/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/fllsoes-embassy-suites-fort-lauderdale-17th-street/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "FLL shuttle for a fee: 6 AM – 10 PM, $15 per person shared, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "FLL airport shuttle (see shuttle details)"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; some hotels also serve nearby cruise ports; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. Unlike the other hotels here, its airport shuttle is not free ($15 per person per the hotel information page), and it does not run overnight.",
+      "feeNotes": "As listed on 2026-12-03 on the hotel information page: self-parking $36.00 per day; valet $41.00 (uncovered). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-03",
+      "sources": [
+        {
+          "label": "Embassy Suites by Hilton Fort Lauderdale 17th Street offers page",
+          "url": "https://www.hilton.com/en/hotels/fllsoes-embassy-suites-fort-lauderdale-17th-street/offers/"
+        },
+        {
+          "label": "Embassy Suites by Hilton Fort Lauderdale 17th Street hotel information page",
+          "url": "https://www.hilton.com/en/hotels/fllsoes-embassy-suites-fort-lauderdale-17th-street/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    }
+  ]
+}
