@@ -1,0 +1,584 @@
+{
+  "slug": "ny-lga",
+  "city": "New York",
+  "citySlug": "lga",
+  "state": "NY",
+  "stateName": "New York",
+  "airportCode": "LGA",
+  "airportName": "LaGuardia Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-04",
+  "intro": "This page covers LGA’s official parking, with rates copied on December 4, 2026 from the Port Authority’s LGA parking page: the reservation-only Prepaid Economy lot (as low as $40 per day prebooked) and the Terminal A, B and C lots ($75, $80 and $89 drive-up daily maximums; prebook as low as $50–$60). LGA says pre-booking at least 3 hours ahead saves money and guarantees a spot. Below are nine off-airport options that publish their own pages: three shuttle lots in East Elmhurst (AirPark LaGuardia, Parking Systems LGA at the Aloft/Ibis hotels, and ARB Parking LGA) and six hotels near the airport. LGA lists three authorized off-airport providers — AirPark LaGuardia, Hyatt Place Flushing and Sheraton LaGuardia East — and those are flagged. Two Hilton hotels list Hilton’s Park, Stay, & Go package. Hotel parking terms vary and several hotels do not publish package details. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://parking.laguardiaairport.com/book/LGA/Parking",
+  "officialLots": [
+    {
+      "name": "Prepaid Economy Parking",
+      "category": "official",
+      "area": "On-airport economy lot (reservation only)",
+      "address": "",
+      "access": "LGA’s parking page does not say how to reach the terminals from this lot; the airport’s All Terminals Shuttle connects terminals, parking and rental cars.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "LGA’s parking page does not publish lot operating hours."
+      },
+      "driveUpDailyMax": "Drive-up not available (N/A)",
+      "prebookRate": "As low as $40 per day",
+      "hourlyOrIncrement": "",
+      "rateNotes": "Official rates as listed on 2026-12-04. LGA says to book at least 3 hours in advance to save money and guarantee a spot, and strongly encourages pre-booking for stays over three hours. Vehicles parked more than 30 days must be registered with ABM Parking at +1 (718) 533-3850 or they will be towed. This lot is only available by pre-paid reservation made at least 3 hours in advance.",
+      "heightRestriction": "",
+      "reservationRequired": true,
+      "bookingUrl": "https://parking.laguardiaairport.com/book/LGA/Parking",
+      "visitNotes": "Reservation only — you cannot drive up without a booking.",
+      "sources": [
+        {
+          "label": "Official LGA parking page (Port Authority of New York and New Jersey)",
+          "url": "https://www.laguardiaairport.com/to-from-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Terminal A Parking",
+      "category": "official",
+      "area": "On-airport lot at Terminal A",
+      "address": "",
+      "access": "Closest lot to Terminal A, per LGA; the All Terminals Shuttle connects terminals and parking.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "LGA’s parking page does not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$75 24-hour maximum",
+      "prebookRate": "As low as $50 per day",
+      "hourlyOrIncrement": "$5 first half hour; $10 each additional half hour or fraction (over three hours stay)",
+      "rateNotes": "Official rates as listed on 2026-12-04. LGA says to book at least 3 hours in advance to save money and guarantee a spot, and strongly encourages pre-booking for stays over three hours. Vehicles parked more than 30 days must be registered with ABM Parking at +1 (718) 533-3850 or they will be towed. Cash and E-ZPass Plus are not accepted in this lot.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.laguardiaairport.com/book/LGA/Parking",
+      "visitNotes": "Free motorcycle parking (10 spots) is signed toward Terminal A at Parking P7.",
+      "sources": [
+        {
+          "label": "Official LGA parking page (Port Authority of New York and New Jersey)",
+          "url": "https://www.laguardiaairport.com/to-from-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Terminal B Parking (garage)",
+      "category": "official",
+      "area": "On-airport covered garage at Terminal B",
+      "address": "",
+      "access": "Closest lot to Terminal B, per LGA.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "LGA’s parking page does not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$80 24-hour maximum",
+      "prebookRate": "As low as $55 per day",
+      "hourlyOrIncrement": "$5 first half hour; $10 each additional half hour or fraction (over three hours stay)",
+      "rateNotes": "Official rates as listed on 2026-12-04. LGA says to book at least 3 hours in advance to save money and guarantee a spot, and strongly encourages pre-booking for stays over three hours. Vehicles parked more than 30 days must be registered with ABM Parking at +1 (718) 533-3850 or they will be towed. LGA says this lot is covered. E-ZPass Plus is accepted.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.laguardiaairport.com/book/LGA/Parking",
+      "visitNotes": "Level II EV charging: 4 ChargePoint ports on Level 4 of the Terminal B garage.",
+      "sources": [
+        {
+          "label": "Official LGA parking page (Port Authority of New York and New Jersey)",
+          "url": "https://www.laguardiaairport.com/to-from-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    },
+    {
+      "name": "Terminal C Parking (garage)",
+      "category": "official",
+      "area": "On-airport covered garage at Terminal C",
+      "address": "",
+      "access": "Closest lot to Terminal C, per LGA; access to the terminal through Level 3 (Security Checkpoint).",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "LGA’s parking page does not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$89 24-hour maximum",
+      "prebookRate": "As low as $60 per day",
+      "hourlyOrIncrement": "$6 first half hour; $12 each additional half hour or fraction (over three hours stay)",
+      "rateNotes": "Official rates as listed on 2026-12-04. LGA says to book at least 3 hours in advance to save money and guarantee a spot, and strongly encourages pre-booking for stays over three hours. Vehicles parked more than 30 days must be registered with ABM Parking at +1 (718) 533-3850 or they will be towed. LGA says this lot is covered. E-ZPass Plus is accepted.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.laguardiaairport.com/book/LGA/Parking",
+      "visitNotes": "Level II EV charging: 6 ChargePoint ports on Level 2 and 5 on Level 1 of the Terminal C garage.",
+      "sources": [
+        {
+          "label": "Official LGA parking page (Port Authority of New York and New Jersey)",
+          "url": "https://www.laguardiaairport.com/to-from-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-04",
+      "lastChecked": "2026-12-04"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "name": "AirPark LaGuardia",
+      "area": "Ditmars Blvd, East Elmhurst (next to LGA)",
+      "address": "99-11 Ditmars Blvd., East Elmhurst, NY 11369",
+      "phone": "(718) 898-8400",
+      "website": "https://airparklga.com/",
+      "bookingUrl": "https://airparklga.com/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator says the lot is open 24 hours, 7 days a week. Emergency line: (718) 869-0227."
+      },
+      "shuttle": "Free shuttle vans 24/7 to and from every LaGuardia terminal, per the operator. On return, call the number on your claim check after you have your luggage and the shuttle picks you up at the curb.",
+      "offers": [
+        "Free online reservation, no credit card (pay at the lot)",
+        "Free 24/7 shuttle to every terminal",
+        "Rewards points toward free days"
+      ],
+      "offersNotes": "LGA’s official parking page lists AirPark LaGuardia as an authorized off-airport parking provider. The operator advertises a web special, “Every 4th Day Free” (code AP4TH), which cannot be combined with other offers.",
+      "visitNotes": "GPS users should enter the full “99-11” street number, the operator says. The lot is described as well lit and camera-monitored around the clock.",
+      "feeNotes": "The operator page does not publish a dated daily rate; the price is quoted in the reservation tool.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "AirPark LaGuardia homepage",
+          "url": "https://airparklga.com/"
+        },
+        {
+          "label": "Official LGA authorized off-airport list",
+          "url": "https://www.laguardiaairport.com/to-from-airport/parking"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "Parking Systems LGA (at the Aloft and Ibis hotels)",
+      "area": "Ditmars Blvd, East Elmhurst (within the Aloft LGA / Ibis hotels)",
+      "address": "100-15 Ditmars Blvd, East Elmhurst, NY 11369",
+      "phone": "(718) 751-6456",
+      "website": "https://www.parklga.com/",
+      "bookingUrl": "https://www.parklga.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Lot hours are not published; the operator says its shuttle runs 24/7."
+      },
+      "shuttle": "Free shuttle 24/7, per Parking Systems. Shuttle pick-up points: Terminal A at the Marine Air Terminal (JetBlue sign); Terminal B upstairs at Departures in front of United Airlines (outer lane); Terminal C upstairs at Departures between doors 15 and 16. Call (718) 751-6456 (shuttle request line on parklga.com: (718) 512-0248) after you have your luggage, and look for the Aloft/Ibis shuttle.",
+      "offers": [
+        "Long-term self parking",
+        "Free 24/7 shuttle",
+        "Luggage assistance"
+      ],
+      "offersNotes": "Online reservations require a 2-day minimum, and there are no in/out privileges, per parklga.com. The operator describes the lot as fenced with CCTV.",
+      "visitNotes": "Parking Systems calls it the closest lot to the LGA terminals (0.3 miles). 24/7 grab-and-go meals are available in the hotel.",
+      "feeNotes": "No dated rate is published on the operator pages; book through parklga.com for a quote.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "Park LGA (Parking Systems LGA) homepage",
+          "url": "https://www.parklga.com/"
+        },
+        {
+          "label": "Parking Systems airport page",
+          "url": "https://www.parkingsystems.com/airport"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "ARB Parking LGA (also marketed as Carvia Parking LGA)",
+      "area": "23rd Ave, East Elmhurst (about 500 meters from LGA)",
+      "address": "90-01 23rd Ave, East Elmhurst, NY 11369",
+      "phone": "(848) 350-0288",
+      "website": "https://www.arbpark.com/location/lga",
+      "bookingUrl": "https://www.arbpark.com/location/lga",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "ARB’s LGA FAQ says the lot is open and staffed 24 hours a day, 7 days a week."
+      },
+      "shuttle": "Free air-conditioned shuttle leaves every 5 minutes, 24/7, seating up to 12 passengers; about 5–7 minutes to any LGA terminal, per ARB’s FAQ (the Carvia Parking site says every 15 minutes). On return, tap the pickup link from your check-in text or call (848) 350-0288.",
+      "offers": [
+        "Valet parking",
+        "Free 24/7 shuttle",
+        "Free reservation, pay at the lot",
+        "Free cancellation before arrival"
+      ],
+      "offersNotes": "ARB’s FAQ describes valet parking in a paved, gated, fenced and camera-monitored lot; your car is photographed at check-in. Carvia Parking’s site lists the same address and phone number, so we list them once. LGA’s official page does not list this operator as authorized.",
+      "visitNotes": "Plan to reach the lot at least 2 hours before your flight, the operator says. Indoor and outdoor waiting areas, restroom, water and phone charging on site.",
+      "feeNotes": "As listed on 2026-12-04 in ARB’s LGA FAQ: small and midsize SUVs cost $6 more per day; large SUVs, minivans, vans and trucks $10 more per day. Parking is charged in 24-hour periods from check-in; extra time is paid at the lot. Pay by cash or card at the lot. No dated base rate is published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "ARB Parking LGA FAQ",
+          "url": "https://www.arbpark.com/Home/FAQ_LGA"
+        },
+        {
+          "label": "ARB Parking LGA location page",
+          "url": "https://www.arbpark.com/location/lga"
+        },
+        {
+          "label": "Carvia Parking LGA homepage",
+          "url": "https://carviaparking.com/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Sheraton LaGuardia East Hotel",
+      "area": "39th Ave, Flushing (about 3 miles from LGA)",
+      "address": "135-20 39th Avenue, Flushing, New York, USA, 11354",
+      "phone": "+1 718-460-6666",
+      "website": "https://www.marriott.com/en-us/hotels/lgasi-sheraton-laguardia-east-hotel/overview/",
+      "bookingUrl": "https://www.marriott.com/en-us/hotels/lgasi-sheraton-laguardia-east-hotel/overview/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The overview page lists 24-hour services but no parking hours."
+      },
+      "shuttle": "Complimentary LGA airport shuttle, on request at +1 718-460-6666, per the hotel page. No JFK shuttle.",
+      "offers": [
+        "Valet parking (hotel guests)",
+        "Complimentary LGA shuttle on request"
+      ],
+      "offersNotes": "LGA’s official parking page lists Sheraton LaGuardia East Hotel as an authorized off-airport parking option. The hotel page does not describe a park-and-fly package or the terms for leaving a car during a trip, so call to confirm.",
+      "visitNotes": "There is no self parking on site. The page says the hotel has no EV charging; pets up to 60 lbs are welcome with a $150 cleaning fee.",
+      "feeNotes": "As listed on 2026-12-04 on the hotel page: hotel guest valet $20.00 per night; oversized vehicles an extra $6.00 per night. Not a live quote.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "Official Sheraton LaGuardia East Hotel page",
+          "url": "https://www.marriott.com/en-us/hotels/lgasi-sheraton-laguardia-east-hotel/overview/"
+        },
+        {
+          "label": "Official LGA authorized off-airport list",
+          "url": "https://www.laguardiaairport.com/to-from-airport/parking"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hyatt Place Flushing/LaGuardia Airport",
+      "area": "39th Ave, Flushing (near the Flushing–Main Street area)",
+      "address": "133-42 39th Avenue, Flushing, NY 11354",
+      "phone": "+1 718 888 1234",
+      "website": "https://www.hyatt.com/hyatt-place/en-US/nyczf-hyatt-place-flushing-laguardia-airport",
+      "bookingUrl": "https://www.hyatt.com/hyatt-place/en-US/nyczf-hyatt-place-flushing-laguardia-airport",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published on the hotel page."
+      },
+      "shuttle": "The official hotel page we checked does not describe an airport shuttle, so call the hotel to confirm transportation to LGA.",
+      "offers": [
+        "Valet parking listed among hotel amenities"
+      ],
+      "offersNotes": "LGA’s official parking page lists Hyatt Place Flushing as an authorized off-airport parking option. The hotel page lists valet parking but no park-and-fly package terms or rates.",
+      "visitNotes": "Call +1 718 888 1234 to ask about leaving a car for the length of a trip.",
+      "feeNotes": "No parking rate is published on the official hotel page.",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": true,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "Official Hyatt Place Flushing/LaGuardia Airport page",
+          "url": "https://www.hyatt.com/hyatt-place/en-US/nyczf-hyatt-place-flushing-laguardia-airport"
+        },
+        {
+          "label": "Official LGA authorized off-airport list",
+          "url": "https://www.laguardiaairport.com/to-from-airport/parking"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hampton Inn New York - LaGuardia Airport (Park, Stay, & Go)",
+      "area": "Ditmars Blvd, East Elmhurst (next to LGA)",
+      "address": "102-40 Ditmars Blvd, East Elmhurst, New York, 11369",
+      "phone": "+1 718-672-6600",
+      "website": "https://www.hilton.com/en/hotels/nyclahx-hampton-new-york-laguardia-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/nyclahx-hampton-new-york-laguardia-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary LaGuardia Airport shuttle; call for pick-up, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Covered self-parking",
+        "EV charging on site",
+        "Complimentary LGA shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists Park, Stay, & Go; Hilton says it is available at participating hotels, so confirm when booking. Self-parking is covered with in/out privileges; no valet. Pets allowed (dog or cat, fee applies).",
+      "feeNotes": "As listed on 2026-12-04 on the hotel information page: self-parking $30.00 per day. Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "Hampton Inn New York - LaGuardia Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/nyclahx-hampton-new-york-laguardia-airport/offers/"
+        },
+        {
+          "label": "Hampton Inn New York - LaGuardia Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/nyclahx-hampton-new-york-laguardia-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "DoubleTree by Hilton New York LaGuardia Airport (Park, Stay, & Go)",
+      "area": "Ditmars Blvd, East Elmhurst (across the highway from LGA)",
+      "address": "104-04 Ditmars Blvd., East Elmhurst, New York, 11369",
+      "phone": "+1 718-457-6300",
+      "website": "https://www.hilton.com/en/hotels/nyclgdt-doubletree-new-york-laguardia-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/nyclgdt-doubletree-new-york-laguardia-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Free LaGuardia Airport shuttle; call the property for pickup, per the hotel page. No JFK or Newark shuttle.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Park & Stay offer (daily parking each night of stay)",
+        "Covered self-parking",
+        "Complimentary LGA shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "The hotel’s offers page lists both Park, Stay, & Go and Park & Stay; confirm terms when booking. Self-parking is outdoor/indoor and covered, with in/out privileges; no valet. The hotel page says EV charging is nearby (0.01 miles), not on site. Pets not allowed.",
+      "feeNotes": "As listed on 2026-12-04 on the hotel page: self-parking $40.00 per day (as of 11/1/2026, per the page). Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "DoubleTree by Hilton New York LaGuardia Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/nyclgdt-doubletree-new-york-laguardia-airport/offers/"
+        },
+        {
+          "label": "DoubleTree by Hilton New York LaGuardia Airport hotel page",
+          "url": "https://www.hilton.com/en/hotels/nyclgdt-doubletree-new-york-laguardia-airport/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "New York LaGuardia Airport Marriott",
+      "area": "Ditmars Blvd, East Elmhurst (0.3 miles from LGA)",
+      "address": "102-05 Ditmars Boulevard, East Elmhurst, New York, USA, 11369",
+      "phone": "+1 718-565-8900",
+      "website": "https://www.marriott.com/en-us/hotels/lgaap-new-york-laguardia-airport-marriott/overview/",
+      "bookingUrl": "https://www.marriott.com/en-us/hotels/lgaap-new-york-laguardia-airport-marriott/overview/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The property lists 24-hour services; parking hours are not published."
+      },
+      "shuttle": "Complimentary LGA airport shuttle, per the official hotel page. No JFK or Newark shuttle.",
+      "offers": [
+        "On-site self parking",
+        "Long-term parking listed on the hotel page",
+        "Complimentary LGA shuttle"
+      ],
+      "offersNotes": "The official page lists “Long Term Parking” under parking but does not spell out a stay-and-park package or how many days are included, so we did not flag it as a park-and-fly package.",
+      "visitNotes": "The hotel says parking-lot availability is not guaranteed and no oversized vehicles, box trucks, tractor-trailer cabs or motor coaches are allowed. No EV charging; no pets (service animals only).",
+      "feeNotes": "As listed on 2026-12-04 on the hotel page: on-site self parking $40.00 per day. Not a live quote.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "Official New York LaGuardia Airport Marriott page",
+          "url": "https://www.marriott.com/en-us/hotels/lgaap-new-york-laguardia-airport-marriott/overview/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Holiday Inn Express LaGuardia ARPT",
+      "area": "Horace Harding Expwy, Flushing / Corona (south of LGA)",
+      "address": "113-10 Horace Harding Expressway, Flushing, NY 11368",
+      "phone": "+1-718-6990994",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/flushing/nycfl/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/flushing/nycfl/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "The hotel page says it does not offer free airport shuttle service; it lists a complimentary local area shuttle (see the hotel’s transportation page for details).",
+      "offers": [
+        "Park and Fly packages (limited availability)",
+        "On-site self parking for registered guests"
+      ],
+      "offersNotes": "The hotel page says “Park and Fly packages limited availability” but does not publish the terms; call ahead.",
+      "visitNotes": "Parking is for registered guests only; space is limited, so the hotel asks you to call ahead, and trucks and buses cannot park. No pets.",
+      "feeNotes": "As listed on 2026-12-04 on the hotel page: guest self parking $20.00 per night. Not a live quote.",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-04",
+      "sources": [
+        {
+          "label": "Official Holiday Inn Express LaGuardia ARPT page",
+          "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/flushing/nycfl/hoteldetail"
+        }
+      ]
+    }
+  ]
+}
