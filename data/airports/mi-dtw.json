@@ -1,0 +1,705 @@
+{
+  "slug": "mi-dtw",
+  "city": "Detroit",
+  "citySlug": "dtw",
+  "state": "MI",
+  "stateName": "Michigan",
+  "airportCode": "DTW",
+  "airportName": "Detroit Metropolitan Wayne County Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-05",
+  "intro": "This page covers DTW’s official parking, with rates copied on December 5, 2026 from the Wayne County Airport Authority’s parking pages: the Green Lot ($20 flat per 24 hours, credit card only, free shuttle to both terminals), Big Blue Deck and McNamara garage long-term ($23 and $32 daily maximums), short-term ($43 and $44) and McNamara valet ($51). DTW adds a 2.65% card processing fee and lists no way to reserve its lots. Below are nine off-airport options that publish their own pages: two shuttle lots on Merriman Road in Romulus (Qwik Park and Airlines Parking, both 24/7) and seven nearby hotels whose official pages describe a park-and-fly package or long-term parking. DTW does not publish a list of authorized off-airport operators, so none are flagged as authorized. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.metroairport.com/parking",
+  "officialLots": [
+    {
+      "name": "Green Lot (long-term surface lot)",
+      "category": "official",
+      "area": "On-airport surface lot (long term)",
+      "address": "",
+      "access": "Free shuttle between the Green Lot and the Ground Transportation Center at both terminals, per DTW.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "DTW’s parking pages do not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$20 flat per 24 hours",
+      "prebookRate": "No prebooking; DTW’s parking pages list no reservation option.",
+      "hourlyOrIncrement": "Flat $20 daily rate; additional or partial days after the first 24 hours are $20 each.",
+      "rateNotes": "Official rates as listed on 2026-12-05. DTW adds a 2.65% processing fee per credit or debit card transaction. DTW lists no way to reserve these lots; spaces are first come, first served. Parking hotline (24 hours): (800) 642-1978. Credit cards only in the Green Lot.",
+      "heightRestriction": "No height limit published; DTW sends vehicles over 8′2″ to the Green Lot.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.metroairport.com/parking/long-term-parking",
+      "visitNotes": "Vehicles taller than 7′ (and over 8′2″) can park here, per DTW.",
+      "sources": [
+        {
+          "label": "Official DTW long-term parking rates (Wayne County Airport Authority)",
+          "url": "https://www.metroairport.com/parking/long-term-parking"
+        },
+        {
+          "label": "Official DTW parking overview",
+          "url": "https://www.metroairport.com/parking"
+        },
+        {
+          "label": "Official DTW shuttle services page",
+          "url": "https://www.metroairport.com/shuttle-services"
+        }
+      ],
+      "rateAsOf": "2026-12-05",
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Big Blue Deck — Long-Term",
+      "category": "official",
+      "area": "On-airport parking structure (long term)",
+      "address": "",
+      "access": "DTW says free shuttles run between on-airport parking and the Ground Transportation Center at both terminals.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "DTW’s parking pages do not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$23 24-hour maximum",
+      "prebookRate": "No prebooking; DTW’s parking pages list no reservation option.",
+      "hourlyOrIncrement": "$4 first half hour, $6 to 1 hour, $7 to 1½ hours, $8 to 2 hours, then $4 per hour to $20 at 5 hours; $23 from 5 to 24 hours. Each additional or partial day after the first 24 hours is a flat $23.",
+      "rateNotes": "Official rates as listed on 2026-12-05. DTW adds a 2.65% processing fee per credit or debit card transaction. DTW lists no way to reserve these lots; spaces are first come, first served. Parking hotline (24 hours): (800) 642-1978.",
+      "heightRestriction": "Most areas of the parking structures cannot take vehicles over 7′0″; van-accessible spaces up to 8′2″ are on Level 2 near the B elevators (McNamara) and Level 1, zones A and B (Big Blue Deck), per DTW.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.metroairport.com/parking/long-term-parking",
+      "visitNotes": "EV charging at no extra cost: eight spots on Level 4 (enter through the Long Term lanes and follow the green EV signs).",
+      "sources": [
+        {
+          "label": "Official DTW long-term parking rates (Wayne County Airport Authority)",
+          "url": "https://www.metroairport.com/parking/long-term-parking"
+        },
+        {
+          "label": "Official DTW EV parking page",
+          "url": "https://www.metroairport.com/parking/electric-vehicle-parking"
+        },
+        {
+          "label": "Official DTW parking overview",
+          "url": "https://www.metroairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-05",
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "McNamara Parking Garage — Long-Term",
+      "category": "official",
+      "area": "On-airport parking structure at McNamara Terminal (long term)",
+      "address": "",
+      "access": "DTW says free shuttles run between on-airport parking and the Ground Transportation Center at both terminals.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "DTW’s parking pages do not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$32 24-hour maximum",
+      "prebookRate": "No prebooking; DTW’s parking pages list no reservation option.",
+      "hourlyOrIncrement": "$4 first half hour, $6 to 1 hour, $7 to 1½ hours, $8 to 2 hours, then $4 per hour to $28 at 7 hours; $32 from 7 to 24 hours. Each additional or partial day after the first 24 hours is a flat $32.",
+      "rateNotes": "Official rates as listed on 2026-12-05. DTW adds a 2.65% processing fee per credit or debit card transaction. DTW lists no way to reserve these lots; spaces are first come, first served. Parking hotline (24 hours): (800) 642-1978.",
+      "heightRestriction": "Most areas of the parking structures cannot take vehicles over 7′0″; van-accessible spaces up to 8′2″ are on Level 2 near the B elevators (McNamara) and Level 1, zones A and B (Big Blue Deck), per DTW.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.metroairport.com/parking/long-term-parking",
+      "visitNotes": "EV charging at no extra cost: eight spots on Level 8 (enter from the departure-level Long Term entrance).",
+      "sources": [
+        {
+          "label": "Official DTW long-term parking rates (Wayne County Airport Authority)",
+          "url": "https://www.metroairport.com/parking/long-term-parking"
+        },
+        {
+          "label": "Official DTW EV parking page",
+          "url": "https://www.metroairport.com/parking/electric-vehicle-parking"
+        },
+        {
+          "label": "Official DTW parking overview",
+          "url": "https://www.metroairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-05",
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "Big Blue Deck — Short-Term",
+      "category": "official",
+      "area": "On-airport parking structure (short term)",
+      "address": "",
+      "access": "DTW says free shuttles run between on-airport parking and the Ground Transportation Center at both terminals.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "DTW’s parking pages do not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$43 24-hour maximum",
+      "prebookRate": "No prebooking; DTW’s parking pages list no reservation option.",
+      "hourlyOrIncrement": "$4 first half hour, $6 to 1 hour, $7 to 1½ hours, $8 to 2 hours, then $4 per hour to $40 at 10 hours; $43 from 10 to 24 hours. Additional or partial days are a flat $43.",
+      "rateNotes": "Official rates as listed on 2026-12-05. DTW adds a 2.65% processing fee per credit or debit card transaction. DTW lists no way to reserve these lots; spaces are first come, first served. Parking hotline (24 hours): (800) 642-1978.",
+      "heightRestriction": "Most areas of the parking structures cannot take vehicles over 7′0″; van-accessible spaces up to 8′2″ are on Level 2 near the B elevators (McNamara) and Level 1, zones A and B (Big Blue Deck), per DTW.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.metroairport.com/parking/short-term-parking",
+      "visitNotes": "Short-term pricing is meant for pickups and short visits; long-term sections of the same deck are cheaper for trips.",
+      "sources": [
+        {
+          "label": "Official DTW short-term parking rates",
+          "url": "https://www.metroairport.com/parking/short-term-parking"
+        },
+        {
+          "label": "Official DTW parking overview",
+          "url": "https://www.metroairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-05",
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "McNamara Parking Garage — Short-Term",
+      "category": "official",
+      "area": "On-airport parking structure at McNamara Terminal (short term)",
+      "address": "",
+      "access": "DTW says free shuttles run between on-airport parking and the Ground Transportation Center at both terminals.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "DTW’s parking pages do not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$44 24-hour maximum",
+      "prebookRate": "No prebooking; DTW’s parking pages list no reservation option.",
+      "hourlyOrIncrement": "$4 first half hour, $6 to 1 hour, $7 to 1½ hours, $8 to 2 hours, then $4 per hour to $40 at 10 hours; $44 from 10 to 24 hours. Additional or partial days are a flat $44.",
+      "rateNotes": "Official rates as listed on 2026-12-05. DTW adds a 2.65% processing fee per credit or debit card transaction. DTW lists no way to reserve these lots; spaces are first come, first served. Parking hotline (24 hours): (800) 642-1978.",
+      "heightRestriction": "Most areas of the parking structures cannot take vehicles over 7′0″; van-accessible spaces up to 8′2″ are on Level 2 near the B elevators (McNamara) and Level 1, zones A and B (Big Blue Deck), per DTW.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.metroairport.com/parking/short-term-parking",
+      "visitNotes": "Short-term pricing is meant for pickups and short visits.",
+      "sources": [
+        {
+          "label": "Official DTW short-term parking rates",
+          "url": "https://www.metroairport.com/parking/short-term-parking"
+        },
+        {
+          "label": "Official DTW parking overview",
+          "url": "https://www.metroairport.com/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-05",
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "name": "McNamara Valet Parking",
+      "category": "official",
+      "area": "Valet at the McNamara Terminal parking deck",
+      "address": "",
+      "access": "Follow signs for Departures & Valet Parking; valet cars are stored on Level 6 of the monitored McNamara garage, and you pick up at the valet podium, per DTW.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "DTW’s parking pages do not publish lot operating hours."
+      },
+      "driveUpDailyMax": "$51 24-hour maximum",
+      "prebookRate": "No prebooking; DTW’s parking pages list no reservation option.",
+      "hourlyOrIncrement": "$12 for 0–2 hours, then $4 per hour to $48 at 11 hours; $51 from 11 to 24 hours. Additional or partial days are a flat $51.",
+      "rateNotes": "Official rates as listed on 2026-12-05. DTW adds a 2.65% processing fee per credit or debit card transaction. DTW lists no way to reserve these lots; spaces are first come, first served. Parking hotline (24 hours): (800) 642-1978. Valet is credit/debit card only (since June 22, 2026); pay through the text link or at the pay-on-foot machines in the valet lobby.",
+      "heightRestriction": "",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.metroairport.com/parking/valet-parking",
+      "visitNotes": "An attendant texts you a link at drop-off; use it to request your car when you land.",
+      "sources": [
+        {
+          "label": "Official DTW valet parking page",
+          "url": "https://www.metroairport.com/parking/valet-parking"
+        }
+      ],
+      "rateAsOf": "2026-12-05",
+      "lastChecked": "2026-12-05"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "name": "Qwik Park",
+      "area": "Merriman Rd, Romulus (about ¼ mile north of I-94)",
+      "address": "7782 Merriman Road, Romulus, MI 48174",
+      "phone": "(888) 844-7275",
+      "website": "https://qwikpark.com/",
+      "bookingUrl": "https://qwikpark.com/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Qwik Park’s contact page lists business hours as open 24/7, 365 days a year."
+      },
+      "shuttle": "Free shuttle 24/7 between the lot and the DTW terminals; Qwik Park says shuttles run continuously, typically every 10 to 15 minutes depending on traffic. Arrive at least 20 minutes before you want to be at ground transportation.",
+      "offers": [
+        "Self-park",
+        "Online reservations",
+        "Coupons (competitor coupons accepted at the current promotional rate)",
+        "Free 24/7 shuttle"
+      ],
+      "offersNotes": "DTW’s shuttle page says off-airport parking shuttles use the Ground Transportation Center at each terminal; DTW does not publish a list of authorized off-airport lots. Qwik Park’s Park, Stay & Fly partners are the Fairfield Inn (7800 Merriman Rd) and a Holiday Inn at 7680 Merriman Rd; packages cannot be combined with coupons.",
+      "visitNotes": "At the entrance window a team member asks your airline and directs you to a parking area. The lot is described as well lit and fenced. Cancel at least 24 hours ahead for a refund (service fees apply), per the FAQ.",
+      "feeNotes": "As listed on 2026-12-05: online rate $15.00 per day (date-based pricing); drive-up rate $16.00, charged per 24 hours. Not a live quote.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Qwik Park homepage",
+          "url": "https://qwikpark.com/"
+        },
+        {
+          "label": "Qwik Park rates page",
+          "url": "https://qwikpark.com/detroit-metro-airport-parking-rates/"
+        },
+        {
+          "label": "Qwik Park FAQ",
+          "url": "https://qwikpark.com/faq/"
+        },
+        {
+          "label": "Qwik Park contact page",
+          "url": "https://qwikpark.com/contact/"
+        },
+        {
+          "label": "Qwik Park Park, Stay & Fly page",
+          "url": "https://qwikpark.com/detroit-park-stay-and-fly/"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "Airlines Parking",
+      "area": "Merriman Rd, Romulus (I-94 exit 198)",
+      "address": "8325 Merriman Road, Romulus, MI 48174",
+      "phone": "(800) 300-9069",
+      "website": "https://airlinesparking.com/",
+      "bookingUrl": "https://airlinesparking.com/detroit-metro-airport-parking-rates/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Airlines Parking’s contact page lists hours as open 24 hours, 7 days a week."
+      },
+      "shuttle": "Free yellow shuttles 24 hours a day, 7 days a week, 365 days a year, with drop-off and pickup at the ground transportation area of every DTW terminal. Shuttles run continuously (no interval published). Arrive about 20 minutes before you want to be at the airport.",
+      "offers": [
+        "Outdoor self-park",
+        "Online reservations",
+        "Coupons",
+        "Park, Stay & Fly packages with partner hotels",
+        "Free 24/7 shuttle"
+      ],
+      "offersNotes": "Partner hotels on its Park, Stay & Fly page: Holiday Inn Detroit Metro Airport (8400 Merriman Rd), SpringHill Suites Detroit Metro Airport (8280 Merriman Rd) and La Quinta Inn & Suites Detroit Metro Airport (30847 Flynn Dr); packages cannot be combined with coupons and are booked through the hotel.",
+      "visitNotes": "No covered parking (all outdoor self-park). The lot is fenced, well lit and patrolled. Drivers load bags and gear up to 50 lb; pets ride in TSA-approved carriers. Cash and major cards accepted, no checks. Cancel at least 24 hours ahead for a full refund (service fees apply).",
+      "feeNotes": "As listed on 2026-12-05: online rate $15 per day (date-based pricing, $1 transaction fee); drive-up $16 per day, paid when you exit, calculated per 24 hours. Not a live quote.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Airlines Parking homepage",
+          "url": "https://airlinesparking.com/"
+        },
+        {
+          "label": "Airlines Parking rates page",
+          "url": "https://airlinesparking.com/detroit-metro-airport-parking-rates/"
+        },
+        {
+          "label": "Airlines Parking FAQ",
+          "url": "https://airlinesparking.com/dtw-airport-parking-faqs/"
+        },
+        {
+          "label": "Airlines Parking contact page",
+          "url": "https://airlinesparking.com/contact-airlines-parking/"
+        },
+        {
+          "label": "Airlines Parking Park, Stay & Fly page",
+          "url": "https://airlinesparking.com/park-stay-and-fly-detroit/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Fairfield Inn & Suites Detroit Metro Airport Romulus (Qwik Park package)",
+      "area": "Merriman Rd, Romulus (next to Qwik Park)",
+      "address": "7800 Merriman Road, Romulus, Michigan, USA, 48174",
+      "phone": "+1 734-467-7601",
+      "website": "https://www.marriott.com/en-us/hotels/dtwfr-fairfield-inn-and-suites-detroit-metro-airport-romulus/overview/",
+      "bookingUrl": "https://qwikpark.com/detroit-park-stay-and-fly/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary 24-hour DTW shuttle through Qwik Park, per the hotel page.",
+      "offers": [
+        "Park, Stay & Fly package with parking at Qwik Park",
+        "Complimentary 24-hour shuttle"
+      ],
+      "offersNotes": "The hotel page says all long-term parking carries a fee and is off site through Qwik Park (0.1 miles). Qwik Park lists the hotel as a Park, Stay & Fly partner; reserve the package by calling the hotel at (734) 467-7601. Packages cannot be combined with coupons.",
+      "visitNotes": "On-site parking is complimentary for overnight guests only. No EV charging; no pets. The hotel notes a renovation and that its pool has permanently closed.",
+      "feeNotes": "No package price is published; ask the hotel.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Official Fairfield Inn & Suites Detroit Metro Airport Romulus page",
+          "url": "https://www.marriott.com/en-us/hotels/dtwfr-fairfield-inn-and-suites-detroit-metro-airport-romulus/overview/"
+        },
+        {
+          "label": "Qwik Park Park, Stay & Fly page",
+          "url": "https://qwikpark.com/detroit-park-stay-and-fly/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Holiday Inn Detroit Metro Airport (Park N Fly packages)",
+      "area": "Merriman Rd, Romulus",
+      "address": "8400 Merriman Road, Romulus, MI 48174",
+      "phone": "+1-734-729-8400",
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/romulus/dttms/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/romulus/dttms/hoteldetail/directions",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary DTW airport shuttle, listed as available 12:00 AM – 12:00 AM, per the hotel’s parking & transportation page.",
+      "offers": [
+        "Park N Fly packages (pricing on request)",
+        "Complimentary airport shuttle"
+      ],
+      "offersNotes": "The hotel says long-term parking is not allowed on the property per city ordinance and points to its Park N Fly packages; IHG reward free nights do not include free long-term parking. Airlines Parking lists this hotel as a Park, Stay & Fly partner with parking at its Merriman Rd lot.",
+      "visitNotes": "Daily on-site self parking is complimentary for hotel customers, with in/out privileges.",
+      "feeNotes": "No package price is published on the hotel page.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Official Holiday Inn Detroit Metro Airport parking & transportation page",
+          "url": "https://www.ihg.com/holidayinn/hotels/us/en/romulus/dttms/hoteldetail/directions"
+        },
+        {
+          "label": "Airlines Parking Park, Stay & Fly page",
+          "url": "https://airlinesparking.com/park-stay-and-fly-detroit/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Sheraton Detroit Metro Airport (Park & Go)",
+      "area": "Merriman Rd, Romulus",
+      "address": "8000 Merriman Road, Romulus, Michigan, USA, 48174",
+      "phone": "+1 734-729-2600",
+      "website": "https://www.marriott.com/en-us/hotels/dtwms-sheraton-detroit-metro-airport/overview/",
+      "bookingUrl": "https://www.marriott.com/en-us/hotels/dtwms-sheraton-detroit-metro-airport/overview/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary scheduled DTW shuttle every 30 minutes, per the hotel page.",
+      "offers": [
+        "Park & Go package",
+        "On-site parking",
+        "Long-term parking listed",
+        "Complimentary shuttle every 30 minutes"
+      ],
+      "offersNotes": "The hotel page promotes a Park & Go package (stay the night before, with airport transportation) and lists long-term parking plus off-site parking at Qwik Park (0.5 miles); it does not publish package terms or how many days are included.",
+      "visitNotes": "No EV charging. Pets welcome (up to 2, 45 lb max; $75 non-refundable fee per stay).",
+      "feeNotes": "As listed on 2026-12-05 on the hotel page: on-site parking $10.00 per day. Package prices are not published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Official Sheraton Detroit Metro Airport page",
+          "url": "https://www.marriott.com/en-us/hotels/dtwms-sheraton-detroit-metro-airport/overview/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Detroit Metro Airport Marriott (Park Here Fly There)",
+      "area": "Flynn Dr, Romulus (0.5 miles from DTW)",
+      "address": "30559 Flynn Drive, Romulus, Michigan, USA, 48174",
+      "phone": "+1 734-729-7555",
+      "website": "https://www.marriott.com/en-us/hotels/dtwrm-detroit-metro-airport-marriott/overview/",
+      "bookingUrl": "https://www.marriott.com/en-us/hotels/dtwrm-detroit-metro-airport-marriott/overview/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary scheduled DTW shuttle; call +1 734-729-7555, per the hotel page.",
+      "offers": [
+        "Park Here Fly There rates (call the hotel)",
+        "On-site parking",
+        "Long-term parking listed"
+      ],
+      "offersNotes": "The hotel page says to call for Park Here Fly There rates and lists long-term parking, but does not publish the package terms.",
+      "visitNotes": "No EV charging. Pets welcome (up to 2, 45 lb max; $50 non-refundable fee per stay). The page also carries an older note saying guest parking is $5 per night; the current daily figure in its parking section is $10.",
+      "feeNotes": "As listed on 2026-12-05 on the hotel page: on-site parking $10.00 per day. Package prices are not published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Official Detroit Metro Airport Marriott page",
+          "url": "https://www.marriott.com/en-us/hotels/dtwrm-detroit-metro-airport-marriott/overview/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hampton Inn & Suites Detroit/Airport-Romulus (Park, Stay, & Go)",
+      "area": "Smith Rd, Romulus",
+      "address": "31700 Smith Road, Romulus, Michigan, 48174",
+      "phone": "+1 734-595-0033",
+      "website": "https://www.hilton.com/en/hotels/dttrmhx-hampton-suites-detroit-airport-romulus/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/dttrmhx-hampton-suites-detroit-airport-romulus/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary DTW shuttle; use the courtesy phone at the airport, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Free self-parking for guests",
+        "Complimentary airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "Self-parking is complimentary with in/out privileges; not covered or secured; no valet and no EV charging. Pets allowed (dog or cat, fee applies). Hilton says the offer is at participating hotels, so confirm when booking.",
+      "feeNotes": "Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Hampton Inn & Suites Detroit/Airport-Romulus offers page",
+          "url": "https://www.hilton.com/en/hotels/dttrmhx-hampton-suites-detroit-airport-romulus/offers/"
+        },
+        {
+          "label": "Hampton Inn & Suites Detroit/Airport-Romulus hotel information page",
+          "url": "https://www.hilton.com/en/hotels/dttrmhx-hampton-suites-detroit-airport-romulus/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Embassy Suites by Hilton Detroit Metro Airport (Park, Stay, & Go)",
+      "area": "Wickham Rd, Romulus",
+      "address": "8600 Wickham Road, Romulus, Michigan, 48174",
+      "phone": "+1 734-728-9200",
+      "website": "https://www.hilton.com/en/hotels/dethses-embassy-suites-detroit-metro-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/dethses-embassy-suites-detroit-metro-airport/offers/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary 24-hour hotel shuttle to DTW, per the hotel information page.",
+      "offers": [
+        "Park, Stay, & Go offer listed on the hotel’s offers page",
+        "Free self-parking for guests",
+        "Complimentary 24-hour airport shuttle"
+      ],
+      "offersNotes": "Hilton’s Park, Stay, & Go offer page says: book a 1-night stay at a participating hotel and get parking for up to 7 nights plus shuttle service to and from select airports; 1 vehicle per room; shuttle for registered guests only; length-of-stay restrictions and blackout dates may apply.",
+      "visitNotes": "Self-parking is complimentary with in/out privileges; not covered or secured; no valet. EV charging is nearby (2 miles), not on site. Pets allowed (dog or cat, fee applies).",
+      "feeNotes": "Package prices are quoted only at booking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Embassy Suites Detroit Metro Airport offers page",
+          "url": "https://www.hilton.com/en/hotels/dethses-embassy-suites-detroit-metro-airport/offers/"
+        },
+        {
+          "label": "Embassy Suites Detroit Metro Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/dethses-embassy-suites-detroit-metro-airport/hotel-info/"
+        },
+        {
+          "label": "Hilton Park, Stay, & Go offer terms",
+          "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hilton Garden Inn Detroit Metro Airport (Stay & Fly)",
+      "area": "Smith Rd, Romulus (about 1 mile from DTW)",
+      "address": "31800 Smith Road, Romulus, Michigan, 48174",
+      "phone": "+1 734-727-6000",
+      "website": "https://www.hilton.com/en/hotels/detmagi-hilton-garden-inn-detroit-metro-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/detmagi-hilton-garden-inn-detroit-metro-airport/hotel-location/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Parking hours are not published."
+      },
+      "shuttle": "Complimentary DTW airport shuttle, per the hotel page.",
+      "offers": [
+        "Stay & Fly package (extended parking)",
+        "Free self-parking for guests",
+        "Complimentary airport shuttle"
+      ],
+      "offersNotes": "The hotel says extended parking is available only with a Stay & Fly package; terms are not published on the page.",
+      "visitNotes": "Self-parking is complimentary with in/out privileges; not covered or secured; no valet. EV charging is nearby (1.2 miles). Pets allowed (dog or cat, fee applies).",
+      "feeNotes": "No package price is published; ask the hotel.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-05",
+      "sources": [
+        {
+          "label": "Hilton Garden Inn Detroit Metro Airport location & parking page",
+          "url": "https://www.hilton.com/en/hotels/detmagi-hilton-garden-inn-detroit-metro-airport/hotel-location/"
+        },
+        {
+          "label": "Hilton Garden Inn Detroit Metro Airport hotel information page",
+          "url": "https://www.hilton.com/en/hotels/detmagi-hilton-garden-inn-detroit-metro-airport/hotel-info/"
+        }
+      ]
+    }
+  ]
+}
