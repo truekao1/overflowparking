@@ -1,0 +1,667 @@
+{
+ "slug": "pa-phl",
+ "city": "Philadelphia",
+ "citySlug": "phl",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "airportCode": "PHL",
+ "airportName": "Philadelphia International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-06",
+ "intro": "This page covers PHL’s official parking, with rates copied on December 6, 2026 from PHL’s parking pages: the Economy Lot ($18 flat per 24 hours, taxes and fees included, free 24-hour shuttle), the terminal garages ($32 up to 24 hours; Garage C is currently closed for upgrades), Short-Term at garage ground level ($54 up to 24 hours, no overnight parking) and the cardholder-only AAdvantage Aviator Mastercard area ($43). Garages and the Economy Lot can be reserved through PHL Reserve, which shows prices only in its booking tool; PHL Valet is also bookable there but publishes no rate, so it is not listed. Below are 10 off-airport options that publish their own pages: six shuttle lots in Essington and southwest Philadelphia (The Parking Spot North and South, Smart Park, Expresspark – South Lot, Park & Jet and Jet Stream Parking) and four nearby hotels whose official pages describe a parking package. PHL’s off-site parking page was not available when we checked, so no operator is flagged as airport-authorized. WallyPark (1 Scott Way) blocked our check and is not included. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://parking.phl.org/book/PHL/Parking",
+ "officialLots": [
+  {
+   "name": "Terminal garages (upper levels) — Garages A–F",
+   "category": "official",
+   "area": "On-airport terminal garages (Garage C currently closed)",
+   "address": "",
+   "access": "PHL’s parking pages do not describe the walk or any shuttle between the garages and the terminals.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "PHL’s parking pages do not publish garage operating hours."
+   },
+   "driveUpDailyMax": "$32 up to 24 hours",
+   "prebookRate": "Reservations through PHL Reserve (parking.phl.org); prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$5 up to ½ hour, $7 to 1 hour, $9 to 1½ hours, $12 to 2 hours, $14 to 2½ hours, $17 to 3 hours, $20 to 3½ hours, $28 to 4 hours, $32 up to 24 hours.",
+   "rateNotes": "Official rates as listed on 2026-12-06. PHL’s parking page says Garage C is currently closed while PHL completes upgrades; plan to use other garages and allow extra time. The on-site parking is operated by the Philadelphia Parking Authority; PPA Airport Operations: 215-683-9840. PHL says vehicles must be parked with the license plate facing the drive aisle.",
+   "heightRestriction": "6′2″ in the garages and Short-Term parking, per PHL (the accessible-parking note on the same page gives 6 ft).",
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.phl.org/book/PHL/Parking",
+   "visitNotes": "EV charging: two stations on Level 1 of Garage C and two on Level 1 of Garage D (eight vehicles total); Garage C is closed for now.",
+   "sources": [
+    {
+     "label": "Official PHL lots and garages page (rates)",
+     "url": "https://www.phl.org/parking/garages"
+    },
+    {
+     "label": "Official PHL parking overview (Garage C closure notice, PHL Reserve)",
+     "url": "https://www.phl.org/parking"
+    },
+    {
+     "label": "PHL newsroom: Garage C construction project",
+     "url": "https://www.phl.org/newsroom/Garage-C"
+    }
+   ],
+   "rateAsOf": "2026-12-06",
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Short-Term parking (ground level of the garages)",
+   "category": "official",
+   "area": "On-airport, ground level of the terminal garages",
+   "address": "",
+   "access": "Ground level of the terminal garages; PHL recommends it for brief visits of up to 1 hour.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "PHL does not publish operating hours. Overnight parking is not permitted in Short-Term parking."
+   },
+   "driveUpDailyMax": "$54 up to 24 hours (overnight parking not permitted)",
+   "prebookRate": "",
+   "hourlyOrIncrement": "$5 up to ½ hour, $7 to 1 hour, $9 to 1½ hours, $12 to 2 hours, $14 to 2½ hours, $17 to 3 hours, $20 to 3½ hours, $28 to 4 hours, $54 up to 24 hours.",
+   "rateNotes": "Official rates as listed on 2026-12-06. Not for travelers: PHL says overnight parking is not permitted in Short-Term. The on-site parking is operated by the Philadelphia Parking Authority; PPA Airport Operations: 215-683-9840. PHL says vehicles must be parked with the license plate facing the drive aisle.",
+   "heightRestriction": "6′2″, per PHL. Oversize wheelchair-equipped vans that cannot enter the garages may park in Short-Term and are charged the lower Garage rate for visits under 24 hours.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.phl.org/parking/garages",
+   "visitNotes": "",
+   "sources": [
+    {
+     "label": "Official PHL lots and garages page (rates)",
+     "url": "https://www.phl.org/parking/garages"
+    }
+   ],
+   "rateAsOf": "2026-12-06",
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Economy Lot",
+   "category": "official",
+   "area": "On-airport surface lot, entrance at 4400 Island Ave",
+   "address": "4400 Island Ave, Philadelphia, PA 19153",
+   "access": "Free shuttle buses to and from all PHL terminals, 24 hours every day including holidays, per PHL. The shuttle is wheelchair accessible with kneeling capability.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "PHL does not publish lot hours as such; it says the complimentary terminal shuttles run 24 hours every day including holidays."
+   },
+   "driveUpDailyMax": "$18 flat per 24 hours (includes all taxes and fees)",
+   "prebookRate": "Reservations through PHL Reserve (parking.phl.org); prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$18 daily flat rate (up to 24 hours).",
+   "rateNotes": "Official rate as listed on 2026-12-06. About 4,200 spaces, first come, first served unless reserved. Buses, trailers, semis and vehicles over 9,000 lb GVW are not permitted. PPA at PHL: 215-683-9842.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.phl.org/book/PHL/Parking",
+   "visitNotes": "Complimentary battery jump starts, flat-tire service, lockout service and lost-vehicle locator; patrolled by the Philadelphia Police Department. EV charging: three stations (six vehicles) next to the airport toll plaza. Vehicles too tall for the garages can park here for stays over 24 hours.",
+   "sources": [
+    {
+     "label": "Official PHL Economy Parking page",
+     "url": "https://www.phl.org/parking/garages/economy-parking"
+    },
+    {
+     "label": "Official PHL lots and garages page",
+     "url": "https://www.phl.org/parking/garages"
+    }
+   ],
+   "rateAsOf": "2026-12-06",
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "AAdvantage® Aviator® Mastercard® Parking (cardholders only)",
+   "category": "official",
+   "area": "On-airport, ground level (cardholder-only area)",
+   "address": "",
+   "access": "Ground-level parking area for AAdvantage® Aviator® Mastercard® cardholders only, per PHL.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "PHL does not publish operating hours for this area."
+   },
+   "driveUpDailyMax": "$43 up to 24 hours (cardholders only)",
+   "prebookRate": "",
+   "hourlyOrIncrement": "$4 up to ½ hour, $5 to 1 hour, $7 to 1½ hours, $9 to 2 hours, $11 to 2½ hours, $13 to 3 hours, $16 to 3½ hours, $22 to 4 hours, $43 up to 24 hours.",
+   "rateNotes": "Official rates as listed on 2026-12-06. Only available to AAdvantage® Mastercard® cardholders.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.phl.org/parking/garages",
+   "visitNotes": "",
+   "sources": [
+    {
+     "label": "Official PHL lots and garages page (rates)",
+     "url": "https://www.phl.org/parking/garages"
+    }
+   ],
+   "rateAsOf": "2026-12-06",
+   "lastChecked": "2026-12-06"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot North",
+   "area": "Essington Ave off the Bertram Ave exit of I-95, Philadelphia; the operator says 2.4 miles to the airport",
+   "address": "7601 Essington Ave, Philadelphia, PA 19153",
+   "phone": "215.492.5353",
+   "website": "https://www.theparkingspot.com/locations/philadelphia",
+   "bookingUrl": "https://www.theparkingspot.com/locations/philadelphia",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The location page does not publish lot hours."
+   },
+   "shuttle": "Free shuttle to PHL; the shuttle picks you up at your vehicle, per the operator.",
+   "offers": [
+    "Uncovered self park",
+    "Covered parking (13′ clearance)",
+    "Premium indoor parking (10′ clearance; first drop-off on return)",
+    "Extra-wide covered spaces (12′ clearance)",
+    "Shuttle pickup at your car"
+   ],
+   "offersNotes": "Park ’N Fly has combined with The Parking Spot; existing Park ’N Fly reservations are honored, per the location page. PHL’s lots and garages page links to an off-site parking page, but that page returned “not authorized” when we checked on 2026-12-06, so we do not flag any operator as airport-authorized.",
+   "visitNotes": "Scan the QR code from your reservation to enter, then follow signs to an open space. The operator recommends it for drivers from downtown Philadelphia, eastern Pennsylvania and central New Jersey.",
+   "feeNotes": "The page headline says rates from $13.95/day (as listed on 2026-12-06); actual prices appear only in the reservation tool.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "The Parking Spot Philadelphia (PHL) location page",
+     "url": "https://www.theparkingspot.com/locations/philadelphia"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot South",
+   "area": "Governor Printz Blvd (PA 291), Essington, off I-95 exit 9A-B; the operator says 1.7 miles to the airport",
+   "address": "630 S. Governor Printz Blvd, Essington, PA 19029 (Lot A); Premium lot (former Lot B) at 621 N Governor Printz Blvd",
+   "phone": "610.521.6900",
+   "website": "https://www.theparkingspot.com/locations/philadelphia",
+   "bookingUrl": "https://www.theparkingspot.com/locations/philadelphia",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The location page does not publish lot hours."
+   },
+   "shuttle": "Free shuttle to PHL; the shuttle picks you up at your vehicle, per the operator.",
+   "offers": [
+    "Lot A uncovered self park",
+    "Premium uncovered (first drop-off on return)",
+    "Shuttle pickup at your car"
+   ],
+   "offersNotes": "Recommended by the operator for drivers from Delaware, Maryland or southern New Jersey (via the Commodore Barry Bridge). PHL’s lots and garages page links to an off-site parking page, but that page returned “not authorized” when we checked on 2026-12-06, so we do not flag any operator as airport-authorized.",
+   "visitNotes": "Scan the QR code from your reservation to enter, then follow signs to an open space.",
+   "feeNotes": "The page headline says rates from $13.95/day (as listed on 2026-12-06); actual prices appear only in the reservation tool.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "The Parking Spot Philadelphia (PHL) location page",
+     "url": "https://www.theparkingspot.com/locations/philadelphia"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Smart Park",
+   "area": "E. 2nd Street, Essington (the operator says 2 minutes from PHL)",
+   "address": "900 E. 2nd Street, Essington, PA 19029",
+   "phone": "610.521.3400",
+   "website": "https://smartpark.com/",
+   "bookingUrl": "https://smartpark.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "Smart Park says its facility is never closed, with 24/7/365 access, security and shuttle."
+   },
+   "shuttle": "Free 24/7/365 shuttle to and from PHL, described as a 2-minute ride; drivers help with luggage from trunk to curb. Call when you are ready for pickup, per the operator.",
+   "offers": [
+    "Self-park",
+    "Valet parking",
+    "Free 24/7 shuttle",
+    "Online reservations",
+    "Frequent-flyer program",
+    "Free parking if your PHL flight is cancelled (show the cancelled ticket)"
+   ],
+   "offersNotes": "The lot is on both sides of 2nd Street; signs show which side is open. Complimentary snow removal, lockout help, emergency gasoline, jump starts and flat-tire help. PHL’s lots and garages page links to an off-site parking page, but that page returned “not authorized” when we checked on 2026-12-06, so we do not flag any operator as airport-authorized.",
+   "visitNotes": "Brightly lit, fully fenced, CCTV and 24-hour staffed security, per the services page.",
+   "feeNotes": "As listed on 2026-12-06: $13.95 per day plus tax and surcharge. Not a live quote.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "Smart Park homepage",
+     "url": "https://smartpark.com/"
+    },
+    {
+     "label": "Smart Park services page",
+     "url": "https://smartpark.com/services/"
+    },
+    {
+     "label": "Smart Park PHL parking page (rates)",
+     "url": "https://smartpark.com/philadelphia-airport-parking/"
+    },
+    {
+     "label": "Smart Park contact page",
+     "url": "https://smartpark.com/contact-us/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Expresspark – South Lot",
+   "area": "Industrial Highway, Essington, near I-95 (closest for drivers from the western suburbs and Delaware, per the operator)",
+   "address": "55 Industrial Highway, Essington, PA 19029",
+   "phone": "610-521-0900",
+   "website": "https://www.expresspark.net/",
+   "bookingUrl": "https://www.expresspark.net/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says the lot is open 24/7, 365 days a year."
+   },
+   "shuttle": "Free 24/7 shuttle to and from PHL. On return, collect your bags first, then call 1-877-291-PARK (7275) from baggage claim; pickup is typically 5–10 minutes after the call, per the FAQ.",
+   "offers": [
+    "Self-park",
+    "Free 24/7 shuttle",
+    "Online reservations",
+    "Valet and car-care add-ons (priced separately; call ahead)",
+    "Free parking for cancelled PHL flights"
+   ],
+   "offersNotes": "Complimentary jump starts, flat-tire help, lockout service, emergency gasoline and snow removal. PHL’s lots and garages page links to an off-site parking page, but that page returned “not authorized” when we checked on 2026-12-06, so we do not flag any operator as airport-authorized.",
+   "visitNotes": "Arrive 10–15 minutes before you need to be at the airport, per the FAQ. Staff help with luggage at the lot and the terminal.",
+   "feeNotes": "As listed on 2026-12-06: coupon rate $12.95 per day plus tax and surcharge. Not a live quote.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "Expresspark homepage",
+     "url": "https://www.expresspark.net/"
+    },
+    {
+     "label": "Expresspark FAQ",
+     "url": "https://www.expresspark.net/faq/"
+    },
+    {
+     "label": "Expresspark contact page",
+     "url": "https://www.expresspark.net/contact/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Park & Jet Airport Parking",
+   "area": "Industrial Highway, Essington, off I-95 exit 9A (the operator says 2 miles from PHL)",
+   "address": "76 Industrial Highway, Essington, PA 19029",
+   "phone": "610-521-6247",
+   "website": "https://pnjphl.com/index.shtml",
+   "bookingUrl": "https://pnjphl.com/index.shtml",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "Park & Jet says parking staff is available 24 hours a day, 7 days a week, and calls the facility a secure 24-hour operation."
+   },
+   "shuttle": "Free on-demand shuttle 24/7 to and from the PHL curb; on return, follow Ground Transportation signs, collect your bags, and call with your zone and terminal. Look for maroon and black shuttles.",
+   "offers": [
+    "Self-park",
+    "Free 24/7 on-demand shuttle",
+    "Online reservations",
+    "Park, Stay & Fly package with the Clarion Hotel on the same property",
+    "Red Carpet Club loyalty program"
+   ],
+   "offersNotes": "The Park, Stay & Fly package with the Clarion Hotel includes one night, 7 days of parking and 24-hour shuttle service; it is sold on Park & Jet’s site. PHL’s lots and garages page links to an off-site parking page, but that page returned “not authorized” when we checked on 2026-12-06, so we do not flag any operator as airport-authorized.",
+   "visitNotes": "Securely fenced with stadium lighting; complimentary luggage help and emergency help for low tires and batteries, per the FAQ.",
+   "feeNotes": "As listed on 2026-12-06: drive-up $14.95 per day; online reservation rate $8.95 per day, plus 7.2% sales tax, a one-time $4.89 surcharge & PHL airport access fee, and a $1.50 reservation processing fee. Clarion Park, Stay & Fly: $129.00 package (total $149.73 with fees and taxes). Not a live quote.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "Park & Jet homepage",
+     "url": "https://pnjphl.com/index.shtml"
+    },
+    {
+     "label": "Park & Jet rates page",
+     "url": "https://pnjphl.com/rates.shtml"
+    },
+    {
+     "label": "Park & Jet FAQs",
+     "url": "https://pnjphl.com/faqs.shtml"
+    },
+    {
+     "label": "Park & Jet shuttle service page",
+     "url": "https://pnjphl.com/shuttle-service.shtml"
+    },
+    {
+     "label": "Park & Jet Park, Stay & Fly page",
+     "url": "https://pnjphl.com/park-stay-fly.shtml"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Jet Stream Parking",
+   "area": "2nd St, Essington",
+   "address": "930 2nd St, Essington, PA 19029",
+   "phone": "(267) 768-7875",
+   "website": "https://www.jetstreamparking.com/",
+   "bookingUrl": "https://www.jetstreamparking.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The site says the lots are secured and guarded 24/7 but does not publish operating hours as such."
+   },
+   "shuttle": "Complimentary shuttle to and from PHL; drivers meet you near your vehicle, help with luggage, and on return drop you at your car using the spot tag they give you.",
+   "offers": [
+    "Fenced open-air lot",
+    "Covered parking structure",
+    "Complimentary shuttle",
+    "Online reservations (recommended, not required)",
+    "Rewards program"
+   ],
+   "offersNotes": "Reservations are not required but are recommended to guarantee a covered or uncovered space, per the FAQ. PHL’s lots and garages page links to an off-site parking page, but that page returned “not authorized” when we checked on 2026-12-06, so we do not flag any operator as airport-authorized.",
+   "visitNotes": "Gated entries, on-site guard patrol and well-lit lots, per the homepage.",
+   "feeNotes": "No daily rate is printed on the homepage; prices appear in the reservation tool.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "Jet Stream Parking homepage",
+     "url": "https://www.jetstreamparking.com/"
+    },
+    {
+     "label": "Jet Stream Parking contact page",
+     "url": "https://www.jetstreamparking.com/contact-us/"
+    },
+    {
+     "label": "Jet Stream Parking directions",
+     "url": "https://www.jetstreamparking.com/directions/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Microtel Inn & Suites Philadelphia Airport (parking packages)",
+   "area": "Tinicum Blvd, near the airport",
+   "address": "8840 Tinicum Boulevard, Philadelphia, PA 19153",
+   "phone": "215-492-0700",
+   "website": "https://www.philadelphiapaairporthotel.com/",
+   "bookingUrl": "https://www.philadelphiapaairporthotel.com/special-pkg",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Parking hours are not published."
+   },
+   "shuttle": "Airport shuttle included with the packages, per the hotel’s packages page; shuttle hours are not published there.",
+   "offers": [
+    "7 Day Parking Package (room, breakfast, shuttle, parking up to 7 days)",
+    "14 Day Parking Package (room, breakfast, shuttle, long-term parking up to 14 days)"
+   ],
+   "offersNotes": "",
+   "visitNotes": "",
+   "feeNotes": "As listed on 2026-12-06: 7 Day Parking Package starting rate $119.99; 14 Day Parking Package starting rate $139.99. Not a live quote.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "Microtel Inn & Suites Philadelphia Airport specials & packages page",
+     "url": "https://www.philadelphiapaairporthotel.com/special-pkg"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Philadelphia Airport (Park, Stay & Go)",
+   "area": "Island Ave, about 1 mile from the terminals",
+   "address": "4509 Island Avenue, Philadelphia, Pennsylvania, 19153",
+   "phone": "+1-800-222-8733",
+   "website": "https://www.hilton.com/en/hotels/phldadt-doubletree-philadelphia-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/phldadt-doubletree-philadelphia-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Parking hours are not published."
+   },
+   "shuttle": "Complimentary airport shuttle, per the hotel page.",
+   "offers": [
+    "Park, Stay & Go offer (parking plus airport shuttle)",
+    "On-site self-parking for guests",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer (parking plus shuttle service to and from select airports, at participating hotels); package terms and prices are not published on the page.",
+   "visitNotes": "Guest self-parking $32.00 per day on-site (as listed on 2026-12-06); secured; not covered; no valet; in/out privileges; EV charging on-site.",
+   "feeNotes": "No package price is published. Standard guest self-parking is listed in the visit notes (as listed on 2026-12-06).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "DoubleTree by Hilton Philadelphia Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/phldadt-doubletree-philadelphia-airport/offers/"
+    },
+    {
+     "label": "DoubleTree by Hilton Philadelphia Airport location & parking page",
+     "url": "https://www.hilton.com/en/hotels/phldadt-doubletree-philadelphia-airport/hotel-location/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Philadelphia Airport (Park, Stay & Go)",
+   "area": "Bartram Ave airport hotel complex off I-95, about 1 mile from the airport",
+   "address": "9000 Bartram Avenue, Philadelphia, Pennsylvania, 19153",
+   "phone": "+1-800-362-2779",
+   "website": "https://www.hilton.com/en/hotels/phlapes-embassy-suites-philadelphia-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/phlapes-embassy-suites-philadelphia-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Parking hours are not published."
+   },
+   "shuttle": "Complimentary 24-hour airport shuttle, per the hotel page.",
+   "offers": [
+    "Park, Stay & Go offer (parking plus airport shuttle)",
+    "On-site self-parking for guests",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer (parking plus shuttle service to and from select airports, at participating hotels); package terms and prices are not published on the page.",
+   "visitNotes": "Guest self-parking $29.99 per day plus taxes on-site (as listed on 2026-12-06); secured; not covered; no valet; in/out privileges; no EV charging.",
+   "feeNotes": "No package price is published. Standard guest self-parking is listed in the visit notes (as listed on 2026-12-06).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "Embassy Suites by Hilton Philadelphia Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/phlapes-embassy-suites-philadelphia-airport/offers/"
+    },
+    {
+     "label": "Embassy Suites by Hilton Philadelphia Airport location & parking page",
+     "url": "https://www.hilton.com/en/hotels/phlapes-embassy-suites-philadelphia-airport/hotel-location/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn by Hilton Philadelphia International Airport (Park, Stay & Go)",
+   "area": "Bartram Ave; the hotel lists PHL as 4 miles away",
+   "address": "8600 Bartram Avenue, Philadelphia, Pennsylvania, 19153",
+   "phone": "+1-800-426-7866",
+   "website": "https://www.hilton.com/en/hotels/phliphx-hampton-philadelphia-international-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/phliphx-hampton-philadelphia-international-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Parking hours are not published."
+   },
+   "shuttle": "Complimentary airport shuttle 24/7, every 30 minutes, per the hotel page.",
+   "offers": [
+    "Park, Stay & Go offer (parking plus airport shuttle)",
+    "On-site self-parking for guests",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer (parking plus shuttle service to and from select airports, at participating hotels); package terms and prices are not published on the page. The offer is shown with a 3-night length of stay.",
+   "visitNotes": "Guest self-parking $30 per day plus tax on-site (as listed on 2026-12-06); not secured; not covered; no valet; no in/out privileges; no EV charging.",
+   "feeNotes": "No package price is published. Standard guest self-parking is listed in the visit notes (as listed on 2026-12-06).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-06",
+   "sources": [
+    {
+     "label": "Hampton Inn by Hilton Philadelphia International Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/phliphx-hampton-philadelphia-international-airport/offers/"
+    },
+    {
+     "label": "Hampton Inn by Hilton Philadelphia International Airport location & parking page",
+     "url": "https://www.hilton.com/en/hotels/phliphx-hampton-philadelphia-international-airport/hotel-location/"
+    }
+   ]
+  }
+ ]
+}
