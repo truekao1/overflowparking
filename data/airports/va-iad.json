@@ -1,0 +1,520 @@
+{
+ "slug": "va-iad",
+ "city": "Washington Dulles",
+ "citySlug": "iad",
+ "state": "VA",
+ "stateName": "Virginia",
+ "airportCode": "IAD",
+ "airportName": "Washington Dulles International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-07",
+ "intro": "This page covers Dulles’s official parking, with drive-up rates copied on December 7, 2026 from the airport’s parking pages: the Economy Lot ($20 per day, free 24/7 shuttle), Garages 1 and 2 ($7 per hour, $25 per day, connected by walkways), the Terminal Lot across from the terminal ($7 per hour, $40 per day) and Valet ($45 or $39 per day depending on drop-off). All self-park options and valet can be reserved through the airport’s reservation site, which shows prices only in its booking tool. Below are 8 off-airport options that publish their own pages: the Park at Dulles lot beside the Fairfield Inn & Suites in Sterling ($10.95 per day as listed), and seven nearby hotels in Sterling, Dulles and Herndon whose official pages describe airport, long-term or park-and-fly parking with a shuttle. The airport’s parking pages do not list authorized off-airport operators, so none is flagged. Dulles has few stand-alone shuttle lots, so this sample leans on hotels; it is not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://reserve.flydulles.com/",
+ "officialLots": [
+  {
+   "name": "Terminal Lot",
+   "category": "official",
+   "area": "Surface lot directly across from the terminal",
+   "address": "",
+   "access": "Closest self-park option; walk across to the terminal, or use one of two access points to the underground pedestrian walkway, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours; there is no minimum or maximum stay (vehicles left over 45 days must be registered with the parking office)."
+   },
+   "driveUpDailyMax": "$40 per day (24-hour period)",
+   "prebookRate": "Reservations through the official reservation site; prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$7 per hour, up to $40 per 24-hour period.",
+   "rateNotes": "Official drive-up rates as listed on 2026-12-07. Take a ticket at entry and pay by card or cash at exit (cash requires an attended lane).",
+   "heightRestriction": "10 ft 6 in, per the airport’s parking FAQ.",
+   "reservationRequired": false,
+   "bookingUrl": "https://reserve.flydulles.com/",
+   "visitNotes": "The Valet Service Center (24 hours) is also in the Terminal Lot.",
+   "sources": [
+    {
+     "label": "Official Dulles Terminal Parking page",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/terminal-parking"
+    },
+    {
+     "label": "Official Dulles parking FAQ (height limits)",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/faq/parking-frequently-asked-questions"
+    }
+   ],
+   "rateAsOf": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Parking Garages 1 & 2",
+   "category": "official",
+   "area": "On-airport garages connected to the terminal",
+   "address": "",
+   "access": "Garage 1 connects to the terminal by an underground walkway with moving sidewalks; Garage 2 by a covered walkway. A free 24/7 “GARAGES” shuttle also runs from Curb 2F, about every 15 minutes (5–10 minute ride), per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish garage hours; the garage shuttle runs 24/7. No minimum or maximum stay (vehicles over 45 days must be registered)."
+   },
+   "driveUpDailyMax": "$25 per day (24-hour period)",
+   "prebookRate": "Reservations through the official reservation site; prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$7 per hour, up to $25 per 24-hour period.",
+   "rateNotes": "Official drive-up rates as listed on 2026-12-07. The airport says Garage 2 is the most convenient for most international departures; check with your airline.",
+   "heightRestriction": "8 ft 2 in, per the airport’s parking FAQ.",
+   "reservationRequired": false,
+   "bookingUrl": "https://reserve.flydulles.com/",
+   "visitNotes": "EV charging at no extra fee beyond parking: Garage 1 has 2 units on Level 1 and 94 on Level 3; Garage 2 has 10 on Level 1 and 56 on Level 3 (all 120V), first come, first served.",
+   "sources": [
+    {
+     "label": "Official Dulles Garages 1 & 2 page",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/parking-garage-1-2"
+    },
+    {
+     "label": "Official Dulles EV charging page",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/electric-vehicle-charging-stations"
+    },
+    {
+     "label": "Official Dulles parking FAQ",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/faq/parking-frequently-asked-questions"
+    }
+   ],
+   "rateAsOf": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Economy Lot",
+   "category": "official",
+   "area": "On-airport economy lot (shuttle to terminal)",
+   "address": "",
+   "access": "Free 24/7 “ECONOMY” shuttle to and from the terminal at Curb 2F; the airport says it comes about every 15 minutes and takes about 15 minutes.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours; the shuttle runs 24/7. No minimum or maximum stay (vehicles over 45 days must be registered)."
+   },
+   "driveUpDailyMax": "$20 per day (24-hour period)",
+   "prebookRate": "Reservations through the official reservation site; the airport says the lowest rates come from reserving in advance, with prices shown only in the booking tool.",
+   "hourlyOrIncrement": "",
+   "rateNotes": "Official drive-up rate as listed on 2026-12-07. Card and cash accepted.",
+   "heightRestriction": "None, per the airport’s parking FAQ.",
+   "reservationRequired": false,
+   "bookingUrl": "https://reserve.flydulles.com/",
+   "visitNotes": "",
+   "sources": [
+    {
+     "label": "Official Dulles Economy Parking Lot page",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/economy-parking-lot"
+    },
+    {
+     "label": "Official Dulles parking FAQ",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/faq/parking-frequently-asked-questions"
+    }
+   ],
+   "rateAsOf": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Valet Parking",
+   "category": "official",
+   "area": "Curbside drop-off at Departures Zone 3, or the Valet Service Center in the Terminal Lot",
+   "address": "",
+   "access": "Drop off at the Departures curb (Zone 3) or the Valet Service Center; all pickups are at the Valet Service Center, a short walk outside the Baggage Claim level.",
+   "hours": {
+    "monday": "Curbside drop-off 4:00 AM – 10:00 PM; Valet Service Center 24 hours",
+    "tuesday": "Curbside drop-off 4:00 AM – 10:00 PM; Valet Service Center 24 hours",
+    "wednesday": "Curbside drop-off 4:00 AM – 10:00 PM; Valet Service Center 24 hours",
+    "thursday": "Curbside drop-off 4:00 AM – 10:00 PM; Valet Service Center 24 hours",
+    "friday": "Curbside drop-off 4:00 AM – 10:00 PM; Valet Service Center 24 hours",
+    "saturday": "Curbside drop-off 4:00 AM – 10:00 PM; Valet Service Center 24 hours",
+    "sunday": "Curbside drop-off 4:00 AM – 10:00 PM; Valet Service Center 24 hours",
+    "notes": "Per the airport: curbside drop-off in Departures Zone 3 is open 4:00 AM – 10:00 PM; the Valet Service Center in the Terminal Lot is open 24 hours for drop-offs and all pickups. Text your valet ticket number to (703) 214-4455 on landing for Express Exit."
+   },
+   "driveUpDailyMax": "Curbside drop-off: $45 day 1, then $10 per hour up to $45 per day; Service Center drop-off: $39 day 1, then $10 per hour up to $39 per day",
+   "prebookRate": "The airport recommends reserving in advance; prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "Day 2 and later: $10 per hour, capped at the daily maximum.",
+   "rateNotes": "Official valet rates as listed on 2026-12-07. Valet questions: 703-572-4544. Optional car care is listed as unavailable until March 1, 2026, on the same page.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://reserve.flydulles.com/",
+   "visitNotes": "",
+   "sources": [
+    {
+     "label": "Official Dulles valet parking page",
+     "url": "https://www.flydulles.com/parking-transportation/parking-information/valet-parking-open-now"
+    }
+   ],
+   "rateAsOf": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "Park at Dulles (Sojourn Dulles lot at Fairfield Inn & Suites Dulles Airport)",
+   "area": "Indian Creek Dr, Sterling; the operator says 1.5 miles to IAD",
+   "address": "23000 Indian Creek Drive, Sterling, VA 20166",
+   "phone": "(703) 435-5300",
+   "website": "https://parkatdulles.com/",
+   "bookingUrl": "https://reserve.parkatdulles.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator advertises a 24-hour parking operation, with 24-hour assistance at the hotel front desk, but does not publish a daily hours table."
+   },
+   "shuttle": "Free shuttle on the half hour from 4:30 AM, per the lot’s page; the hotel’s own page says its complimentary shuttle runs 4:30 AM to midnight daily, every 30 minutes, with airport pickup at Ground Transportation Area 2G (call 703-435-5300). Arrive about 10 minutes before a departure to drop bags at the hotel and park.",
+   "offers": [
+    "Parking-only reservations",
+    "“Park Here, Fly There” hotel package (1 night, park up to 3 days)",
+    "Free shuttle to IAD"
+   ],
+   "offersNotes": "The lot is run by Sojourn Dulles, Inc. next to the Fairfield Inn & Suites; the Fairfield’s official page says its Dulles Park & Fly package offers long-term parking. IAD’s parking pages do not list authorized off-airport operators, so none is flagged.",
+   "visitNotes": "Leave bags with the hotel attendant, park in the lit lot, and wait indoors for the shuttle; the operator describes a direct, roughly 10-minute ride to the terminal.",
+   "feeNotes": "The lot’s page says $10.95 per day (as listed on 2026-12-07) and claims no hidden fees; the reservation form shows the total.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "Park at Dulles (Sojourn Dulles) home page",
+     "url": "https://parkatdulles.com/"
+    },
+    {
+     "label": "Fairfield Inn & Suites at Dulles Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/iadfi-fairfield-inn-and-suites-at-dulles-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Spark by Hilton Sterling Dulles Airport (airport parking)",
+   "area": "Dulles Plaza, Sterling; Hilton lists IAD 2 miles away",
+   "address": "45515 Dulles Plaza, Sterling, VA 20166",
+   "phone": "+1 703-471-5005",
+   "website": "https://www.hilton.com/en/hotels/iadskpe-spark-sterling-dulles-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/iadskpe-spark-sterling-dulles-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the airport shuttle runs 6 AM – 10 PM."
+   },
+   "shuttle": "Complimentary airport shuttle, 6 AM – 10 PM, per Hilton.",
+   "offers": [
+    "Airport parking for travelers",
+    "Complimentary IAD shuttle",
+    "In/out privileges"
+   ],
+   "offersNotes": "Hilton’s page says the hotel offers airport parking; it does not describe a stay-and-park package, so we did not flag one. Self-parking is uncovered; no valet or EV charging.",
+   "visitNotes": "Free self-parking for hotel guests.",
+   "feeNotes": "Airport parking $10.00 per day (as listed on 2026-12-07 on the hotel’s Hilton page).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "Spark by Hilton Sterling Dulles Airport official page",
+     "url": "https://www.hilton.com/en/hotels/iadskpe-spark-sterling-dulles-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Washington-Dulles Intl Airport (long-term parking)",
+   "area": "Holiday Dr, Sterling, near the airport",
+   "address": "45425 Holiday Drive, Sterling, VA 20166",
+   "phone": "+1-703-471-7411",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/dulles/wasda/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/dulles/wasda/hoteldetail/directions",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the airport shuttle runs 24 hours daily."
+   },
+   "shuttle": "Complimentary 24-hour Dulles shuttle, departing the hotel every 30 minutes (top and bottom of the hour); airport pickups at :15 and :45 past the hour at curbs 2B and 2G outside baggage claim.",
+   "offers": [
+    "Long-term parking",
+    "Complimentary 24-hour IAD shuttle",
+    "In/out privileges",
+    "Bus, RV, trailer and truck parking allowed"
+   ],
+   "offersNotes": "The IHG parking page lists long-term parking; it does not describe a stay-and-park package. The lot is outdoor and uncovered.",
+   "visitNotes": "Overnight guests park free in the outdoor lot.",
+   "feeNotes": "Long-term parking $11/day (as listed on 2026-12-07 on the hotel’s IHG parking page).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "Holiday Inn Washington-Dulles parking & transportation page",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/dulles/wasda/hoteldetail/directions"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Washington Dulles Airport Marriott (Park Here, Fly There)",
+   "area": "On Dulles Airport grounds; Marriott lists IAD 0.7 miles away",
+   "address": "45020 Aviation Drive, Dulles, VA 20166",
+   "phone": "+1 703-471-9500",
+   "website": "https://www.marriott.com/en-us/hotels/iadap-washington-dulles-airport-marriott/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/iadap-washington-dulles-airport-marriott/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; Marriott lists a shuttle every 15 minutes."
+   },
+   "shuttle": "Complimentary shuttle every 15 minutes; pickup and drop-off at 2B and 2G outside baggage carousels 3 and 10, per Marriott.",
+   "offers": [
+    "“Park Here, Fly There” package (park up to 7, 14, 21 or 28 days)",
+    "Complimentary IAD shuttle"
+   ],
+   "offersNotes": "Marriott’s page says that for long-term parking, all guests must book the Park Here, Fly There package rate. Package prices appear only in the booking tool.",
+   "visitNotes": "No pets; no EV charging, per Marriott.",
+   "feeNotes": "On-site parking is listed at $17.00 daily (as listed on 2026-12-07); package prices are not published on the page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "Washington Dulles Airport Marriott official page",
+     "url": "https://www.marriott.com/en-us/hotels/iadap-washington-dulles-airport-marriott/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Crowne Plaza Dulles Airport (Park and Fly)",
+   "area": "Centreville Rd, Herndon",
+   "address": "2200 Centreville Road, Herndon, VA 20170",
+   "phone": "+1-703-471-6700",
+   "website": "https://www.ihg.com/crowneplaza/hotels/us/en/herndon/washv/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/crowneplaza/hotels/us/en/herndon/washv/hoteldetail/directions",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the airport shuttle runs 24 hours daily."
+   },
+   "shuttle": "Complimentary 24-hour shuttle to and from Dulles, per IHG.",
+   "offers": [
+    "Park and Fly packages (4, 8 or 15 days of parking)",
+    "Complimentary 24-hour IAD shuttle",
+    "Free EV charging for hotel guests (4 spaces)",
+    "Bus, RV, trailer and truck parking allowed"
+   ],
+   "offersNotes": "IHG’s page says the Park and Fly packages include 4, 8 or 15 days of parking plus the shuttle. It lists the parking facility as on-site, outdoor and covered; we flag covered as the page states.",
+   "visitNotes": "EV charging is complimentary for hotel guests (40-amp, 4 spaces).",
+   "feeNotes": "On-site parking $10 per night; additional parking beyond a package $15 per day (as listed on 2026-12-07 on the hotel’s IHG parking page).",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "Crowne Plaza Dulles Airport parking & transportation page",
+     "url": "https://www.ihg.com/crowneplaza/hotels/us/en/herndon/washv/hoteldetail/directions"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "SpringHill Suites Dulles Airport (Park and Fly)",
+   "area": "Shaw Rd, Sterling; Marriott lists IAD 2.0 miles away",
+   "address": "22595 Shaw Road, Sterling, VA 20166",
+   "phone": "+1 703-444-3944",
+   "website": "https://www.marriott.com/en-us/hotels/iaddl-springhill-suites-dulles-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/iaddl-springhill-suites-dulles-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; shuttle is on request."
+   },
+   "shuttle": "Complimentary airport shuttle on request (call 703-444-3944), per Marriott.",
+   "offers": [
+    "Park and Fly package (call the hotel)",
+    "Complimentary IAD shuttle on request"
+   ],
+   "offersNotes": "Marriott’s page says a Park and Fly package is available and to call for details; no package price is published.",
+   "visitNotes": "Pets welcome (fee applies); no EV charging, per Marriott.",
+   "feeNotes": "No package price published as of 2026-12-07; call the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "SpringHill Suites Dulles Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/iaddl-springhill-suites-dulles-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Courtyard Dulles Airport Herndon (long-term parking with stay)",
+   "area": "Sayward Blvd, Herndon; Marriott lists IAD 4.0 miles away",
+   "address": "13715 Sayward Boulevard, Herndon, VA 20171",
+   "phone": "+1 571-643-0950",
+   "website": "https://www.marriott.com/en-us/hotels/iadhe-courtyard-dulles-airport-herndon/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/iadhe-courtyard-dulles-airport-herndon/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the shuttle runs 24 hours."
+   },
+   "shuttle": "Free 24-hour shuttle to and from IAD; call 571-643-0950 for pickup, per Marriott.",
+   "offers": [
+    "Long-term parking with a hotel stay",
+    "Free 24-hour IAD shuttle"
+   ],
+   "offersNotes": "Marriott’s page lists long-term parking and says a hotel stay is required; it does not name a package.",
+   "visitNotes": "Pets welcome (fee applies); no EV charging, per Marriott.",
+   "feeNotes": "Off-site parking fee $12 USD per day, hotel stay required, subject to availability at check-in (as listed on 2026-12-07).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "Courtyard Dulles Airport Herndon official page",
+     "url": "https://www.marriott.com/en-us/hotels/iadhe-courtyard-dulles-airport-herndon/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "The Westin Washington Dulles Airport (garage parking)",
+   "area": "Wasser Terrace, Herndon; Marriott lists IAD 4.6 miles away",
+   "address": "2520 Wasser Terrace, Herndon, VA 20171",
+   "phone": "+1 703-793-3366",
+   "website": "https://www.marriott.com/en-us/hotels/iadwi-the-westin-washington-dulles-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/iadwi-the-westin-washington-dulles-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the shuttle schedule is not published on the page."
+   },
+   "shuttle": "Complimentary scheduled airport shuttle, per Marriott; times are not published on the page.",
+   "offers": [
+    "Long-term parking in the hotel garage",
+    "Valet parking",
+    "Complimentary IAD shuttle"
+   ],
+   "offersNotes": "Marriott’s page lists long-term parking with hourly, daily and weekly self-park rates and valet, in a parking garage that cannot take oversized vehicles. It does not describe a stay-and-park package.",
+   "visitNotes": "The garage cannot accommodate oversized vehicles; contact the hotel for options. No EV charging, per Marriott.",
+   "feeNotes": "Self-park $5.00 hourly, $15.00 daily, $105.00 weekly; valet $25.00 daily (as listed on 2026-12-07).",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-07",
+   "sources": [
+    {
+     "label": "The Westin Washington Dulles Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/iadwi-the-westin-washington-dulles-airport/overview/"
+    }
+   ]
+  }
+ ]
+}
