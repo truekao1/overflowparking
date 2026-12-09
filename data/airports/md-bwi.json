@@ -1,0 +1,632 @@
+{
+ "slug": "md-bwi",
+ "city": "Baltimore",
+ "citySlug": "bwi",
+ "state": "MD",
+ "stateName": "Maryland",
+ "airportCode": "BWI",
+ "airportName": "Baltimore/Washington International Thurgood Marshall Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-08",
+ "intro": "This page covers BWI Marshall’s official parking, with drive-up rates copied on December 8, 2026 from the airport’s parking pages: the Hourly Garage across from the terminal ($6 per hour, $30 per day), the covered Daily Garage ($16 per day), the credit-card-only Express lot ($14 per day) and Long Term Lots A and B ($11 per day). Courtesy shuttles from the Daily Garage, Express and Long Term lots run 24/7, about every 10 to 15 minutes, and the airport says full lots close and drivers are redirected at the posted rates. The airport’s parking pages do not mention online reservations. Below are 10 off-airport options that publish their own pages: two Fast Park lots on W Nursery Rd and Elkridge Landing Rd (both open and staffed 24/7, $12 and $13 per day before taxes as listed), The Parking Spot’s North and West lots, and six nearby hotels in Linthicum whose official pages describe park-and-fly packages or offers. BWI’s off-airport shuttle page assigns pickup zones but does not list operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialLots": [
+  {
+   "name": "Hourly Garage",
+   "category": "official",
+   "area": "Garage directly across from the terminal",
+   "address": "7051 Friendship Rd, Baltimore, MD 21240 (GPS address)",
+   "access": "Closest parking; elevators and climate-controlled skywalks lead to the terminal, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish garage hours."
+   },
+   "driveUpDailyMax": "$30 per day",
+   "prebookRate": "No online reservation option is mentioned on the airport’s parking pages; drive up.",
+   "hourlyOrIncrement": "$6 per hour, up to $30 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-08. The airport says lots or garages may fill and close; drivers are then directed to other lots at the posted rates. Oversized vehicles that need more than one space cannot be accommodated.",
+   "heightRestriction": "6 ft 8 in on Levels 1–3; 8 ft on Levels 4–6.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.bwiairport.com/to-from-bwi/parking/hourly-garage/",
+   "visitNotes": "Spaces are numbered; the airport suggests photographing your space number. EV charging only at EV stations (no plug-ins). Vehicles carrying flammable-gas containers or cylinders may not park in the garages.",
+   "sources": [
+    {
+     "label": "Official BWI Hourly Garage page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/hourly-garage/"
+    },
+    {
+     "label": "Official BWI parking page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-08",
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Daily Garage",
+   "category": "official",
+   "area": "Covered garage at Terminal Rd and Scott Dr, one block off MD 170",
+   "address": "7000 Elm Rd, Baltimore, MD 21240 (GPS address)",
+   "access": "Free courtesy shuttle to the terminal. BWI courtesy shuttles run 24/7, about every 10 to 15 minutes from the Daily Garage, Express and Long Term lots (delays possible), per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish garage hours; shuttles run 24/7."
+   },
+   "driveUpDailyMax": "$16 per day",
+   "prebookRate": "No online reservation option is mentioned on the airport’s parking pages; drive up.",
+   "hourlyOrIncrement": "Daily rate only is published.",
+   "rateNotes": "Official rate as listed on 2026-12-08. The airport says lots or garages may fill and close; drivers are then directed to other lots at the posted rates. Oversized vehicles that need more than one space cannot be accommodated.",
+   "heightRestriction": "8 ft 2 in, except Level 2 at 11 ft.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.bwiairport.com/to-from-bwi/parking/daily-garage/",
+   "visitNotes": "From I-195 take Exit 1-A, turn right on Terminal Rd, then left on Scott Dr. Covered spaces with red/green space-finder lights; EV charging only at EV stations.",
+   "sources": [
+    {
+     "label": "Official BWI Daily Garage page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/daily-garage/"
+    },
+    {
+     "label": "Official BWI parking page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-08",
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Express Parking",
+   "category": "official",
+   "area": "Surface lot across from the Daily Garage at Terminal Rd and Scott Dr",
+   "address": "741 Scott Dr, Baltimore, MD 21240 (GPS address)",
+   "access": "Free shuttle to the terminal from eight covered shelter stops. BWI courtesy shuttles run 24/7, about every 10 to 15 minutes from the Daily Garage, Express and Long Term lots (delays possible), per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours; shuttles run 24/7."
+   },
+   "driveUpDailyMax": "$14 per day",
+   "prebookRate": "No online reservation option is mentioned on the airport’s parking pages; drive up.",
+   "hourlyOrIncrement": "Daily rate only is published.",
+   "rateNotes": "Official rate as listed on 2026-12-08. Credit card only: swipe the same card to enter and exit; no ticket, and cash is not accepted. The airport says lots or garages may fill and close; drivers are then directed to other lots at the posted rates. Oversized vehicles that need more than one space cannot be accommodated.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.bwiairport.com/to-from-bwi/parking/express-parking/",
+   "visitNotes": "Note the bus-stop number where you board. EV charging only at EV stations.",
+   "sources": [
+    {
+     "label": "Official BWI Express Parking page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/express-parking/"
+    },
+    {
+     "label": "Official BWI parking page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-08",
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Long Term Parking (Lots A and B)",
+   "category": "official",
+   "area": "Two surface lots off MD 162 (Aviation Blvd) between S Camp Meade Rd and Andover Rd",
+   "address": "Lot A: 7160 Aviation Blvd, Linthicum, MD 21240; Lot B: 7161 Aviation Blvd, Linthicum, MD 21240 (GPS addresses)",
+   "access": "Shuttle from covered stops with next-bus arrival monitors. BWI courtesy shuttles run 24/7, about every 10 to 15 minutes from the Daily Garage, Express and Long Term lots (delays possible), per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours; shuttles run 24/7."
+   },
+   "driveUpDailyMax": "$11 per day",
+   "prebookRate": "No online reservation option is mentioned on the airport’s parking pages; drive up.",
+   "hourlyOrIncrement": "Daily rate only is published.",
+   "rateNotes": "Official rate as listed on 2026-12-08; the airport calls it all-inclusive with no hidden fees. More than 10,000 spaces across the two lots. The airport says lots or garages may fill and close; drivers are then directed to other lots at the posted rates. Oversized vehicles that need more than one space cannot be accommodated.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.bwiairport.com/to-from-bwi/parking/long-term-parking/",
+   "visitNotes": "The airport’s most economical option. Note the bus-stop number where you board.",
+   "sources": [
+    {
+     "label": "Official BWI Long Term Parking (Lots A and B) page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/long-term-parking/"
+    },
+    {
+     "label": "Official BWI parking page",
+     "url": "https://www.bwiairport.com/to-from-bwi/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-08",
+   "lastChecked": "2026-12-08"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "Fast Park & Relax (BWI)",
+   "area": "W Nursery Rd, Linthicum Heights; the operator lists a 4-minute ride to the airport",
+   "address": "1718 West Nursery Road, Linthicum Heights, MD 21090",
+   "phone": "410-691-0009",
+   "website": "https://www.thefastpark.com/airport-parking/baltimore-washington-bwi",
+   "bookingUrl": "https://www.thefastpark.com/airport-parking/baltimore-washington-bwi",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s BWI page says the lot is open and staffed 24/7."
+   },
+   "shuttle": "Free shuttle service; the operator lists an average 4-minute ride in normal conditions.",
+   "offers": [
+    "Online reservations",
+    "Free airport shuttle",
+    "Limited covered parking",
+    "Emergency car care services"
+   ],
+   "offersNotes": "The operator warns it expects to fill at times toward the end of December and says a reservation is the only way to guarantee a space. BWI’s off-airport shuttle page assigns Zone 2 to off-airport parking shuttles but does not list operators, so none is flagged as authorized.",
+   "visitNotes": "Covered spaces are limited, per the operator.",
+   "feeNotes": "Daily parking rate $12.00 excluding taxes (as listed on 2026-12-08); the reservation tool shows the trip total.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "Fast Park BWI page",
+     "url": "https://www.thefastpark.com/airport-parking/baltimore-washington-bwi"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Fast Park 2 (BWI)",
+   "area": "Elkridge Landing Rd, Linthicum Heights; the operator lists a 2-minute ride to the airport",
+   "address": "786 Elkridge Landing Road, Linthicum Heights, MD 21090",
+   "phone": "410-691-3333",
+   "website": "https://www.thefastpark.com/airport-parking/baltimore-washington-bwi",
+   "bookingUrl": "https://www.thefastpark.com/airport-parking/baltimore-washington-bwi",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s BWI page says the lot is open and staffed 24/7."
+   },
+   "shuttle": "Free shuttle service; the operator lists an average 2-minute ride in normal conditions.",
+   "offers": [
+    "Online reservations",
+    "Free airport shuttle",
+    "Emergency car care services"
+   ],
+   "offersNotes": "Credit/debit card only, per the operator. The operator warns it expects to fill at times toward the end of December and says a reservation is the only way to guarantee a space. BWI’s off-airport shuttle page assigns Zone 2 to off-airport parking shuttles but does not list operators, so none is flagged as authorized.",
+   "visitNotes": "Card payment only.",
+   "feeNotes": "Daily parking rate $13.00 excluding taxes (as listed on 2026-12-08); the reservation tool shows the trip total.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "Fast Park BWI page",
+     "url": "https://www.thefastpark.com/airport-parking/baltimore-washington-bwi"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot North (BWI)",
+   "area": "S Camp Meade Rd, Linthicum Heights; the operator lists 1.0 mile to the airport",
+   "address": "790 S Camp Meade Road, Linthicum Heights, MD 21090",
+   "phone": "410-850-5300",
+   "website": "https://www.theparkingspot.com/locations/baltimore",
+   "bookingUrl": "https://www.theparkingspot.com/locations/baltimore",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s BWI page does not publish a daily hours table."
+   },
+   "shuttle": "The shuttle picks you up at your vehicle, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Uncovered parking",
+    "Covered parking (8 ft 6 in clearance)",
+    "Shuttle pickup at your vehicle"
+   ],
+   "offersNotes": "Reservations can be changed up to 1 hour before check-in and extended until midnight on the last day, per the operator’s FAQ. Prices are shown only in the reservation tool. BWI’s off-airport shuttle page assigns Zone 2 to off-airport parking shuttles but does not list operators, so none is flagged as authorized.",
+   "visitNotes": "Off I-695 Exit 6B (Camp Meade Rd), just north of the S Camp Meade Rd and Aviation Blvd intersection, across from the north side of BWI.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "The Parking Spot BWI page",
+     "url": "https://www.theparkingspot.com/locations/baltimore"
+    },
+    {
+     "label": "The Parking Spot location addresses and phones",
+     "url": "https://support.theparkingspot.com/hc/en-us/articles/34874163428759-Location-Info-Addresses-Phone-Numbers"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot West (BWI)",
+   "area": "Ridge Rd, Hanover; the operator lists 2.4 miles to the airport",
+   "address": "7188 Ridge Rd, Hanover, MD 21076",
+   "phone": "410-850-7001",
+   "website": "https://www.theparkingspot.com/locations/baltimore",
+   "bookingUrl": "https://www.theparkingspot.com/locations/baltimore",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s BWI page does not publish a daily hours table."
+   },
+   "shuttle": "The shuttle picks you up at your vehicle, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Uncovered parking",
+    "Premium uncovered parking (first dropped off on return)",
+    "EV charging, first come, first served"
+   ],
+   "offersNotes": "The former Econopark facility west of the airport, per the operator. Prices are shown only in the reservation tool. BWI’s off-airport shuttle page assigns Zone 2 to off-airport parking shuttles but does not list operators, so none is flagged as authorized.",
+   "visitNotes": "Although the address is Ridge Rd, the entrance is reached by turning west on Weeping Willow Rd, per the operator; a few minutes from I-95 via MD 100.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "The Parking Spot BWI page",
+     "url": "https://www.theparkingspot.com/locations/baltimore"
+    },
+    {
+     "label": "The Parking Spot location addresses and phones",
+     "url": "https://support.theparkingspot.com/hc/en-us/articles/34874163428759-Location-Info-Addresses-Phone-Numbers"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "BWI Airport Marriott (Park Here, Fly There)",
+   "area": "W Nursery Rd, Linthicum Heights; Marriott lists BWI 1.0 mile away",
+   "address": "1743 West Nursery Road, Linthicum Heights, MD 21090",
+   "phone": "+1 410-859-8300",
+   "website": "https://www.marriott.com/en-us/hotels/bwiap-bwi-airport-marriott/overview/",
+   "bookingUrl": "https://www.marriott.com/offers/park-here-fly-there-OFF-106074/bwiap-bwi-airport-marriott",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the shuttle runs around the clock."
+   },
+   "shuttle": "Complimentary BWI shuttle every 20 minutes around the clock, 7 days a week; airport pickups at location 7 (door 1), location 48 (door 15) or location 60 (door 18), per Marriott.",
+   "offers": [
+    "“Park Here, Fly There.” stay-and-park offer",
+    "On-site self parking",
+    "Complimentary 24-hour airport shuttle"
+   ],
+   "offersNotes": "Marriott’s offer page says “Stay here, fly there, and leave your car with us at the BWI Airport Marriott.” Package terms and prices are not published on the page.",
+   "visitNotes": "Large vans, trucks and trailers are restricted; contact hotel security for alternate parking. No EV charging, per Marriott.",
+   "feeNotes": "On-site parking $20.00 daily, $140.00 weekly (as listed on 2026-12-08).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "BWI Airport Marriott official page",
+     "url": "https://www.marriott.com/en-us/hotels/bwiap-bwi-airport-marriott/overview/"
+    },
+    {
+     "label": "Marriott Park Here, Fly There offer (BWI Airport Marriott)",
+     "url": "https://www.marriott.com/offers/park-here-fly-there-OFF-106074/bwiap-bwi-airport-marriott"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Courtyard Baltimore BWI Airport (Park & Fly)",
+   "area": "W Nursery Rd, Linthicum Heights; Marriott lists BWI 2.0 miles away",
+   "address": "1671 West Nursery Road, Linthicum Heights, MD 21090",
+   "phone": "+1 410-859-8855",
+   "website": "https://www.marriott.com/en-us/hotels/bwica-courtyard-baltimore-bwi-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/bwica-courtyard-baltimore-bwi-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such. The hotel describes its shuttle as running 4:45 AM to midnight; Marriott’s transportation section lists 3:55 AM to 12:00 AM on request."
+   },
+   "shuttle": "Complimentary airport shuttle, 4:45 AM to midnight per the hotel’s description (Marriott’s transportation listing says 3:55 AM – 12:00 AM on request). Arrivals call 410-859-8855 for pickup; departures notify the front desk.",
+   "offers": [
+    "Park & Fly parking with or without a hotel stay",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "Marriott’s page lists Park & Fly rates for guests with a paid stay and for non-guests.",
+   "visitNotes": "No EV charging, per Marriott. The two shuttle-hour figures on the page differ; confirm with the hotel.",
+   "feeNotes": "Park & Fly $8 per day with a paid hotel stay, $12 per day without a stay; on-site parking $5.00 daily (as listed on 2026-12-08).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "Courtyard Baltimore BWI Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/bwica-courtyard-baltimore-bwi-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "TownePlace Suites Baltimore BWI Airport (park-n-fly package)",
+   "area": "Winterson Rd, Linthicum Heights; Marriott lists BWI 2.0 miles away",
+   "address": "1171 Winterson Road, Linthicum Heights, MD 21090",
+   "phone": "+1 410-694-0060",
+   "website": "https://www.marriott.com/en-us/hotels/bwits-towneplace-suites-baltimore-bwi-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/bwits-towneplace-suites-baltimore-bwi-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours and shuttle hours are not published on the page."
+   },
+   "shuttle": "Complimentary airport shuttle on request (+1 410-694-0060), per Marriott; hours are not published.",
+   "offers": [
+    "Park-n-fly package: leave your vehicle up to 7 days after check-out",
+    "Complimentary on-site parking for overnight guests",
+    "Complimentary airport shuttle on request"
+   ],
+   "offersNotes": "Marriott’s page says parking is free for overnight guests and that guests may leave a vehicle after check-out for up to 7 days only with the park-n-fly package. Package prices are not published.",
+   "visitNotes": "No EV charging, per Marriott. Pets welcome (fee applies), per the hotel page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "TownePlace Suites Baltimore BWI Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/bwits-towneplace-suites-baltimore-bwi-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Baltimore BWI Airport (parking packages)",
+   "area": "Elkridge Landing Rd, Linthicum Heights",
+   "address": "815 Elkridge Landing Road, Linthicum Heights, MD 21090",
+   "phone": "+1 410-691-1000",
+   "website": "https://www.ihg.com/holidayinn/hotels/gb/en/linthicum-heights/bwiap/hoteldetail/directions",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/gb/en/linthicum-heights/bwiap/hoteldetail/directions",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the airport shuttle is listed as available 24 hours, every day."
+   },
+   "shuttle": "Free 24-hour shuttle to and from BWI, BWI Light Rail and the BWI Amtrak/MARC station within a 2-mile radius; call the hotel for pickup. Airport pickups at locations 6 and 48 on the baggage-claim level, per IHG.",
+   "offers": [
+    "Parking packages with overnight stay and 4, 8 or 15 days of parking",
+    "Complimentary parking during your stay",
+    "Complimentary 24-hour airport shuttle"
+   ],
+   "offersNotes": "IHG’s parking page says extended parking is available and recommends the parking packages for the best value. The outdoor lot is uncovered with 137 spaces.",
+   "visitNotes": "IHG lists buses, RVs, trailers and trucks as allowed vehicles.",
+   "feeNotes": "Additional days beyond a package are USD 10 per day (as listed on 2026-12-08); package prices are not published on the page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "Holiday Inn Baltimore BWI Airport parking and transportation page (IHG)",
+     "url": "https://www.ihg.com/holidayinn/hotels/gb/en/linthicum-heights/bwiap/hoteldetail/directions"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Baltimore at BWI Airport (Park, Stay, & Go)",
+   "area": "Concourse Dr, Linthicum; Hilton lists BWI about 1.5 miles away",
+   "address": "1300 Concourse Drive, Linthicum, MD 21090",
+   "phone": "+1 410-850-0747",
+   "website": "https://www.hilton.com/en/hotels/baliaes-embassy-suites-baltimore-at-bwi-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/baliaes-embassy-suites-baltimore-at-bwi-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours and shuttle hours are not published on the page."
+   },
+   "shuttle": "Complimentary area shuttle covering the BWI terminals and nearby light rail, Amtrak and MARC stations, per Hilton; hours are not published.",
+   "offers": [
+    "Park, Stay, & Go offer (1-night stay, parking up to 7 nights)",
+    "On-site self parking",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer; Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room, shuttle for registered guests only. Offer prices are not published.",
+   "visitNotes": "Exterior self-parking with in/out privileges; license plate required at check-in. No EV charging, valet or covered parking, per Hilton.",
+   "feeNotes": "Self-parking $15.00 per day (as listed on 2026-12-08).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "Embassy Suites Baltimore at BWI Airport official page",
+     "url": "https://www.hilton.com/en/hotels/baliaes-embassy-suites-baltimore-at-bwi-airport/"
+    },
+    {
+     "label": "Embassy Suites BWI offers page",
+     "url": "https://www.hilton.com/en/hotels/baliaes-embassy-suites-baltimore-at-bwi-airport/offers/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Baltimore BWI Airport (Park, Stay, & Go)",
+   "area": "W Nursery Rd, Linthicum Heights; Hilton lists BWI 1 mile away",
+   "address": "1739 West Nursery Road, Linthicum Heights, MD 21090",
+   "phone": "+1 410-694-0808",
+   "website": "https://www.hilton.com/en/hotels/bwiaphf-hilton-baltimore-bwi-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/bwiaphf-hilton-baltimore-bwi-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the airport shuttle is listed as running 24 hours."
+   },
+   "shuttle": "Complimentary 24/7 shuttle covering a three-mile radius, including BWI, the light rail and the BWI train station, per Hilton.",
+   "offers": [
+    "Park, Stay, & Go offer (1-night stay, parking up to 7 nights)",
+    "On-site self parking",
+    "EV charging on-site",
+    "Complimentary 24-hour airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer; Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room. Offer prices are not published.",
+   "visitNotes": "Uncovered self-parking with in/out privileges; no valet, per Hilton.",
+   "feeNotes": "Self-parking $19.00 overnight; daily parking $10.00 (as listed on 2026-12-08).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-08",
+   "sources": [
+    {
+     "label": "Hilton Baltimore BWI Airport official page",
+     "url": "https://www.hilton.com/en/hotels/bwiaphf-hilton-baltimore-bwi-airport/"
+    },
+    {
+     "label": "Hilton BWI offers page",
+     "url": "https://www.hilton.com/en/hotels/bwiaphf-hilton-baltimore-bwi-airport/offers/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  }
+ ]
+}
