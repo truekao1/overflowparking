@@ -1,0 +1,528 @@
+{
+ "slug": "ut-slc",
+ "city": "Salt Lake City",
+ "citySlug": "slc",
+ "state": "UT",
+ "stateName": "Utah",
+ "airportCode": "SLC",
+ "airportName": "Salt Lake City International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-09",
+ "intro": "This page covers Salt Lake City International’s official parking, with drive-up rates copied on December 9, 2026 from the airport’s parking pages: Premium Reserved Parking on Garage Level 2 ($65 per day), the Hourly/Daily Garage south of the terminal ($5 per hour, $45 per day), uncovered Lot E across the street ($5 per hour, $25 per day) and Long-Term Economy Parking ($14 per day) with free 24-hour shuttles. The airport’s parking page takes online reservations and lists 24-hour availability information at (801) 575-2887. Below are 8 off-airport options that publish their own pages: The Parking Spot’s lot on S 2400 W (formerly Park n’ Jet) and seven airport hotels west of the terminal whose official pages list park-and-fly, long-term parking or park-and-travel rates or packages. Hotels whose pages mention long-term parking without a published rate or package (Courtyard and Residence Inn on Douglas Corrigan Way) were left out. SLC does not list off-airport operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialLots": [
+  {
+   "name": "Premium Reserved Parking (Garage Level 2)",
+   "category": "official",
+   "area": "Level 2 of the parking garage directly south of the terminal, near the terminal doors",
+   "address": "",
+   "access": "Steps from the skybridges to the terminal, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish garage hours."
+   },
+   "driveUpDailyMax": "$65 per day",
+   "prebookRate": "Online reservations are offered through the airport’s parking page (“Book Now”); the page does not publish a separate prebook rate.",
+   "hourlyOrIncrement": "$10 per hour or fraction thereof, up to $65 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-09. An attendant is available; guests without reservations are accommodated if space is available. Posted rates are due on exit; oversized vehicles must make special arrangements and pay additional fees; vehicles parked over 30 days may be relocated at the owner’s expense, per the airport.",
+   "heightRestriction": "8 ft 6 in (garage clearance).",
+   "reservationRequired": false,
+   "bookingUrl": "https://slcairport.com/parking/",
+   "visitNotes": "The garage page says there is no overnight parking on Level 2 for regular hourly/daily parkers; Premium Reserved is the reserved section on that level. Oversized vehicles and ADA needs can be accommodated.",
+   "sources": [
+    {
+     "label": "Official SLC Premium Reserved Parking (Garage Level 2) page",
+     "url": "https://slcairport.com/parking-and-transportation/parking/parking-garage/"
+    },
+    {
+     "label": "Official SLC parking page",
+     "url": "https://slcairport.com/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-09",
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Hourly/Daily Parking Garage",
+   "category": "official",
+   "area": "Covered garage directly south of the terminal",
+   "address": "",
+   "access": "Short walk to the terminal via skybridges, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish garage hours."
+   },
+   "driveUpDailyMax": "$45 per day",
+   "prebookRate": "Online reservations are offered through the airport’s parking page (“Book Now”); the page does not publish a separate prebook rate.",
+   "hourlyOrIncrement": "$5 per hour, up to $45 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-09. Cash and all major credit cards accepted. Accessible spaces on all garage levels are charged the economy rate of $14 per day. Posted rates are due on exit; oversized vehicles must make special arrangements and pay additional fees; vehicles parked over 30 days may be relocated at the owner’s expense, per the airport.",
+   "heightRestriction": "8 ft 6 in.",
+   "reservationRequired": false,
+   "bookingUrl": "https://slcairport.com/parking/",
+   "visitNotes": "No overnight parking on Level 2, per the airport. A Parking Guidance System shows open spaces by color; EV charging ports on each garage level are free, first come, first served. Valet reservations are offered from the parking page.",
+   "sources": [
+    {
+     "label": "Official SLC Hourly/Daily Parking Garage page",
+     "url": "https://slcairport.com/parking-and-transportation/parking/parking-garage/"
+    },
+    {
+     "label": "Official SLC parking page",
+     "url": "https://slcairport.com/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-09",
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Lot E",
+   "category": "official",
+   "area": "Outdoor, uncovered lot just east of the parking garage, across the street from the terminal",
+   "address": "",
+   "access": "Walk across the street to the terminal, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours."
+   },
+   "driveUpDailyMax": "$25 per day",
+   "prebookRate": "Online reservations are offered through the airport’s parking page (“Book Now”); the page does not publish a separate prebook rate.",
+   "hourlyOrIncrement": "$5 per hour, up to $25 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-09. Posted rates are due on exit; oversized vehicles must make special arrangements and pay additional fees; vehicles parked over 30 days may be relocated at the owner’s expense, per the airport.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://slcairport.com/parking/",
+   "visitNotes": "Entrance is just past the Economy Lot, to the right of the ramp leading to the parking garage. Free EV charging ports in Lot E North and Lot E South.",
+   "sources": [
+    {
+     "label": "Official SLC Lot E page",
+     "url": "https://slcairport.com/parking-and-transportation/parking/lot-e/"
+    },
+    {
+     "label": "Official SLC parking page",
+     "url": "https://slcairport.com/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-09",
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Long-Term Economy Parking",
+   "category": "official",
+   "area": "Surface lots south and west of the terminal (Blue lot with shuttle stops 1–5, Red lot with stops 6–8)",
+   "address": "",
+   "access": "Free shuttle between the economy lot and the terminal, 24 hours a day; the economy page says every 8 to 10 minutes and the services page says every 5 to 7 minutes.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours; economy shuttles run 24 hours a day."
+   },
+   "driveUpDailyMax": "$14 per day",
+   "prebookRate": "Online reservations are offered through the airport’s parking page (“Book Now”); the page does not publish a separate prebook rate.",
+   "hourlyOrIncrement": "$2 first hour, $1 each additional hour, up to $14 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-09. Cash and all major credit cards accepted. Posted rates are due on exit; oversized vehicles must make special arrangements and pay additional fees; vehicles parked over 30 days may be relocated at the owner’s expense, per the airport.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://slcairport.com/parking/",
+   "visitNotes": "Accessible parking near every shuttle stop. 28 free dual-port EV chargers in the economy lot. Live shuttle tracker on the airport site; complimentary jump starts, tire inflation, fuel assistance and vehicle locate (801-575-2401).",
+   "sources": [
+    {
+     "label": "Official SLC Economy Parking page",
+     "url": "https://slcairport.com/parking-and-transportation/parking/economy-parking/"
+    },
+    {
+     "label": "Official SLC Parking Services page",
+     "url": "https://slcairport.com/parking-and-transportation/parking/services/"
+    },
+    {
+     "label": "Official SLC parking page",
+     "url": "https://slcairport.com/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-09",
+   "lastChecked": "2026-12-09"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot (SLC)",
+   "area": "S 2400 W, just south of airport property; the operator lists 1.7 miles to the airport",
+   "address": "123 S. 2400 W, Salt Lake City, UT 84116",
+   "phone": "801-364-0089",
+   "website": "https://www.theparkingspot.com/locations/salt-lake-city",
+   "bookingUrl": "https://www.theparkingspot.com/locations/salt-lake-city",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s SLC page does not publish a daily hours table."
+   },
+   "shuttle": "The shuttle picks you up at your vehicle, with luggage assistance, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Covered parking (12 ft clearance)",
+    "Uncovered parking",
+    "Premium covered parking (first dropped off on return; EV charging available)",
+    "Extra-wide uncovered spaces",
+    "Car wash available",
+    "Monthly parking subscriptions"
+   ],
+   "offersNotes": "The page welcomes former Park n’ Jet customers. Reservations can be modified up to 1 hour before check-in and extended until midnight on the last day. Prices are shown only in the reservation tool. SLC’s parking and ground-transportation pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Off I-80 at exit 117, adjacent to the southern tip of airport property and just west of the Radisson Hotel Salt Lake City Airport, per the operator. Entry by scanning your reservation QR code.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "The Parking Spot Salt Lake City page",
+     "url": "https://www.theparkingspot.com/locations/salt-lake-city"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Four Points by Sheraton Salt Lake City Airport (Park & Fly)",
+   "area": "N Admiral Byrd Rd, International Center; Marriott lists SLC 3.8 miles away",
+   "address": "200 N Admiral Byrd Road, Salt Lake City, UT 84116",
+   "phone": "+1 801-746-5200",
+   "website": "https://www.marriott.com/en-us/hotels/slcfp-four-points-salt-lake-city-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/slcfp-four-points-salt-lake-city-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours and shuttle hours are not published on the page."
+   },
+   "shuttle": "Complimentary airport shuttle; reservation required at +1 801-548-5676, per Marriott. Hours are not published.",
+   "offers": [
+    "Park & Fly with or without a hotel stay",
+    "Complimentary on-site parking for guests",
+    "Complimentary airport shuttle (reservation required)"
+   ],
+   "offersNotes": "Marriott’s page says Park & Fly cars must be registered with the front desk.",
+   "visitNotes": "No EV charging, per Marriott.",
+   "feeNotes": "Park & Fly $7 per day with a hotel stay, $10 per day without (as listed on 2026-12-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "Four Points by Sheraton Salt Lake City Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/slcfp-four-points-salt-lake-city-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "SpringHill Suites Salt Lake City Airport (Park Here, Fly There)",
+   "area": "Wiley Post Way, west of the airport; Marriott lists SLC 2.0 miles away",
+   "address": "4955 Wiley Post Way, Salt Lake City, UT 84116",
+   "phone": "+1 801-532-6633",
+   "website": "https://www.marriott.com/en-us/hotels/slcsa-springhill-suites-salt-lake-city-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/offers/park-here-fly-there-package-OFF-218307/slcsa-springhill-suites-salt-lake-city-airport",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the hotel describes a free 24/7 airport shuttle."
+   },
+   "shuttle": "Free 24/7 airport shuttle per the hotel description; Marriott’s transportation section lists it as complimentary, reservation required.",
+   "offers": [
+    "“Park Here, Fly There.” package: room, daily buffet breakfast, airport shuttle and up to 7 days of self-parking",
+    "On-site self parking",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "Promotional code PKF; Marriott lists valid stay dates March 13, 2026 – December 31, 2026. Package prices are not published on the page.",
+   "visitNotes": "No EV charging, per Marriott.",
+   "feeNotes": "On-site parking $10.00 daily (as listed on 2026-12-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "SpringHill Suites Salt Lake City Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/slcsa-springhill-suites-salt-lake-city-airport/overview/"
+    },
+    {
+     "label": "Marriott Park Here, Fly There offer (SpringHill Suites SLC Airport)",
+     "url": "https://www.marriott.com/offers/park-here-fly-there-package-OFF-218307/slcsa-springhill-suites-salt-lake-city-airport"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn & Suites Salt Lake City-Airport West (Park & Fly)",
+   "area": "Wiley Post Way, west of the airport; IHG lists SLC about 2 miles away",
+   "address": "5001 W. Wiley Post Way, Salt Lake City, UT 84116",
+   "phone": "+1 801-741-1800",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/salt-lake-city/slcff/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/salt-lake-city/slcff/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the airport shuttle runs 4:00 AM – 12:00 AM daily."
+   },
+   "shuttle": "Complimentary airport shuttle daily, 4:00 AM – 12:00 AM; airport pickup at Ground Transportation column 4B (call the hotel), per IHG.",
+   "offers": [
+    "Park & Fly options",
+    "On-site parking",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "IHG’s FAQ says parking is for registered guests only.",
+   "visitNotes": "IHG lists buses, RVs, trailers and trucks as allowed vehicles.",
+   "feeNotes": "Park & Fly $35 for 5–6 days and $50 for every 7 days; on-site parking $8 per vehicle daily (as listed on 2026-12-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "Holiday Inn & Suites Salt Lake City-Airport West official page (IHG)",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/salt-lake-city/slcff/hoteldetail"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Homewood Suites by Hilton Salt Lake City Airport (Park and Fly)",
+   "area": "W Douglas Corrigan Way, west of the airport; Hilton lists SLC 3 miles away",
+   "address": "4923 W Douglas Corrigan Way, Salt Lake City, UT 84116",
+   "phone": "+1 801-433-4943",
+   "website": "https://www.hilton.com/en/hotels/slcathw-homewood-suites-salt-lake-city-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/slcathw-homewood-suites-salt-lake-city-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the hotel describes a complimentary 24-hour airport shuttle."
+   },
+   "shuttle": "Complimentary 24-hour airport shuttle, per Hilton.",
+   "offers": [
+    "Park and Fly for registered hotel guests",
+    "Complimentary on-site self-parking",
+    "Complimentary 24-hour airport shuttle"
+   ],
+   "offersNotes": "Hilton’s page says Park and Fly is for registered hotel guests only.",
+   "visitNotes": "Uncovered self-parking; no valet, EV charging or in/out privileges, per Hilton.",
+   "feeNotes": "Park and Fly $15 per day (as listed on 2026-12-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "Homewood Suites Salt Lake City Airport official page",
+     "url": "https://www.hilton.com/en/hotels/slcathw-homewood-suites-salt-lake-city-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn & Suites Salt Lake City Airport (Park and Fly)",
+   "area": "N Admiral Byrd Rd, International Center; Hilton lists SLC 3.82 miles away",
+   "address": "307 North Admiral Byrd Road, Salt Lake City, UT 84116",
+   "phone": "+1 801-530-0088",
+   "website": "https://www.hilton.com/en/hotels/slchshx-hampton-suites-salt-lake-city-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/slchshx-hampton-suites-salt-lake-city-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours and shuttle hours are not published on the page."
+   },
+   "shuttle": "Free shuttle service both ways to the airport, per Hilton; hours are not published.",
+   "offers": [
+    "Park and Fly",
+    "Complimentary on-site self-parking for guests",
+    "Free airport shuttle"
+   ],
+   "offersNotes": "The page lists the Park and Fly price but not its rules or maximum stay.",
+   "visitNotes": "Uncovered self-parking; no valet, EV charging or in/out privileges, per Hilton.",
+   "feeNotes": "Park and Fly $10 per day (as listed on 2026-12-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "Hampton Inn & Suites Salt Lake City Airport official page",
+     "url": "https://www.hilton.com/en/hotels/slchshx-hampton-suites-salt-lake-city-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Salt Lake City Airport (long-term parking)",
+   "area": "Wiley Post Way, west of the airport; Hilton lists SLC 2 miles away",
+   "address": "5151 Wiley Post Way, Salt Lake City, UT 84116",
+   "phone": "+1 801-539-1515",
+   "website": "https://www.hilton.com/en/hotels/slcardt-doubletree-salt-lake-city-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/slcardt-doubletree-salt-lake-city-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours and shuttle hours are not published on the page."
+   },
+   "shuttle": "Complimentary airport shuttle; Hilton says to contact the hotel directly. Hours are not published.",
+   "offers": [
+    "Long-term parking",
+    "Complimentary on-site self-parking with in/out privileges",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "Hilton’s page lists long-term parking at a daily rate; it does not say whether a hotel stay is required.",
+   "visitNotes": "Uncovered self-parking; no valet or EV charging, per Hilton.",
+   "feeNotes": "Long-term parking $8.00 per day (as listed on 2026-12-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "DoubleTree by Hilton Salt Lake City Airport official page",
+     "url": "https://www.hilton.com/en/hotels/slcardt-doubletree-salt-lake-city-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Tru by Hilton Salt Lake City Airport (Park and Travel)",
+   "area": "N Jimmy Doolittle Rd, International Center; Hilton lists an eight-minute drive to SLC",
+   "address": "206 N Jimmy Doolittle Road, Salt Lake City, UT 84116",
+   "phone": "+1 801-783-3170",
+   "website": "https://www.hilton.com/en/hotels/slcruru-tru-salt-lake-city-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/slcruru-tru-salt-lake-city-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published as such; the hotel describes a 24-hour free airport shuttle."
+   },
+   "shuttle": "24-hour free airport shuttle, per Hilton.",
+   "offers": [
+    "Park and Travel",
+    "Complimentary on-site self-parking for guests",
+    "EV charging (1 station)",
+    "24-hour free airport shuttle"
+   ],
+   "offersNotes": "The page lists the Park and Travel price but not its rules or maximum stay.",
+   "visitNotes": "Uncovered self-parking; no valet or in/out privileges; one EV charging station, per Hilton.",
+   "feeNotes": "Park and Travel $12 per day (as listed on 2026-12-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-09",
+   "sources": [
+    {
+     "label": "Tru by Hilton Salt Lake City Airport official page",
+     "url": "https://www.hilton.com/en/hotels/slcruru-tru-salt-lake-city-airport/"
+    }
+   ]
+  }
+ ]
+}
