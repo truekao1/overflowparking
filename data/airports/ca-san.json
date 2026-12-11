@@ -1,0 +1,510 @@
+{
+ "slug": "ca-san",
+ "city": "San Diego",
+ "citySlug": "san",
+ "state": "CA",
+ "stateName": "California",
+ "airportCode": "SAN",
+ "airportName": "San Diego International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-10",
+ "intro": "This page covers San Diego International’s official parking, with rates copied on December 10, 2026 from the airport’s parking page: the Terminal 1 and Terminal 2 Parking Plazas directly across from each terminal ($3 per 15 minutes, $40 daily maximum) and curbside valet at both terminals ($60 per day). Plaza and valet reservations are sold through the official SAN reservation site; the airport says a sold-out reservation does not always mean a full plaza, and SP+ Parking answers lot-status calls 24 hours at 619-291-2087. Below are 8 off-airport options with their own pages: San Diego’s Park, Shuttle & Fly (Lots A and B on Pacific Highway), FOX Parking on California St and Aladdin Airport Parking on Kettner Blvd, plus four nearby hotels whose official pages list a park-and-fly package (TownePlace Suites Liberty Station, Hilton Harbor Island, DoubleTree Bayside and Homewood Suites Liberty Station). Hotels that only charge overnight guest parking or show a long-term parking heading without a package (Courtyard Liberty Station, Sheraton San Diego Resort) were left out. SAN does not list off-airport operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://reservations.san.org/SanDiegoBooking/",
+ "officialLots": [
+  {
+   "name": "Terminal 1 Parking Plaza",
+   "category": "official",
+   "area": "Parking structure directly across from Terminal 1",
+   "address": "",
+   "access": "Walk across to Terminal 1. For Terminal 2 flights, go to the Terminal 1 curb and take the free Inter-Terminal Shuttle (4 AM – 2 AM daily), per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish plaza hours; parking staff answer the help button 24 hours a day."
+   },
+   "driveUpDailyMax": "$40 per day",
+   "prebookRate": "Reservations through the official SAN reservation site (1 to 60 days; book at least 24 hours ahead, no same-day bookings); prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$3 per 15 minutes, up to $40 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-10. Reservations are single use with no in/out privileges and are fully refundable until 1 hour before the scheduled arrival, per the airport; overstays are charged the daily rate.",
+   "heightRestriction": "9 ft 6 in on Level 1; 8 ft 4 in on Levels 2–5.",
+   "reservationRequired": false,
+   "bookingUrl": "https://reservations.san.org/SanDiegoBooking/",
+   "visitNotes": "EV charging stalls ($1.00 per session plus $0.55 per kWh), free tire-inflation station near the Level 1 exit, luggage carts on all levels. If the Terminal 2 plaza and valet are full, the airport suggests this plaza.",
+   "sources": [
+    {
+     "label": "Official SAN parking information page",
+     "url": "https://www.san.org/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-10",
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Terminal 2 Parking Plaza",
+   "category": "official",
+   "area": "Parking structure directly across from Terminal 2",
+   "address": "",
+   "access": "Walk across to Terminal 2, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish plaza hours; parking staff answer the help button 24 hours a day."
+   },
+   "driveUpDailyMax": "$40 per day",
+   "prebookRate": "Reservations through the official SAN reservation site (1 to 60 days; book at least 24 hours ahead, no same-day bookings); prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$3 per 15 minutes, up to $40 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-10. Reservations are single use with no in/out privileges and are fully refundable until 1 hour before the scheduled arrival, per the airport; overstays are charged the daily rate. Reservation holders may park in any unmarked stall and are honored even when the plaza is full for drive-ups.",
+   "heightRestriction": "8 ft 2 in.",
+   "reservationRequired": false,
+   "bookingUrl": "https://reservations.san.org/SanDiegoBooking/",
+   "visitNotes": "Sold-out reservations do not mean the plaza is full for drive-ups: call SP+ Parking at 619-291-2087 (24 hours) to check status before driving in, per the airport. Entry recognizes your plate or reservation QR code.",
+   "sources": [
+    {
+     "label": "Official SAN parking information page",
+     "url": "https://www.san.org/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-10",
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Valet Parking",
+   "category": "official",
+   "area": "Curbside valet at the Terminal 1 and Terminal 2 entrances",
+   "address": "",
+   "access": "Drop off curbside at your terminal, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish valet hours."
+   },
+   "driveUpDailyMax": "$60 per day",
+   "prebookRate": "Reservations through the official SAN reservation site (1 to 60 days; book at least 24 hours ahead, no same-day bookings); prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "Not published.",
+   "rateNotes": "Official rate as listed on 2026-12-10. Reservations are fully refundable until 1 hour before arrival.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://reservations.san.org/SanDiegoBooking/",
+   "visitNotes": "Show your reservation confirmation to the valet attendant at drop-off and remind them of the reservation number at pick-up.",
+   "sources": [
+    {
+     "label": "Official SAN parking information page",
+     "url": "https://www.san.org/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-10",
+   "lastChecked": "2026-12-10"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "San Diego’s Park, Shuttle & Fly — Lot A",
+   "area": "Pacific Highway, Midway/Old Town side of the airport; the operator gives the distance as both “less than 1.5 miles” and “two and a half miles”",
+   "address": "3405 Pacific Highway, San Diego, CA 92101",
+   "phone": "(619) 291-1234",
+   "website": "https://sdparkshuttlefly.com/",
+   "bookingUrl": "https://reserve.sdparkshuttlefly.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says the lots are open and staffed around the clock, 24 hours a day, 7 days a week."
+   },
+   "shuttle": "Free courtesy shuttle. The FAQ says shuttles run only on demand and can take about 15–25 minutes on return: collect your bags, call (619) 291-1234, and wait at your terminal’s Courtesy Vehicle area. Another page describes the shuttle as 24/7.",
+   "offers": [
+    "Online or phone reservations (payment at exit)",
+    "Free airport shuttle",
+    "Cruise-terminal shuttle parking",
+    "Coupon daily rate"
+   ],
+   "offersNotes": "Family owned. Both lots are fully fenced and lit with 24-hour security, per the FAQ. Lost tickets are charged the posted daily maximum (bring your itinerary). All sales are final once services are rendered. SAN’s parking and courtesy-shuttle pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Arrive about 3 hours before departure, the operator suggests. The lot is cashier-less.",
+   "feeNotes": "$20.95 per 24 hours with the website coupon (minimum 2-day stay; not valid with a lost ticket), plus a one-time airport access fee added at exit; the reservation page showed an estimated $25.70 for one day including the access fee (as listed on 2026-12-10). Rates subject to change.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "SD Park, Shuttle & Fly Lot A page",
+     "url": "https://sdparkshuttlefly.com/lot-a/"
+    },
+    {
+     "label": "SD Park, Shuttle & Fly FAQ",
+     "url": "https://sdparkshuttlefly.com/faq/"
+    },
+    {
+     "label": "SD Park, Shuttle & Fly reservations",
+     "url": "https://reserve.sdparkshuttlefly.com/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "San Diego’s Park, Shuttle & Fly — Lot B",
+   "area": "Pacific Highway, Midway/Old Town side of the airport; the operator gives the distance as both “less than 1.5 miles” and “two and a half miles”",
+   "address": "3275 Pacific Highway, San Diego, CA 92101",
+   "phone": "(619) 291-1234",
+   "website": "https://sdparkshuttlefly.com/",
+   "bookingUrl": "https://reserve.sdparkshuttlefly.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says the lots are open and staffed around the clock, 24 hours a day, 7 days a week."
+   },
+   "shuttle": "Free courtesy shuttle. The FAQ says shuttles run only on demand and can take about 15–25 minutes on return: collect your bags, call (619) 291-1234, and wait at your terminal’s Courtesy Vehicle area. Another page describes the shuttle as 24/7.",
+   "offers": [
+    "Online or phone reservations (payment at exit)",
+    "Free airport shuttle",
+    "Cruise-terminal shuttle parking",
+    "Coupon daily rate"
+   ],
+   "offersNotes": "Family owned. Both lots are fully fenced and lit with 24-hour security, per the FAQ. Lost tickets are charged the posted daily maximum (bring your itinerary). All sales are final once services are rendered. SAN’s parking and courtesy-shuttle pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Arrive about 3 hours before departure, the operator suggests. The lot is cashier-less.",
+   "feeNotes": "$20.95 per 24 hours with the website coupon (minimum 2-day stay; not valid with a lost ticket), plus a one-time airport access fee added at exit; the reservation page showed an estimated $25.70 for one day including the access fee (as listed on 2026-12-10). Rates subject to change.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "SD Park, Shuttle & Fly Lot B page",
+     "url": "https://sdparkshuttlefly.com/lot-a-and-lot-b-at-sd-park-shuttle-fly/"
+    },
+    {
+     "label": "SD Park, Shuttle & Fly FAQ",
+     "url": "https://sdparkshuttlefly.com/faq/"
+    },
+    {
+     "label": "SD Park, Shuttle & Fly reservations",
+     "url": "https://reserve.sdparkshuttlefly.com/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "FOX Parking (San Diego)",
+   "area": "California St, Middletown near I-5; the operator says about 1.9 miles from SAN (5–10 minute shuttle)",
+   "address": "3630 California St, San Diego, CA 92101",
+   "phone": "619-625-5253",
+   "website": "https://www.foxparking.com/san-diego-cheap-airport-parking/",
+   "bookingUrl": "https://www.foxparking.com/san-diego-cheap-airport-parking/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The page says “Open 24 Hours Daily.”"
+   },
+   "shuttle": "Free shuttle 24 hours daily, every 25 minutes or on demand. After check-in you get a text link to request the shuttle; on return, go to the terminal’s Courtesy Vehicle/Courtesy Shuttle area and request pickup by the link or the phone number on your ticket, per the operator.",
+   "offers": [
+    "Self parking",
+    "Valet parking",
+    "EV Valet + Charging reservations",
+    "Free airport and cruise shuttle",
+    "Express vehicle pickup by text (619-759-7299)",
+    "Rewards program"
+   ],
+   "offersNotes": "Cashless location: card and electronic payments only. Video surveillance and a security gate with 24-hour monitoring, per the page. SAN’s parking and courtesy-shuttle pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Arrive at least 30 minutes before you want to be at the airport, the operator suggests. Text your ticket number and last name to 619-759-7299 on landing to speed up pickup.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "FOX Parking San Diego airport page",
+     "url": "https://www.foxparking.com/san-diego-cheap-airport-parking/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Aladdin Airport Parking",
+   "area": "Kettner Blvd, Middletown just east of the airport",
+   "address": "2548 Kettner Boulevard, San Diego, CA 92101",
+   "phone": "(619) 696-7275",
+   "website": "https://www.aladdinparking.com/",
+   "bookingUrl": "https://www.aladdinparking.com/reservations.asp",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage describes a “24/7 facility.”"
+   },
+   "shuttle": "Continuous free shuttles with live shuttle tracking, per the operator. Pickup instructions are not published on the homepage.",
+   "offers": [
+    "Online reservations",
+    "Self parking",
+    "Quick-valet parking",
+    "Free shuttle with live tracking",
+    "Auto detailing"
+   ],
+   "offersNotes": "The homepage also lists automated express lanes, a convenience center with real-time flight and shuttle information, and a second phone line, (619) 696-1204. Rates are not published on the homepage. SAN’s parking and courtesy-shuttle pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Also serves the cruise terminals and convention center, per the operator.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "Aladdin Airport Parking homepage",
+     "url": "https://www.aladdinparking.com/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "TownePlace Suites San Diego Airport/Liberty Station (Park Here, Fly There)",
+   "area": "Lee Ct, Liberty Station / Point Loma side of the airport",
+   "address": "2311 Lee Court, San Diego, CA 92101",
+   "phone": "+1 619-881-4100",
+   "website": "https://www.marriott.com/offers/park-here-fly-there-OFF-167184/santa-towneplace-suites-san-diego-airport-liberty-station",
+   "bookingUrl": "https://www.marriott.com/offers/park-here-fly-there-OFF-167184/santa-towneplace-suites-san-diego-airport-liberty-station",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel and shuttle hours are not published on the offer page."
+   },
+   "shuttle": "Airport shuttle included in the package; it must be scheduled and time slots depend on availability, per Marriott.",
+   "offers": [
+    "Park Here, Fly There package (promo code PKF)",
+    "Parking for up to 7 days",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "Package rate includes daily parking for up to 7 days for one car and the airport shuttle; limited number of packages, blackout dates apply, not for groups of ten or more rooms. Valid for stays April 15, 2026 – April 14, 2027.",
+   "visitNotes": "Book with promo code PKF online or by calling 619-881-4100.",
+   "feeNotes": "Additional parking days beyond 7 are $25 per day (as listed on 2026-12-10).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "TownePlace Suites San Diego Airport/Liberty Station Park Here, Fly There offer",
+     "url": "https://www.marriott.com/offers/park-here-fly-there-OFF-167184/santa-towneplace-suites-san-diego-airport-liberty-station"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton San Diego Airport/Harbor Island (Park, Stay & Go)",
+   "area": "Harbor Island Dr, Harbor Island across from the terminals",
+   "address": "1960 Harbor Island Drive, San Diego, CA 92101",
+   "phone": "+1 619-291-6700",
+   "website": "https://www.hilton.com/en/hotels/sanahhf-hilton-san-diego-airport-harbor-island/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/sanahhf-hilton-san-diego-airport-harbor-island/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle hours are given below where Hilton lists them."
+   },
+   "shuttle": "Complimentary on-demand airport shuttle, 4:30 AM – 11:30 PM daily; on arrival, call the hotel after collecting bags, per Hilton.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer, which Hilton describes as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking.",
+   "visitNotes": "Uncovered, secured self-parking with in/out privileges and on-site EV charging; no valet, per Hilton.",
+   "feeNotes": "Regular guest self-parking $35.00 per day (as listed on 2026-12-10).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "Hilton San Diego Airport/Harbor Island offers page",
+     "url": "https://www.hilton.com/en/hotels/sanahhf-hilton-san-diego-airport-harbor-island/offers/"
+    },
+    {
+     "label": "Hilton San Diego Airport/Harbor Island hotel information",
+     "url": "https://www.hilton.com/en/hotels/sanahhf-hilton-san-diego-airport-harbor-island/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton San Diego Bayside (Park, Stay & Go)",
+   "area": "N Harbor Dr, Point Loma bayfront west of the airport",
+   "address": "4875 N Harbor Dr, San Diego, CA 92106",
+   "phone": "+1 619-224-3621",
+   "website": "https://www.hilton.com/en/hotels/sannydt-doubletree-san-diego-bayside/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/sannydt-doubletree-san-diego-bayside/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle hours are given below where Hilton lists them."
+   },
+   "shuttle": "Complimentary airport shuttle, 4:30 AM – 11:45 PM, per Hilton.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer, which Hilton describes as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking.",
+   "visitNotes": "Uncovered, secured self-parking with in/out privileges; no valet and no EV charging, per Hilton.",
+   "feeNotes": "Regular guest self-parking $25.00 per day (as listed on 2026-12-10).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "DoubleTree by Hilton San Diego Bayside offers page",
+     "url": "https://www.hilton.com/en/hotels/sannydt-doubletree-san-diego-bayside/offers/"
+    },
+    {
+     "label": "DoubleTree by Hilton San Diego Bayside hotel information",
+     "url": "https://www.hilton.com/en/hotels/sannydt-doubletree-san-diego-bayside/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Homewood Suites by Hilton San Diego Airport-Liberty Station (Park, Stay & Go)",
+   "area": "Laning Rd, Liberty Station near the airport",
+   "address": "2576 Laning Road, San Diego, CA 92106",
+   "phone": "+1 619-222-0500",
+   "website": "https://www.hilton.com/en/hotels/sanlshw-homewood-suites-san-diego-airport-liberty-station/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/sanlshw-homewood-suites-san-diego-airport-liberty-station/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle hours are given below where Hilton lists them."
+   },
+   "shuttle": "Complimentary airport shuttle to SAN, per Hilton; hours are not published.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer, which Hilton describes as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking.",
+   "visitNotes": "Uncovered, secured self-parking with in/out privileges and on-site EV charging; no valet, per Hilton.",
+   "feeNotes": "Regular guest self-parking $21.00 per day (as listed on 2026-12-10).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-10",
+   "sources": [
+    {
+     "label": "Homewood Suites by Hilton San Diego Airport-Liberty Station offers page",
+     "url": "https://www.hilton.com/en/hotels/sanlshw-homewood-suites-san-diego-airport-liberty-station/offers/"
+    },
+    {
+     "label": "Homewood Suites by Hilton San Diego Airport-Liberty Station hotel information",
+     "url": "https://www.hilton.com/en/hotels/sanlshw-homewood-suites-san-diego-airport-liberty-station/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  }
+ ]
+}
