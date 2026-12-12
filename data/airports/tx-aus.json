@@ -1,0 +1,542 @@
+{
+ "slug": "tx-aus",
+ "city": "Austin",
+ "citySlug": "aus",
+ "state": "TX",
+ "stateName": "Texas",
+ "airportCode": "AUS",
+ "airportName": "Austin–Bergstrom International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-11",
+ "intro": "This page covers Austin–Bergstrom International’s official parking, with rates copied on December 11, 2026 from the airport’s ABIA Parking site: the Red Garage next to the Barbara Jordan Terminal ($7 per hour, $35 daily maximum), the Blue Garage ($5 per hour, $26 per day), Economy Parking with a free 24/7 shuttle ($5 per hour, $14 per day since May 12, 2026), and the H Lot, a $14-per-day overflow lot that opens only when others fill. All but the overflow lot can be reserved through the official booking site. Below are 8 other options with their own pages: The Parking Spot West and East on Hwy 71, Fast Park & Relax on Spirit of Texas Dr ($14.13 a day before taxes and fees, open 24/7), Park&Zoom’s covered self-park and valet lot on airport property off Hotel Dr, its sister Bark&Zoom (valet parking for travelers boarding a pet), and three nearby hotels whose official pages list a park-and-fly offer (Hilton Austin Airport, Homewood Suites Austin Airport and Residence Inn Austin Airport). Home2 Suites Austin Airport lists Park, Stay & Go but says it has no airport shuttle, so it was left out. The ABIA Parking site does not list off-airport operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://parking.flyaustin.com/book/AUS/Parking?parkingCmd=collectParkingDetails",
+ "officialLots": [
+  {
+   "name": "Red Garage",
+   "category": "official",
+   "area": "Parking garage next to the Barbara Jordan Terminal",
+   "address": "",
+   "access": "Short walk to airline check-in, per the airport’s parking site.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The parking site does not publish garage hours."
+   },
+   "driveUpDailyMax": "$35 per day",
+   "prebookRate": "Online reservations through the official ABIA Parking booking site (“Book Now”); the parking site does not publish a separate prebook rate, and prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$7 per hour, up to $35 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-11.",
+   "heightRestriction": "7 ft 8 in.",
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flyaustin.com/book/AUS/Parking?parkingCmd=collectParkingDetails",
+   "visitNotes": "The closest parking to the Barbara Jordan Terminal: indoor covered parking on two public levels, with elevators and stairs connecting them.",
+   "sources": [
+    {
+     "label": "Official ABIA Parking site (AUS parking options and rates)",
+     "url": "https://www.abiaparking.com/"
+    }
+   ],
+   "rateAsOf": "2026-12-11",
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Blue Garage",
+   "category": "official",
+   "area": "Parking garage at the terminal",
+   "address": "",
+   "access": "Walk to the Barbara Jordan Terminal.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The parking site does not publish garage hours."
+   },
+   "driveUpDailyMax": "$26 per day",
+   "prebookRate": "Online reservations through the official ABIA Parking booking site (“Book Now”); the parking site does not publish a separate prebook rate, and prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$5 per hour, up to $26 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-11.",
+   "heightRestriction": "8 ft 0 in.",
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flyaustin.com/book/AUS/Parking?parkingCmd=collectParkingDetails",
+   "visitNotes": "Parking guidance system with real-time space availability in the airport app; professional car detailing is offered in the garage. The parking site shows a “Nightly Blue Garage Exit Closure” notice, so check it before a late-night return.",
+   "sources": [
+    {
+     "label": "Official ABIA Parking site (AUS parking options and rates)",
+     "url": "https://www.abiaparking.com/"
+    },
+    {
+     "label": "Official ABIA Parking Blue Garage page",
+     "url": "https://www.abiaparking.com/blue-garage-parking"
+    }
+   ],
+   "rateAsOf": "2026-12-11",
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Economy Parking",
+   "category": "official",
+   "area": "Surface lots, the closest surface parking to the Barbara Jordan Terminal",
+   "address": "",
+   "access": "Free shuttle to and from the terminal, 24/7, every 10–15 minutes (pickup times may vary); on return, catch it on the lower level across from baggage claim, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The parking site does not publish lot hours; Economy shuttles run 24/7."
+   },
+   "driveUpDailyMax": "$14 per day",
+   "prebookRate": "Online reservations through the official ABIA Parking booking site (“Book Now”); the parking site does not publish a separate prebook rate, and prices are shown only in the booking tool.",
+   "hourlyOrIncrement": "$5 per hour, up to $14 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-11. The airport raised the Economy daily rate from $12 to $14 on May 12, 2026; Red and Blue Garage rates were unchanged.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flyaustin.com/book/AUS/Parking?parkingCmd=collectParkingDetails",
+   "visitNotes": "The cheapest parking the airport runs.",
+   "sources": [
+    {
+     "label": "Official ABIA Parking site (AUS parking options and rates)",
+     "url": "https://www.abiaparking.com/"
+    },
+    {
+     "label": "AUS news release on the May 12, 2026 Economy rate change",
+     "url": "https://www.flyaustin.com/news/advisory-economy-parking-rate-changes-austin-bergstrom-international-airport-go-effect-may-12"
+    }
+   ],
+   "rateAsOf": "2026-12-11",
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "H Lot / Overflow Parking",
+   "category": "official",
+   "area": "Overflow surface lot with shuttle service",
+   "address": "",
+   "access": "Shuttle to and from the terminal, 24/7, every 10–15 minutes (pickup times may vary); the pickup area is on the lower level across from baggage claim, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The parking site lists the lot as closed except for overflow."
+   },
+   "driveUpDailyMax": "$14 per day",
+   "prebookRate": "Not listed for reservations on the parking site.",
+   "hourlyOrIncrement": "Not published.",
+   "rateNotes": "Official rate as listed on 2026-12-11. The parking site marks this lot “Closed – Overflow Parking Only,” so it opens only when other lots fill.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flyaustin.com/book/AUS/Parking?parkingCmd=collectParkingDetails",
+   "visitNotes": "Use this only if the airport opens it for overflow; it is not a lot you can plan on.",
+   "sources": [
+    {
+     "label": "Official ABIA Parking site (AUS parking options and rates)",
+     "url": "https://www.abiaparking.com/"
+    }
+   ],
+   "rateAsOf": "2026-12-11",
+   "lastChecked": "2026-12-11"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot West (AUS)",
+   "area": "Hwy 71 E just east of US 183; the operator lists 1.3 miles to the airport",
+   "address": "1600 Hwy 71 E, Austin, TX 78742",
+   "phone": "512.385.9343",
+   "website": "https://www.theparkingspot.com/locations/austin",
+   "bookingUrl": "https://www.theparkingspot.com/locations/austin",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s Austin page does not publish a daily hours table."
+   },
+   "shuttle": "The shuttle picks you up at your vehicle and drops off at the designated airport pickup point at the main terminal; the operator says West shuttles use a back entrance to the airport without getting on the highway.",
+   "offers": [
+    "Online reservations",
+    "Covered parking (13 ft 6 in clearance)",
+    "Premium covered parking (first dropped off on return)",
+    "Car wash available"
+   ],
+   "offersNotes": "Reservations can be modified (dates, times, parking type and location) up to 1 hour before check-in and extended until midnight on the last day; prices are shown only in the reservation tool, per the operator. The operator says the lot has nearly 1,400 covered spaces. The official ABIA Parking site does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Easiest from downtown Austin and from the north and west (Georgetown, Round Rock, Fredericksburg), per the operator.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "The Parking Spot Austin locations page",
+     "url": "https://www.theparkingspot.com/locations/austin"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot East (AUS)",
+   "area": "Hwy 71 E just west of SH 130, Del Valle; the operator lists 0.9 miles to the airport",
+   "address": "2935 Hwy 71 E, Del Valle, TX 78617",
+   "phone": "512.389.9933",
+   "website": "https://www.theparkingspot.com/locations/austin",
+   "bookingUrl": "https://www.theparkingspot.com/locations/austin",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s Austin page does not publish a daily hours table."
+   },
+   "shuttle": "The shuttle picks you up at your vehicle and drops off at the designated airport pickup point, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Covered parking (8 ft 6 in clearance)",
+    "Premium covered parking (first dropped off on return; EV charging available)"
+   ],
+   "offersNotes": "Reservations can be modified (dates, times, parking type and location) up to 1 hour before check-in and extended until midnight on the last day; prices are shown only in the reservation tool, per the operator. The operator says the lot, built in 2017, has more than 30 EV charging stations. The official ABIA Parking site does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Easiest coming from the east (Bastrop, Manor, College Station) via SH 130/45 toll, per the operator. Entry by scanning your reservation QR code.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "The Parking Spot Austin locations page",
+     "url": "https://www.theparkingspot.com/locations/austin"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Fast Park & Relax (AUS)",
+   "area": "Spirit of Texas Dr, Del Valle; the operator says about a 3-minute shuttle ride to the airport",
+   "address": "2300 Spirit of Texas Drive, Del Valle, TX 78617",
+   "phone": "512-385-8877",
+   "website": "https://www.thefastpark.com/airport-parking/austin-aus-bergstrom-fpr",
+   "bookingUrl": "https://www.thefastpark.com/airport-parking/austin-aus-bergstrom-fpr",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s Austin page says “Open & Staffed 24/7.”"
+   },
+   "shuttle": "Free shuttle with car-side pickup and luggage assistance; average ride about 3 minutes in normal conditions, per the operator.",
+   "offers": [
+    "Online reservations",
+    "100% covered long-term parking",
+    "Free shuttle",
+    "Relax for Rewards program",
+    "Roadside help (flat tires, battery jumps)"
+   ],
+   "offersNotes": "The operator calls it a 4,800-space covered facility and says it expects to fill up at times toward the end of December, when a reservation is the only way to guarantee a space. Accessible transportation may include valet service at no extra cost in certain cases. The official ABIA Parking site does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "A Guest Ambassador on site directs you to a space, per the operator.",
+   "feeNotes": "Daily parking rate $14.13, excluding all applicable taxes and airport fees (as listed on 2026-12-11).",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "Fast Park & Relax Austin page",
+     "url": "https://www.thefastpark.com/airport-parking/austin-aus-bergstrom-fpr"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Park&Zoom",
+   "area": "Hotel Dr on airport property, across from the Hilton Austin Airport (enter on Presidential Blvd, first right onto Hotel Dr)",
+   "address": "9518 Hotel Dr., Austin, TX 78719",
+   "phone": "512-530-PARK (7275)",
+   "website": "https://www.parkandzoom.com/",
+   "bookingUrl": "https://www.parkandzoom.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage says “OPEN 24/7” and “24-hour access.”"
+   },
+   "shuttle": "EV shuttles meet self-parkers at their vehicle, with luggage help; the operator says the ride to the Barbara Jordan Terminal takes less than five minutes with no street stops. Valet customers ride a dedicated valet shuttle.",
+   "offers": [
+    "Covered self-park",
+    "Covered valet parking",
+    "Free EV charging for valet customers",
+    "Car care (wash, detail, oil change, windshield chip repair, gas fill-up)",
+    "ZoomClub rewards",
+    "Same-day reservations before 5 AM"
+   ],
+   "offersNotes": "A privately run, locally owned covered lot on airport property (not an airport-run lot). 10% discounts for airline employees, AAA, AARP, military, government and some corporate IDs. Reservation fee $5.95 ($1.95 for ZoomClub members), non-refundable. The official ABIA Parking site does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Self-parkers are assigned an aisle for their return day so drop-off at the car is quick. Extra-wide covered spaces with no poles.",
+   "feeNotes": "Covered self-park $16.95 per day and covered valet $20.95 per day, plus sales tax and a 10% ABIA fee; hourly $5 (as listed on 2026-12-11).",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "Park&Zoom homepage",
+     "url": "https://www.parkandzoom.com/"
+    },
+    {
+     "label": "Park&Zoom on-airport parking page",
+     "url": "https://www.parkandzoom.com/parking-abia-off-site"
+    },
+    {
+     "label": "Park&Zoom FAQ",
+     "url": "https://www.parkandzoom.com/faq"
+    },
+    {
+     "label": "Park&Zoom contact page",
+     "url": "https://www.parkandzoom.com/contact"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Bark&Zoom (pet boarding + valet parking)",
+   "area": "Cardinal Loop on the airport, north of the main entrance (take the airport exit, turn left at the light)",
+   "address": "2601 Cardinal Loop, Austin, TX 78617",
+   "phone": "512-817-BARK (2275)",
+   "website": "https://www.barkandzoom.com/",
+   "bookingUrl": "https://www.barkandzoom.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The homepage says “Open 24/7.”"
+   },
+   "shuttle": "Complimentary all-electric shuttle to and from the Barbara Jordan Terminal; on return it waits on the lower level behind pillar #1, per the operator.",
+   "offers": [
+    "Covered valet parking with pet boarding",
+    "Free terminal shuttle",
+    "Car care (oil changes, car washes)",
+    "ZoomClub points shared with Park&Zoom"
+   ],
+   "offersNotes": "Park&Zoom’s sister facility: drop off a dog or cat for boarding and the valet parks your car in the adjacent covered lot. The covered valet rate is stated for travelers who board a pet. The official ABIA Parking site does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Most check-ins take a few minutes, per the operator. Useful only if you are boarding a pet.",
+   "feeNotes": "Covered valet parking $16.95 per day when you board your pet, plus sales tax and a 10% ABIA fee (as listed on 2026-12-11).",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "Bark&Zoom homepage",
+     "url": "https://www.barkandzoom.com/"
+    },
+    {
+     "label": "Bark&Zoom contact page",
+     "url": "https://www.barkandzoom.com/contact/contact-us"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Austin Airport (Park, Stay & Go)",
+   "area": "Hotel Dr on airport property",
+   "address": "9515 Hotel Drive, Austin, TX 78719",
+   "phone": "+1 512-385-6767",
+   "website": "https://www.hilton.com/en/hotels/ausahhf-hilton-austin-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/ausahhf-hilton-austin-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle details are below."
+   },
+   "shuttle": "Complimentary airport shuttle to the ABIA main terminal only, per Hilton; hours are not published.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Park & Stay offer",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer. Hilton describes Park, Stay & Go as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking.",
+   "visitNotes": "Uncovered, unsecured self-parking with in/out privileges; no valet, per Hilton.",
+   "feeNotes": "Regular guest self-parking $15.00 per day (as listed on 2026-12-11).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "Hilton Austin Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/ausahhf-hilton-austin-airport/offers/"
+    },
+    {
+     "label": "Hilton Austin Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/ausahhf-hilton-austin-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Homewood Suites by Hilton Austin Airport (Park, Stay & Go)",
+   "area": "Caseybridge Ct, southeast Austin (78744)",
+   "address": "3204 Caseybridge Court, Austin, TX 78744",
+   "phone": "+1 512-614-2488",
+   "website": "https://www.hilton.com/en/hotels/auswbhw-homewood-suites-austin-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/auswbhw-homewood-suites-austin-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle hours are below."
+   },
+   "shuttle": "Complimentary airport shuttle on request, 4:00 AM – 11:59 PM; call on arrival at the airport, and schedule airport drop-off in advance, per Hilton.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Complimentary airport shuttle (on request)"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer. Hilton describes Park, Stay & Go as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking.",
+   "visitNotes": "Uncovered, unsecured self-parking with in/out privileges; no valet, per Hilton.",
+   "feeNotes": "Regular guest self-parking $4.99 per day (as listed on 2026-12-11).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "Homewood Suites Austin Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/auswbhw-homewood-suites-austin-airport/offers/"
+    },
+    {
+     "label": "Homewood Suites Austin Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/auswbhw-homewood-suites-austin-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Residence Inn Austin Airport (Park Here, Fly There)",
+   "area": "Caseybridge Ct, southeast Austin (78744)",
+   "address": "3201 Caseybridge Court, Austin, TX 78744",
+   "phone": "+1 512-326-1100",
+   "website": "https://www.marriott.com/offers/park-here-fly-there-austin-OFF-167591/ausra-residence-inn-austin-airport",
+   "bookingUrl": "https://www.marriott.com/offers/park-here-fly-there-austin-OFF-167591/ausra-residence-inn-austin-airport",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published on the offer page."
+   },
+   "shuttle": "The offer page does not publish shuttle details; ask the hotel before booking.",
+   "offers": [
+    "Park Here, Fly There package"
+   ],
+   "offersNotes": "Marriott’s offer page for this hotel describes Park Here, Fly There as “Stay here, fly there, and leave your car with us.” Parking length, shuttle and price terms are not published on the page; check them when booking.",
+   "visitNotes": "Confirm parking length and shuttle availability with the hotel when booking.",
+   "flags": {
+    "shuttle": false,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-11",
+   "sources": [
+    {
+     "label": "Residence Inn Austin Airport Park Here, Fly There offer page",
+     "url": "https://www.marriott.com/offers/park-here-fly-there-austin-OFF-167591/ausra-residence-inn-austin-airport"
+    }
+   ]
+  }
+ ]
+}
