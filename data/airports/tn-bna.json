@@ -1,0 +1,617 @@
+{
+ "slug": "tn-bna",
+ "city": "Nashville",
+ "citySlug": "bna",
+ "state": "TN",
+ "stateName": "Tennessee",
+ "airportCode": "BNA",
+ "airportName": "Nashville International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-12",
+ "intro": "This page covers Nashville International Airport’s official parking, with rates copied on December 12, 2026 from the airport’s Park at BNA page: Valet across from the terminal ($48 per day, 24/7), Terminal Garage 1 & 2 ($36 daily maximum) and Economy Lots B and C ($24 per day, free shuttle every 10 minutes). BNA went cashless on July 1, 2026, and its parking page offers no advance reservations. Below are 9 other options with their own pages: four off-airport lots (The Parking Spot on Donelson Pike, Flight Park, Executive Travel & Parking, and Propark’s Fly Away Airport Parking on Murfreesboro Pike) and five nearby hotels whose official pages list a park-and-fly offer (Cambria Hotel Nashville Airport, Embassy Suites, Hampton Inn Century Place, DoubleTree Suites and Homewood Suites). BNA does not list off-airport parking operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://www.flynashville.com/parking",
+ "officialLots": [
+  {
+   "name": "BNA Valet",
+   "category": "official",
+   "area": "Ground floor of Terminal Garage 1, directly across from the terminal",
+   "address": "",
+   "access": "Hand over your car across from the terminal; call when your flight lands and the car is waiting at the same ground-level valet area.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The airport says valet service is available 24/7."
+   },
+   "driveUpDailyMax": "$48 per day",
+   "prebookRate": "BNA’s parking page does not offer advance reservations or a separate prebook rate; you pay the posted rate on exit.",
+   "hourlyOrIncrement": "Flat daily rate.",
+   "rateNotes": "Official rate as listed on 2026-12-12. BNA went cashless on July 1, 2026; pay by card (Cash-to-Card machines are in the terminal), per the airport.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flynashville.com/parking",
+   "visitNotes": "Valet line 615-275-4860; automated vehicle retrieval 615-275-5381. From I-40, valet is reachable only from Exit 216B. Car wash available for an extra fee.",
+   "sources": [
+    {
+     "label": "BNA official parking page (Park at BNA)",
+     "url": "https://www.flynashville.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-12",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Terminal Garage 1 & 2",
+   "category": "official",
+   "area": "Covered garages next to the terminal",
+   "address": "",
+   "access": "Short walk to the terminal, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish garage hours."
+   },
+   "driveUpDailyMax": "$36 per day",
+   "prebookRate": "BNA’s parking page does not offer advance reservations or a separate prebook rate; you pay the posted rate on exit.",
+   "hourlyOrIncrement": "Free up to 30 minutes; $18 for 30–60 minutes; $36 after 60 minutes, up to $36 per day.",
+   "rateNotes": "Official rate as listed on 2026-12-12. BNA went cashless on July 1, 2026; pay by card (Cash-to-Card machines are in the terminal), per the airport.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flynashville.com/parking",
+   "visitNotes": "About 2,160 covered spaces with a park-assist guidance system, pay-on-foot kiosks and EV charging (Garage 1 levels P2–P6, Garage 2 levels P2–P3). Motorcycle parking in the northeast corner of every level.",
+   "sources": [
+    {
+     "label": "BNA official parking page (Park at BNA)",
+     "url": "https://www.flynashville.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-12",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Economy Lot B",
+   "category": "official",
+   "area": "Surface economy lot with shuttle",
+   "address": "",
+   "access": "Free shuttle every 10 minutes; from the terminal, follow signs on the Arrivals Level (Level 2) for Lots B & C to the shuttle station, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours; it lists shuttles every 10 minutes."
+   },
+   "driveUpDailyMax": "$24 per day",
+   "prebookRate": "BNA’s parking page does not offer advance reservations or a separate prebook rate; you pay the posted rate on exit.",
+   "hourlyOrIncrement": "Free up to 10 minutes; $24 from 10 minutes to 24 hours.",
+   "rateNotes": "Official rate as listed on 2026-12-12. BNA went cashless on July 1, 2026; pay by card (Cash-to-Card machines are in the terminal), per the airport.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flynashville.com/parking",
+   "visitNotes": "Oversized-vehicle parking is available in Lots B and C at special pricing. Shuttles are wheelchair-accessible; real-time shuttle tracking is on the airport site.",
+   "sources": [
+    {
+     "label": "BNA official parking page (Park at BNA)",
+     "url": "https://www.flynashville.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-12",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Economy Lot C",
+   "category": "official",
+   "area": "Surface economy lot with shuttle",
+   "address": "",
+   "access": "Free shuttle every 10 minutes from the Lots B & C shuttle station on the Arrivals Level (Level 2), per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish lot hours; it lists shuttles every 10 minutes."
+   },
+   "driveUpDailyMax": "$24 per day",
+   "prebookRate": "BNA’s parking page does not offer advance reservations or a separate prebook rate; you pay the posted rate on exit.",
+   "hourlyOrIncrement": "Free up to 10 minutes; $24 from 10 minutes to 24 hours.",
+   "rateNotes": "Official rate as listed on 2026-12-12. BNA went cashless on July 1, 2026; pay by card (Cash-to-Card machines are in the terminal), per the airport.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flynashville.com/parking",
+   "visitNotes": "Same rate as Lot B; oversized-vehicle parking available at special pricing.",
+   "sources": [
+    {
+     "label": "BNA official parking page (Park at BNA)",
+     "url": "https://www.flynashville.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-12",
+   "lastChecked": "2026-12-12"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot (BNA)",
+   "area": "West side of Donelson Pike, south of Elm Hill Pike; the operator lists 1.3 miles to the airport",
+   "address": "560 Donelson Pike, Nashville, TN 37214",
+   "phone": "615.883.9196",
+   "website": "https://www.theparkingspot.com/locations/nashville",
+   "bookingUrl": "https://www.theparkingspot.com/locations/nashville",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s Nashville page does not publish a daily hours table."
+   },
+   "shuttle": "Complimentary door-to-door shuttle; the shuttle picks you up at your vehicle, with luggage help, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Uncovered valet",
+    "Covered valet (9 ft clearance)",
+    "Car wash available",
+    "EV charging available"
+   ],
+   "offersNotes": "The operator calls this the only all-valet airport parking facility near BNA. Reservations can be modified (dates, times, parking type and location) up to 1 hour before check-in and extended until midnight on the last day; prices are shown only in the reservation tool. BNA’s official parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Off I-40 at Exit 216B. Scan your reservation QR code to enter, per the operator.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "The Parking Spot Nashville page",
+     "url": "https://www.theparkingspot.com/locations/nashville"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Flight Park",
+   "area": "Donelson Pike behind FedEx, off I-40 (Exit 216C eastbound / Exit 216 westbound)",
+   "address": "534 Donelson Pike, Nashville, TN 37214",
+   "phone": "(615) 695-7275",
+   "website": "https://www.flightpark.net/",
+   "bookingUrl": "https://www.flightpark.net/reservation/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says Flight Park is “always open, 24/7/365.”"
+   },
+   "shuttle": "Free on-demand vans; about a 3–4 minute ride to the airline curb. On return, call 615-695-PARK (7275) once you have your bags; the shuttle meets you at the “Limousines” staging area in the short-term parking garage one level below baggage claim, per the operator.",
+   "offers": [
+    "Free online reservations (no admin fee)",
+    "Outdoor valet parking",
+    "Indoor climate-controlled valet parking",
+    "Complimentary baggage handling",
+    "Car wash, detailing and oil changes",
+    "Flight Club rewards"
+   ],
+   "offersNotes": "Locally owned valet-only lot: pull under the canopy, a valet takes the car and loads your luggage. Reservations are recommended but not required. Charges run in 24-hour periods from check-in with a 3-hour grace period, plus a $3.50-per-stay airport access fee and 9.25% sales tax. One discount per stay. BNA’s official parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Allow about 10 minutes the first time you park, per the operator.",
+   "feeNotes": "Outdoor valet $21.00 per day; indoor climate-controlled valet $30.00 per day, online or drive-up, excluding taxes and fees (as listed on 2026-12-12).",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "Flight Park homepage",
+     "url": "https://www.flightpark.net/"
+    },
+    {
+     "label": "Flight Park rates & services",
+     "url": "https://www.flightpark.net/rates-services/"
+    },
+    {
+     "label": "Flight Park FAQ",
+     "url": "https://www.flightpark.net/faq/"
+    },
+    {
+     "label": "Flight Park parking process",
+     "url": "https://www.flightpark.net/parking-process/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Executive Travel & Parking",
+   "area": "Royal Parkway off Donelson Pike (I-40 Exit 216B), behind Panera; the operator says 1.4 miles to the terminal",
+   "address": "616 Royal Parkway, Nashville, TN 37214",
+   "phone": "615-523-5100",
+   "website": "https://executivetravelandparking.com/",
+   "bookingUrl": "https://reservations.executivetravelandparking.com/reservation/book/#Quotes",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The site says “Always Open 24/7 365 Days a Year.”"
+   },
+   "shuttle": "Shuttles run directly to and from the terminal; the operator says it always has multiple shuttles making the 1.4-mile trip so waits are short.",
+   "offers": [
+    "Online quotes and guaranteed reservations",
+    "Valet parking (pull under the canopy)",
+    "Car wash and detailing",
+    "Oil changes and other maintenance",
+    "Frequent Parkers program (7 points = 1 free day)"
+   ],
+   "offersNotes": "Locally owned; the operator says it opened in 1990 as BNA’s first valet airport parking service. Fenced lot, staffed and monitored by video 24 hours a day. BNA’s official parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "From Nashville take Exit 216B toward Donelson North and turn left onto Royal Parkway just past Shoney’s; the lot is on the left past Panera, per the operator.",
+   "feeNotes": "$19 per day (as listed on 2026-12-12).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "Executive Travel & Parking homepage",
+     "url": "https://executivetravelandparking.com/"
+    },
+    {
+     "label": "Executive Travel & Parking valet services page",
+     "url": "https://executivetravelandparking.com/airport-valet-services/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Fly Away Airport Parking (Propark)",
+   "area": "Murfreesboro Pike near Town Park Dr, south side of eastbound Murfreesboro Pike",
+   "address": "1671 Murfreesboro Pike, Nashville, TN 37217",
+   "phone": "615-367-2200",
+   "website": "https://www.propark.com/facilities/fly-away-parking/",
+   "bookingUrl": "https://www.propark.com/facilities/fly-away-parking/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "Propark’s facility page lists 24/7 for every day."
+   },
+   "shuttle": "Shuttles to all BNA terminals operate 24/7 and take a few minutes, per Propark.",
+   "offers": [
+    "Online reservations (Propark / ParkChirp app)",
+    "Self park",
+    "Valet parking",
+    "Oversize-vehicle friendly"
+   ],
+   "offersNotes": "Run by Propark Mobility. No in/out access and no height restriction; license plate required. BNA’s official parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Look for a black chain-link fenced lot with green “Enter” signs and a white post sign reading “Fly Away Airport Parking,” per Propark.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "Propark Fly Away facility page",
+     "url": "https://www.propark.com/facilities/fly-away-parking/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Cambria Hotel Nashville Airport (Park n Fly Packages)",
+   "area": "Rachel Dr, about a 5-minute drive from BNA",
+   "address": "44 Rachel Drive, Nashville, TN 37214",
+   "phone": "615-645-1945",
+   "website": "https://www.cambrianashvilleairport.com/",
+   "bookingUrl": "https://www.cambrianashvilleairport.com/promotions",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; check-in 3 PM, check-out 11 AM."
+   },
+   "shuttle": "The hotel’s promotions page mentions complimentary shuttle service to and from BNA; hours are not published.",
+   "offers": [
+    "Park n Fly Packages (3, 5, 7 or up to 14 nights of parking)",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s promotions page describes Park & Fly Packages with a stay plus on-site parking for 3, 5, 7 or up to 14 nights. Package prices are shown only for your dates when booking. This hotel is not on BNA’s authorized hotel shuttle list.",
+   "visitNotes": "Confirm shuttle times with the hotel before an early flight.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "Cambria Hotel Nashville Airport promotions page",
+     "url": "https://www.cambrianashvilleairport.com/promotions"
+    },
+    {
+     "label": "Cambria Hotel Nashville Airport homepage",
+     "url": "https://www.cambrianashvilleairport.com/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Nashville Airport (Park, Stay & Go)",
+   "area": "Century Blvd, Donelson (37214)",
+   "address": "10 Century Boulevard, Nashville, TN 37214",
+   "phone": "+1 615-871-0033",
+   "website": "https://www.hilton.com/en/hotels/bnanaes-embassy-suites-nashville-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/bnanaes-embassy-suites-nashville-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle details are below."
+   },
+   "shuttle": "Complimentary airport shuttle to BNA, 4:00 AM – 12:30 AM daily, per Hilton.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Park & Stay offer",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer. Hilton describes Park, Stay & Go as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking. BNA’s ground transportation page lists this hotel as an authorized hotel shuttle provider; hotel shuttles pick up at the Ground Transportation Center, Level 1 of Terminal Garage 2.",
+   "visitNotes": "Uncovered, unsecured self-parking with in/out privileges; no valet, per Hilton.",
+   "feeNotes": "Regular guest self-parking $20.00 per day (as listed on 2026-12-12).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "Embassy Suites by Hilton Nashville Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/bnanaes-embassy-suites-nashville-airport/offers/"
+    },
+    {
+     "label": "Embassy Suites by Hilton Nashville Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/bnanaes-embassy-suites-nashville-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    },
+    {
+     "label": "BNA ground transportation page (authorized hotel shuttles)",
+     "url": "https://flynashville.com/ground-transportation"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn by Hilton Nashville Airport Century Place (Park, Stay & Go)",
+   "area": "Century Blvd, Donelson (37214)",
+   "address": "1 Century Boulevard, Nashville, TN 37214",
+   "phone": "+1 615-885-1122",
+   "website": "https://www.hilton.com/en/hotels/bnallhx-hampton-nashville-airport-century-place/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/bnallhx-hampton-nashville-airport-century-place/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle details are below."
+   },
+   "shuttle": "Complimentary airport shuttle to BNA, 4 AM – midnight, per Hilton.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Park & Stay offer",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer. Hilton describes Park, Stay & Go as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking. BNA’s ground transportation page lists this hotel as an authorized hotel shuttle provider; hotel shuttles pick up at the Ground Transportation Center, Level 1 of Terminal Garage 2.",
+   "visitNotes": "Secured, uncovered self-parking with in/out privileges; no valet, per Hilton.",
+   "feeNotes": "Regular guest self-parking $10.00 per day (as listed on 2026-12-12).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "Hampton Inn by Hilton Nashville Airport Century Place offers page",
+     "url": "https://www.hilton.com/en/hotels/bnallhx-hampton-nashville-airport-century-place/offers/"
+    },
+    {
+     "label": "Hampton Inn by Hilton Nashville Airport Century Place hotel information",
+     "url": "https://www.hilton.com/en/hotels/bnallhx-hampton-nashville-airport-century-place/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    },
+    {
+     "label": "BNA ground transportation page (authorized hotel shuttles)",
+     "url": "https://flynashville.com/ground-transportation"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree Suites by Hilton Nashville Airport (Park, Stay & Go)",
+   "area": "Atrium Way off Elm Hill Pike (37214)",
+   "address": "2424 Atrium Way, Nashville, TN 37214",
+   "phone": "+1 615-889-8889",
+   "website": "https://www.hilton.com/en/hotels/bnaebdt-doubletree-suites-nashville-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/bnaebdt-doubletree-suites-nashville-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle details are below."
+   },
+   "shuttle": "Complimentary hotel shuttle to BNA, per Hilton; hours are not published.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Park & Stay offer",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer. Hilton describes Park, Stay & Go as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking. BNA’s ground transportation page lists this hotel as an authorized hotel shuttle provider; hotel shuttles pick up at the Ground Transportation Center, Level 1 of Terminal Garage 2.",
+   "visitNotes": "Uncovered, unsecured self-parking with in/out privileges; no valet, per Hilton. Ask for shuttle times before an early flight.",
+   "feeNotes": "Regular guest self-parking $20.00 per day (as listed on 2026-12-12).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "DoubleTree Suites by Hilton Nashville Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/bnaebdt-doubletree-suites-nashville-airport/offers/"
+    },
+    {
+     "label": "DoubleTree Suites by Hilton Nashville Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/bnaebdt-doubletree-suites-nashville-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    },
+    {
+     "label": "BNA ground transportation page (authorized hotel shuttles)",
+     "url": "https://flynashville.com/ground-transportation"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Homewood Suites by Hilton Nashville-Airport (Park, Stay & Go)",
+   "area": "Elm Hill Pike off I-40, about two miles from the airport (37214)",
+   "address": "2640 Elm Hill Pike, Nashville, TN 37214",
+   "phone": "+1 615-884-8111",
+   "website": "https://www.hilton.com/en/hotels/bnahwhw-homewood-suites-nashville-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/bnahwhw-homewood-suites-nashville-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle details are below."
+   },
+   "shuttle": "Complimentary airport shuttle, weekdays 7 AM – 11 PM, per Hilton; weekend hours are not published.",
+   "offers": [
+    "Park, Stay & Go offer (1-night stay, parking up to 7 nights, airport shuttle)",
+    "Park & Stay offer",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer. Hilton describes Park, Stay & Go as a 1-night stay with parking for up to 7 nights plus airport shuttle service, limited to one vehicle per room; shuttle is for registered guests only. Package prices are shown only when booking. BNA’s ground transportation page lists this hotel as an authorized hotel shuttle provider; hotel shuttles pick up at the Ground Transportation Center, Level 1 of Terminal Garage 2.",
+   "visitNotes": "Uncovered, unsecured self-parking with in/out privileges; no valet, per Hilton. Weekend shuttle service is not stated, so ask before booking.",
+   "feeNotes": "Regular guest self-parking $10.00 per day (as listed on 2026-12-12).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-12",
+   "sources": [
+    {
+     "label": "Homewood Suites by Hilton Nashville-Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/bnahwhw-homewood-suites-nashville-airport/offers/"
+    },
+    {
+     "label": "Homewood Suites by Hilton Nashville-Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/bnahwhw-homewood-suites-nashville-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer terms",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    },
+    {
+     "label": "BNA ground transportation page (authorized hotel shuttles)",
+     "url": "https://flynashville.com/ground-transportation"
+    }
+   ]
+  }
+ ]
+}
