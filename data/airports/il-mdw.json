@@ -1,0 +1,630 @@
+{
+ "slug": "il-mdw",
+ "city": "Chicago",
+ "citySlug": "mdw",
+ "state": "IL",
+ "stateName": "Illinois",
+ "airportCode": "MDW",
+ "airportName": "Chicago Midway International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-13",
+ "intro": "This page covers Chicago Midway International Airport’s official parking, with rates copied on December 13, 2026 from the Chicago Department of Aviation’s Midway parking pages: the Terminal Garage next to the terminal (hourly Level 1, $67 per 24 hours; daily Levels 2–6, $43 per 24 hours), the Economy Garage and Economy Lot on W. 55th St. ($15 per 24 hours, free shuttle every 10–15 minutes) and reserved covered spaces on garage Level 2 (a $10 per day reservation fee on top of parking). Rates include taxes. The airport’s Daily Lot at 55th St. and Kilpatrick Ave. is listed as temporarily closed. Below are 9 other options with their own pages: five off-airport lots (The Parking Spot on W 47th St, Midway SpeedPark’s North and South lots, Midway HotSpot and Airways Parking) and four hotels on S. Cicero Ave. whose own pages list park-and-fly or long-term parking (Hampton Inn, Hilton Garden Inn, Residence Inn and Chicago Marriott Midway). Midway does not list off-airport parking operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://mdw.clickandpark.com/",
+ "officialLots": [
+  {
+   "name": "Terminal Garage — Hourly (Level 1)",
+   "category": "official",
+   "area": "Level 1 of the Terminal Garage, adjacent to the terminal",
+   "address": "5701 S. Cicero Ave., Chicago, IL 60638",
+   "access": "Walk to the terminal; the garage is adjacent to the terminal building, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$67 for 8 to 24 hours",
+   "prebookRate": "Midway’s rate pages list drive-up rates only; the separate reserved-parking option on Level 2 of the Terminal Garage adds a $10 per day reservation fee on top of parking (see Reserved Parking).",
+   "hourlyOrIncrement": "$4 up to 1 hour; $8 for 1–2 hours; $12 for 2–3 hours; $16 for 3–4 hours; $32 for 4–8 hours; $67 for 8–24 hours.",
+   "rateNotes": "Official rate as listed on 2026-12-13. Rates include all taxes, per the airport. Pay the cashier on exit; cash and major credit cards accepted. Parking over 30 days must be arranged in advance with the Parking Garage Office, (773) 838-0756.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx",
+   "visitNotes": "Meant for short stays. Four Level II EV charging stations are on Level 1, per the airport.",
+   "sources": [
+    {
+     "label": "Midway Terminal Garage – Hourly page",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/mainhourly.aspx"
+    },
+    {
+     "label": "Midway official parking page (General Parking Information)",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx"
+    }
+   ],
+   "rateAsOf": "2026-12-13",
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Terminal Garage — Daily (Levels 2–6)",
+   "category": "official",
+   "area": "Levels 2–6 of the Terminal Garage, adjacent to the terminal",
+   "address": "5701 S. Cicero Ave., Chicago, IL 60638",
+   "access": "Walk to the terminal; the garage is adjacent to the terminal building, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$43 for 8 to 24 hours",
+   "prebookRate": "Midway’s rate pages list drive-up rates only; the separate reserved-parking option on Level 2 of the Terminal Garage adds a $10 per day reservation fee on top of parking (see Reserved Parking).",
+   "hourlyOrIncrement": "$4 up to 1 hour; $8 for 1–2 hours; $12 for 2–3 hours; $16 for 3–4 hours; $32 for 4–8 hours; $43 for 8–24 hours.",
+   "rateNotes": "Official rate as listed on 2026-12-13. Rates include all taxes, per the airport. Pay the cashier on exit; cash and major credit cards accepted. Parking over 30 days must be arranged in advance with the Parking Garage Office, (773) 838-0756.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx",
+   "visitNotes": "Note which level you parked on before leaving the garage, per the airport.",
+   "sources": [
+    {
+     "label": "Midway Terminal Garage – Daily page",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/maindaily.aspx"
+    },
+    {
+     "label": "Midway official parking page (General Parking Information)",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx"
+    }
+   ],
+   "rateAsOf": "2026-12-13",
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Economy Garage",
+   "category": "official",
+   "area": "West of S. Cicero Ave. and north of 55th St., 1/4 mile west of Cicero",
+   "address": "5050 W. 55th St., Chicago, IL 60638",
+   "access": "Free shuttle buses every 10–15 minutes to and from the main terminal, per the airport. Note your shuttle stop number.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$15 for 1 to 24 hours",
+   "prebookRate": "Midway’s economy page lists drive-up rates only; no prebook rate is published for economy parking.",
+   "hourlyOrIncrement": "$4 up to 1 hour; $15 for 1–24 hours.",
+   "rateNotes": "Official rate as listed on 2026-12-13. Rates include all taxes, per the airport. Pay the cashier on exit; cash and major credit cards accepted. Parking over 30 days must be arranged in advance with the Parking Garage Office, (773) 838-0756.",
+   "heightRestriction": "8'2\" clearance",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx",
+   "visitNotes": "Four Level II EV charging stations are on the first level near the east elevators, per the airport.",
+   "sources": [
+    {
+     "label": "Midway Economy Parking page",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/economy.aspx"
+    },
+    {
+     "label": "Midway official parking page (General Parking Information)",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx"
+    }
+   ],
+   "rateAsOf": "2026-12-13",
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Economy Lot",
+   "category": "official",
+   "area": "Surface lot just east of the Economy Garage",
+   "address": "5050 W. 55th St., Chicago, IL 60638",
+   "access": "Free shuttle buses every 10–15 minutes to and from the main terminal, per the airport.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$15 for 1 to 24 hours",
+   "prebookRate": "Midway’s economy page lists drive-up rates only; no prebook rate is published for economy parking.",
+   "hourlyOrIncrement": "$4 up to 1 hour; $15 for 1–24 hours.",
+   "rateNotes": "Official rate as listed on 2026-12-13; same rates as the Economy Garage. Rates include all taxes, per the airport. Pay the cashier on exit; cash and major credit cards accepted. Parking over 30 days must be arranged in advance with the Parking Garage Office, (773) 838-0756.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx",
+   "visitNotes": "Surface lot, so no height limit is published.",
+   "sources": [
+    {
+     "label": "Midway Economy Parking page",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/economy.aspx"
+    },
+    {
+     "label": "Midway official parking page (General Parking Information)",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/default.aspx"
+    }
+   ],
+   "rateAsOf": "2026-12-13",
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Reserved Parking (Terminal Garage Level 2)",
+   "category": "official",
+   "area": "Level 2 of the Main Terminal Garage",
+   "address": "5701 S. Cicero Ave., Chicago, IL 60638",
+   "access": "Walk to the terminal from Level 2 of the garage; the airport calls these the most convenient spaces to the terminals.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for reserved parking."
+   },
+   "driveUpDailyMax": "$43 for 8 to 24 hours (Terminal Garage daily rate) plus the reservation fee",
+   "prebookRate": "$10 per space per day reservation fee, not including taxes, fees or the cost of parking, per the airport.",
+   "hourlyOrIncrement": "Parking is charged at the garage rates; the reservation fee is per day.",
+   "rateNotes": "Official fee as listed on 2026-12-13. The airport does not state which garage rate applies to reserved spaces; we show the daily-garage rate for Levels 2–6, so confirm in the booking tool.",
+   "heightRestriction": "",
+   "reservationRequired": true,
+   "bookingUrl": "https://mdw.clickandpark.com/",
+   "visitNotes": "All reserved spaces are covered; a reserved space is held even if the garage is full, per the airport. Questions: (773) 838-0756.",
+   "sources": [
+    {
+     "label": "Midway Reserved Parking page",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/reserved.aspx"
+    },
+    {
+     "label": "Midway Terminal Garage – Daily page",
+     "url": "https://www.flychicago.com/midway/tofrom/parking/Pages/maindaily.aspx"
+    }
+   ],
+   "rateAsOf": "2026-12-13",
+   "lastChecked": "2026-12-13"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot (MDW)",
+   "area": "A few blocks north of Midway, just off Cicero Ave.; the operator lists 1.9 miles to the airport",
+   "address": "5200 W 47th St, Chicago, IL 60638",
+   "phone": "708.563.0300",
+   "website": "https://www.theparkingspot.com/locations/chicago/mdw",
+   "bookingUrl": "https://www.theparkingspot.com/locations/chicago/mdw",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s Midway page says shuttles run 24 hours a day, 7 days a week, and describes 24/7 access."
+   },
+   "shuttle": "Free shuttle that picks you up at your vehicle, with luggage help; shuttles run 24/7 to the Midway terminal, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Uncovered self-park",
+    "Covered self-park",
+    "Shuttle tracking app",
+    "Spot Club loyalty program"
+   ],
+   "offersNotes": "Formerly Park N Fly Midway; The Parking Spot bought the lot in May 2024. Reservations can be changed (dates, times, parking type, location) up to 1 hour before check-in. Prices are shown only in the reservation tool. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Easy access from I-55, per the operator. Scan your reservation QR code to enter.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "The Parking Spot Chicago Midway page",
+     "url": "https://www.theparkingspot.com/locations/chicago/mdw"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Midway SpeedPark — North Lot",
+   "area": "Cicero Ave. and W 51st St., north of the airport",
+   "address": "5001 S Cicero Ave, Chicago, IL 60632 (valet lot); self-park lot at 4748 West 51st Street, Chicago, IL 60632",
+   "phone": "773-585-4200",
+   "website": "https://www.midwayspeedpark.com/",
+   "bookingUrl": "https://book.midwayspeedpark.com/map/bookingSetupMap.html",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says the lots are open 24 hours a day, 365 days a year."
+   },
+   "shuttle": "Free 24/7 shuttle; under 5 minutes to the terminal. On return, text your claim ticket number and the shuttle meets you at Door 5 on the arrivals level, per the operator. Valet (SpeedPark) shuttles are on demand; EcoPark self-park shuttles run every 10–15 minutes.",
+   "offers": [
+    "SpeedPark valet (luggage help, car ready on return)",
+    "EcoPark self-park (North Lot only)",
+    "Oversized-vehicle parking",
+    "Online reservations, no credit card required",
+    "SpeedPark Rewards"
+   ],
+   "offersNotes": "Rates vary by date and availability; the operator’s homepage advertises “From $9.95/day” and a $10–$22 daily range in its comparison table (as listed on 2026-12-13). Reservations need no credit card; drive-ups are accepted but a space is not guaranteed. Book direct for no booking fees, per the operator. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Fenced, monitored lot staffed 24 hours, per the operator. Call or text 773-585-4200 anytime.",
+   "feeNotes": "From $9.95 per day; $10–$22 per day depending on dates (as listed on 2026-12-13).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Midway SpeedPark homepage (locations, FAQ)",
+     "url": "https://www.midwayspeedpark.com/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Midway SpeedPark — South Lot",
+   "area": "W 63rd St., south of the airport",
+   "address": "5055 W 63rd Street, Chicago, IL 60638",
+   "phone": "773-585-4200",
+   "website": "https://www.midwayspeedpark.com/",
+   "bookingUrl": "https://book.midwayspeedpark.com/map/bookingSetupMap.html",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says the lots are open 24 hours a day, 365 days a year."
+   },
+   "shuttle": "Free 24/7 on-demand shuttle; under 5 minutes to the terminal. On return, text your claim ticket number and the shuttle meets you at Door 5 on the arrivals level, per the operator.",
+   "offers": [
+    "SpeedPark valet (luggage help, car ready on return)",
+    "Oversized-vehicle parking",
+    "Online reservations, no credit card required",
+    "SpeedPark Rewards"
+   ],
+   "offersNotes": "Valet only; the operator says EcoPark self-park is available only at the North Lot. Rates vary by date and availability; the operator’s homepage advertises “From $9.95/day” and a $10–$22 daily range in its comparison table (as listed on 2026-12-13). Reservations need no credit card; drive-ups are accepted but a space is not guaranteed. Book direct for no booking fees, per the operator. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Fenced, monitored lot staffed 24 hours, per the operator.",
+   "feeNotes": "From $9.95 per day; $10–$22 per day depending on dates (as listed on 2026-12-13).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Midway SpeedPark homepage (locations, FAQ)",
+     "url": "https://www.midwayspeedpark.com/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Midway HotSpot Airport Parking",
+   "area": "W 47th St., just west of Midway; about five minutes by shuttle",
+   "address": "4901 W 47th St, Chicago, IL 60638",
+   "phone": "312-500-7750",
+   "website": "https://midwayhotspot.com/",
+   "bookingUrl": "https://midwayhotspot.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says the lot and shuttle operate 24 hours a day, 7 days a week, 365 days a year."
+   },
+   "shuttle": "Complimentary shuttles run continuously 24/7/365; on return, text “Ready” to 312-500-7750, per the operator.",
+   "offers": [
+    "Online reservations (guaranteed space)",
+    "Economy self-park",
+    "Luggage assistance",
+    "Free battery jump",
+    "Discounts: 5% off 10+ days, 10% off 20+ days"
+   ],
+   "offersNotes": "Gated lot with 24/7 night-vision cameras. A two-hour grace period applies after your reserved end time; after that it is $15 per started 24-hour period, all-in. Reservations canceled at least 24 hours ahead are fully refundable, per the operator. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "A seasonal $2-off code was posted for November 1 – February 28; check the site before booking.",
+   "feeNotes": "Economy parking $11.97 base daily rate (as listed on 2026-12-13).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Midway HotSpot homepage",
+     "url": "https://midwayhotspot.com/"
+    },
+    {
+     "label": "Midway HotSpot FAQ",
+     "url": "https://midwayhotspot.com/faq"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Airways Parking",
+   "area": "W 55th St., about 1 block east of Midway; a 2–4 minute shuttle ride",
+   "address": "4532 W. 55th St., Chicago, IL 60632",
+   "phone": "773-767-0034",
+   "website": "https://www.airwaysparkingchicago.com/",
+   "bookingUrl": "https://www.airwaysparkingchicago.com/reservations.html",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The FAQ says Airways Parking is always open 24/7/365."
+   },
+   "shuttle": "Free shuttles run 24/7. On return, call the number on your ticket and meet the shuttle at the curb outside Door #5 (“Garage-North” exit, behind Baggage Carousel #8), per the operator.",
+   "offers": [
+    "Free online reservations (no prepayment; pay at exit)",
+    "Outdoor parking",
+    "Indoor parking (limited)",
+    "Valet or self-park",
+    "Luggage help, lockout service and battery jumps"
+   ],
+   "offersNotes": "In business since 1987, per the operator. No reservation fee or fuel surcharge; reservations are not required. Rates are charged per 24-hour period from your ticket time. Cash and major credit cards accepted; no checks. Rates are not published on the site. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Allow 5–10 minutes at check-in for ticketing and luggage loading, per the operator.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Airways Parking homepage",
+     "url": "https://www.airwaysparkingchicago.com/"
+    },
+    {
+     "label": "Airways Parking FAQ",
+     "url": "https://www.airwaysparkingchicago.com/faq.html"
+    },
+    {
+     "label": "Airways Parking “How to” park page",
+     "url": "https://www.airwaysparkingchicago.com/parking-process.html"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn Chicago-Midway Airport (Park, Stay & Go)",
+   "area": "S. Cicero Ave., Bedford Park, south of the airport; Hilton lists 1 mile to MDW",
+   "address": "6540 S. Cicero Ave., Bedford Park, IL 60638",
+   "phone": "+1 708-496-1900",
+   "website": "https://www.hilton.com/en/hotels/chimwhx-hampton-chicago-midway-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/chimwhx-hampton-chicago-midway-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle details are below."
+   },
+   "shuttle": "Complimentary shuttle to Midway, per Hilton; shuttle hours are not published.",
+   "offers": [
+    "Park, Stay & Go offer (parking plus airport shuttle)",
+    "Park & Stay offer",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer (parking plus shuttle service to and from select airports, at participating hotels). Package prices and parking length are shown only when booking. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Secured, uncovered lot with in/out privileges; no valet, per Hilton. Ask for shuttle times before an early flight.",
+   "feeNotes": "Regular guest self-parking $30.00 per day (as listed on 2026-12-13).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Hampton Inn Chicago-Midway Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/chimwhx-hampton-chicago-midway-airport/offers/"
+    },
+    {
+     "label": "Hampton Inn Chicago-Midway Airport hotel page",
+     "url": "https://www.hilton.com/en/hotels/chimwhx-hampton-chicago-midway-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Garden Inn Chicago/Midway Airport (Park, Stay & Go)",
+   "area": "S. Cicero Ave., Bedford Park, south of the airport; Hilton lists 1 mile to MDW",
+   "address": "6530 S. Cicero Avenue, Bedford Park, IL 60638",
+   "phone": "+1 708-496-2700",
+   "website": "https://www.hilton.com/en/hotels/mdwahgi-hilton-garden-inn-chicago-midway-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/mdwahgi-hilton-garden-inn-chicago-midway-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; shuttle details are below."
+   },
+   "shuttle": "Complimentary 24-hour shuttle bus to and from the Midway terminal, per Hilton.",
+   "offers": [
+    "Park, Stay & Go offer (parking plus airport shuttle)",
+    "Park & Stay offer",
+    "Complimentary airport shuttle"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay & Go offer (parking plus shuttle service to and from select airports, at participating hotels). Package prices and parking length are shown only when booking. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Two blocks south of Midway on S. Cicero Ave. Uncovered, unsecured lot with in/out privileges; no valet, per Hilton.",
+   "feeNotes": "Regular guest self-parking $30.00 per day (as listed on 2026-12-13).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Hilton Garden Inn Chicago/Midway Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/mdwahgi-hilton-garden-inn-chicago-midway-airport/offers/"
+    },
+    {
+     "label": "Hilton Garden Inn Chicago/Midway Airport hotel page",
+     "url": "https://www.hilton.com/en/hotels/mdwahgi-hilton-garden-inn-chicago-midway-airport/"
+    },
+    {
+     "label": "Hilton Park, Stay & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Residence Inn Chicago Midway Airport (Park Here Fly There)",
+   "area": "S. Cicero Ave., Bedford Park, south of the airport",
+   "address": "6638 South Cicero Avenue, Bedford Park, IL 60638",
+   "phone": "+1 708-458-7790",
+   "website": "https://www.marriott.com/offers/park-here-fly-there-OFF-186461/chirm-residence-inn-chicago-midway-airport",
+   "bookingUrl": "https://www.marriott.com/offers/park-here-fly-there-OFF-186461/chirm-residence-inn-chicago-midway-airport",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published."
+   },
+   "shuttle": "Free shuttle to and from Midway with the package, per Marriott; hours are not published.",
+   "offers": [
+    "Park Here Fly There package (up to 14 days of parking)",
+    "Free airport shuttle"
+   ],
+   "offersNotes": "Marriott’s offer page lists 14 days of complimentary parking and a free Midway shuttle with promo code PKF, valid for stays March 1 – December 31, 2026. Package prices are shown only when booking. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "The offer’s listed stay window ends December 31, 2026; check for a renewal before booking 2027 dates.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Residence Inn Midway Park Here Fly There offer",
+     "url": "https://www.marriott.com/offers/park-here-fly-there-OFF-186461/chirm-residence-inn-chicago-midway-airport"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Chicago Marriott Midway (long-term parking)",
+   "area": "S. Cicero Ave., about 1 mile from MDW per Marriott",
+   "address": "6520 South Cicero Avenue, Chicago, IL 60638",
+   "phone": "+1 708-594-5500",
+   "website": "https://www.marriott.com/en-us/hotels/chima-chicago-marriott-midway/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/chima-chicago-marriott-midway/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel hours are not published; check-in 4 PM, check-out 11 AM."
+   },
+   "shuttle": "Complimentary round-trip airport shuttle on request, per Marriott; hours are not published.",
+   "offers": [
+    "Long-term parking ($210 per week)",
+    "Complimentary airport shuttle on request"
+   ],
+   "offersNotes": "Marriott’s hotel page lists on-site parking at $30 per day and long-term lot parking at a $210 weekly rate. It does not spell out whether long-term parking requires a stay, so confirm with the hotel. Midway’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "No EV charging, per Marriott.",
+   "feeNotes": "On-site parking $30.00 per day; long-term parking $210 per week (as listed on 2026-12-13).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-13",
+   "sources": [
+    {
+     "label": "Chicago Marriott Midway hotel page",
+     "url": "https://www.marriott.com/en-us/hotels/chima-chicago-marriott-midway/overview/"
+    }
+   ]
+  }
+ ]
+}
