@@ -1,0 +1,507 @@
+{
+ "slug": "tx-hou",
+ "city": "Houston",
+ "citySlug": "hou",
+ "state": "TX",
+ "stateName": "Texas",
+ "airportCode": "HOU",
+ "airportName": "William P. Hobby Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-14",
+ "intro": "This page covers William P. Hobby Airport’s official parking, with rates copied on December 14, 2026 from the Houston Airports HOU parking pages: the terminal garages ($25.00 daily maximum with tax), ecopark on Airport Blvd. ($10.00 per 24 hours with tax, with a free shuttle) and valet on Level 2 of the Red Garage (the valet page says $35.00 per day, the rates page $30.00). The parking page warns that once the garages reach 85% of capacity, only pre-booked reservations can park. Below are 8 other options with their own pages: six off-airport lots along Airport Blvd., Monroe Rd. and Hansen Rd. (The Parking Spot 1 and 2, Fine Airport Parking’s Hobby 1 and Hobby 2 garages, Fast Park & Relax and Hobby Airport Parking) and two hotels whose Hilton pages list the Park, Stay, & Go package (DoubleTree and Hilton Garden Inn). Hobby’s official pages do not list off-airport parking operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://hou.booking.fly2houston.com/",
+ "officialLots": [
+  {
+   "name": "Terminal Garage (Red and Blue Garages)",
+   "category": "official",
+   "area": "Terminal garages at the HOU terminal",
+   "address": null,
+   "access": "Walk to the terminal from the terminal garages.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for the garages."
+   },
+   "driveUpDailyMax": "$25.00 per day with tax ($23.09 before tax)",
+   "prebookRate": "The official parking page has a booking tool; the FAQ says you can book anytime up until you arrive at the garage or lot entrance. No separate prebook rate is published on the rates page.",
+   "hourlyOrIncrement": "$1.00 for 0–10 minutes; $5.00 for 11 minutes–1 hour; $2.50 for each additional 30 minutes; $25.00 daily maximum (all with tax).",
+   "rateNotes": "Official rates as listed on 2026-12-14 on the HOU parking rates page. The parking page says that once garage parking reaches 85% of capacity, only pre-booked reservations will be permitted to park. Payment is by card (debit, Visa, Mastercard, American Express, Discover) or Apple Pay / Google Pay; cash is not accepted, per the FAQ.",
+   "heightRestriction": "6'7\" in the terminal garages, per the FAQ; Red Garage Level 1 takes ADA oversized or tall accessible vehicles at garage rates.",
+   "reservationRequired": false,
+   "bookingUrl": "https://hou.booking.fly2houston.com/",
+   "visitNotes": "Vehicles may stay up to 60 days without notifying parking staff, per the FAQ. Live garage availability is shown on the official parking page.",
+   "sources": [
+    {
+     "label": "Official HOU parking rates (Houston Airports)",
+     "url": "https://www.fly2houston.com/parking/hou-parking-rates/"
+    },
+    {
+     "label": "Official HOU parking page",
+     "url": "https://www.fly2houston.com/hou/parking/"
+    },
+    {
+     "label": "Official HOU parking FAQ",
+     "url": "https://www.fly2houston.com/hou/parking/faq/"
+    }
+   ],
+   "rateAsOf": "2026-12-14",
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "ecopark",
+   "category": "official",
+   "area": "Economy lot on Airport Blvd.",
+   "address": "7800 Airport Blvd., Houston, TX 77061",
+   "access": "Free shuttle to and from the terminal; the ecopark page says both “24/7 shuttle service” and that the free shuttle runs daily from 5:30 a.m. to 12:00 midnight through the Ambassador Program.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official ecopark page does not publish lot hours. Its shuttle wording is inconsistent: it mentions 24/7 shuttle service and, separately, a free shuttle from 5:30 a.m. to midnight daily — confirm before a late-night return."
+   },
+   "driveUpDailyMax": "$10.00 per 24 hours with tax ($9.24 before tax)",
+   "prebookRate": "Reservations are not required; the page recommends reserving in advance through the official booking site.",
+   "hourlyOrIncrement": "The rates table lists a 0–15 minute row without a price and $10.00 (with tax) for 16 minutes–24 hours.",
+   "rateNotes": "Official rate as listed on 2026-12-14 on the HOU parking rates page. Parking is first come, first served without a reservation.",
+   "heightRestriction": "Campers and large trucks up to 13'6\" are accepted, per the ecopark page.",
+   "reservationRequired": false,
+   "bookingUrl": "https://hou.booking.fly2houston.com/",
+   "visitNotes": "Free Blink EV charging stations are in the ecopark lot (Blink InCard or smartphone guest code), per the official EV charging page. The FAQ says to note the facility and shelter letter or row number you receive when you enter.",
+   "sources": [
+    {
+     "label": "Official HOU ecopark page",
+     "url": "https://www.fly2houston.com/hou/parking/ecopark/"
+    },
+    {
+     "label": "Official HOU parking rates (Houston Airports)",
+     "url": "https://www.fly2houston.com/parking/hou-parking-rates/"
+    },
+    {
+     "label": "Official HOU EV charging page",
+     "url": "https://www.fly2houston.com/hou/parking/ev-charging/"
+    }
+   ],
+   "rateAsOf": "2026-12-14",
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Valet Parking (Red Garage, Level 2)",
+   "category": "official",
+   "area": "Second level of the HOU Red Garage, off the departures ramp",
+   "address": null,
+   "access": "Valet drop-off on the second level of the Red Garage, near the terminal entrances.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish valet hours."
+   },
+   "driveUpDailyMax": "$35.00 per 24 hours with tax on the valet page; the rates page lists $30.00 with tax ($27.71 before tax)",
+   "prebookRate": "Advance online reservations are offered and recommended.",
+   "hourlyOrIncrement": "",
+   "rateNotes": "Official rates as listed on 2026-12-14. The two official pages disagree: the valet page lists 0–24 hrs at $35.00 with tax, while the HOU parking rates page lists $30.00 with tax. Confirm at booking. Valet booth: 713-845-6698.",
+   "heightRestriction": "",
+   "reservationRequired": false,
+   "bookingUrl": "https://hou.booking.fly2houston.com/",
+   "visitNotes": "Covered spaces, luggage assistance and car wash services, per the valet page.",
+   "sources": [
+    {
+     "label": "Official HOU valet parking page",
+     "url": "https://www.fly2houston.com/hou/parking/valet-parking/"
+    },
+    {
+     "label": "Official HOU parking rates (Houston Airports)",
+     "url": "https://www.fly2houston.com/parking/hou-parking-rates/"
+    }
+   ],
+   "rateAsOf": "2026-12-14",
+   "lastChecked": "2026-12-14"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot 1 (HOU)",
+   "area": "Airport Blvd. at Monroe Rd., off I-45 South exit 36; the operator lists 1.1 miles to the airport",
+   "address": "8707 Airport Blvd, Houston, TX 77061",
+   "phone": "713.910.0200",
+   "website": "https://www.theparkingspot.com/locations/houston/hou",
+   "bookingUrl": "https://www.theparkingspot.com/locations/houston/hou",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s Hobby page says it provides free 24/7 shuttle service with no curfews; its FAQ adds that between 10:00 PM and 6:00 AM shuttles run on-call (request through the app or call the facility)."
+   },
+   "shuttle": "Free door-to-door shuttle that picks you up at your vehicle, with luggage help; on-call between 10:00 PM and 6:00 AM, per the operator. Allow extra time for road construction around the airport.",
+   "offers": [
+    "Online reservations",
+    "Uncovered self-park",
+    "Covered self-park",
+    "Shuttle tracking app",
+    "Spot Club loyalty program"
+   ],
+   "offersNotes": "Rates as listed on 2026-12-14: from $6.50/day (uncovered); prices are shown only in the reservation tool. Reservations can be changed up to 1 hour before check-in. Covered clearance is 7 feet. Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Scan your reservation QR code to enter. No EV charging at the HOU facilities and no cash accepted, per the operator’s FAQ.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "The Parking Spot Houston Hobby page",
+     "url": "https://www.theparkingspot.com/locations/houston/hou"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot 2 (HOU)",
+   "area": "Airport Blvd. off Telephone Rd.; the operator lists 0.8 miles to the airport",
+   "address": "7601 Airport Blvd, Houston, TX 77061",
+   "phone": "713.641.5993",
+   "website": "https://www.theparkingspot.com/locations/houston/hou",
+   "bookingUrl": "https://www.theparkingspot.com/locations/houston/hou",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s Hobby page says it provides free 24/7 shuttle service with no curfews; its FAQ adds that between 10:00 PM and 6:00 AM shuttles run on-call (request through the app or call the facility)."
+   },
+   "shuttle": "Free door-to-door shuttle that picks you up at your vehicle, with luggage help; on-call between 10:00 PM and 6:00 AM, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Uncovered self-park",
+    "Shuttle tracking app",
+    "Spot Club loyalty program"
+   ],
+   "offersNotes": "This facility offers uncovered self-park only, per the operator. Rates start at $6.50/day across the two HOU locations (as listed on 2026-12-14). Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Convenient from the Sam Houston Tollway and Telephone Road, per the operator. Credit card only.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "The Parking Spot Houston Hobby page",
+     "url": "https://www.theparkingspot.com/locations/houston/hou"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Fine Airport Parking — Hobby 1 Garage",
+   "area": "North side of Airport Blvd. between Broadway St. and Glencrest Ave.; less than 1 mile from HOU, per the operator",
+   "address": "7979 Airport Blvd, Houston, TX 77061",
+   "phone": "(713) 641-1438",
+   "website": "https://fineairportparking.com/hou/",
+   "bookingUrl": "https://fineairportparking.com/hou/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator says it is open 24/7, year-round, staffed 24/7, with shuttle service 24 hours a day."
+   },
+   "shuttle": "Free shuttle every 5–7 minutes, 24/7, from the main lobby on the first floor; returning, go to Zone 3 Passenger Pick-Up, Stop 8 (yellow Hobby 1 logo), per the operator.",
+   "offers": [
+    "Online reservations",
+    "Valet",
+    "Covered self-park",
+    "EV charging (valet)",
+    "Auto detailing",
+    "Premier Parker loyalty program"
+   ],
+   "offersNotes": "Rates as listed on 2026-12-14 (starting prices): valet $14/day ($98/week), covered $9.75/day ($68.25/week). Final rate depends on dates and availability. Hobby 1 is the valet and covered garage. Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "The operator says valet customers at Hobby 1 get guaranteed EV charging; there are no chargers for covered or uncovered self-park. Drive-up customers pay by card at exit or in the lobby.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "Fine Airport Parking Hobby (HOU) page",
+     "url": "https://fineairportparking.com/hou/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Fine Airport Parking — Hobby 2 Garage",
+   "area": "North side of Airport Blvd. between Broadway St. and Glencrest Ave.; less than 1 mile from HOU, per the operator",
+   "address": "7901 Airport Blvd, Houston, TX 77061",
+   "phone": "(713) 641-1438",
+   "website": "https://fineairportparking.com/hou/",
+   "bookingUrl": "https://fineairportparking.com/hou/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator says it is open 24/7, year-round, staffed 24/7, with shuttle service 24 hours a day."
+   },
+   "shuttle": "Free shuttle every 5–7 minutes, 24/7, from directly outside the first-floor elevator lobby; returning, go to Zone 3 Passenger Pick-Up, Stop 10, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Covered self-park",
+    "Uncovered rooftop self-park",
+    "Premier Parker loyalty program"
+   ],
+   "offersNotes": "Rates as listed on 2026-12-14 (starting prices): covered $9.75/day ($68.25/week), uncovered rooftop $5.99/day ($41.93/week). Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Uncovered parking is on the rooftop level; the garage has two elevators. No EV chargers for covered or uncovered customers, per the operator.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "Fine Airport Parking Hobby (HOU) page",
+     "url": "https://fineairportparking.com/hou/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Fast Park & Relax (HOU)",
+   "area": "Hansen Rd. and Airport Blvd.; the operator lists 1.3 miles from HOU",
+   "address": "8202 Hansen Rd, Houston, TX 77075",
+   "phone": "713-944-7275",
+   "website": "https://www.thefastpark.com/airport-parking/houston-hobby-hou",
+   "bookingUrl": "https://www.thefastpark.com/airport-parking/houston-hobby-hou",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s Hobby page says the lot is open and staffed 24/7."
+   },
+   "shuttle": "Free shuttle; the driver pulls up to your car and helps with luggage, about 5 minutes to the airport in normal conditions, per the operator.",
+   "offers": [
+    "Online reservations",
+    "Covered self-park",
+    "Relax for Rewards loyalty program"
+   ],
+   "offersNotes": "Rate as listed on 2026-12-14: $7.00 daily, excluding taxes and airport fees. The page describes 100% covered parking. Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Credit or debit card only; cash is not accepted at this location.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "Fast Park Houston Hobby page",
+     "url": "https://www.thefastpark.com/airport-parking/houston-hobby-hou"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Hobby Airport Parking (Monroe Rd.)",
+   "area": "Monroe Rd. southeast of the airport; about a 3-minute shuttle ride to the terminal, per the operator",
+   "address": "7625 Monroe Rd, Houston, TX 77061",
+   "phone": "(281) 985-1521",
+   "website": "https://hobbyairportparking.com/",
+   "bookingUrl": "https://hobbyairportparking.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator says the lot is open and staffed 24/7 and the free shuttle runs 24/7, every day of the year."
+   },
+   "shuttle": "Free shuttle 24/7; when you land, go to Curb Zone 3 or 4 outside Baggage Claim on the Arrivals Level and call (281) 985-1521 for pickup, per the operator.",
+   "offers": [
+    "Online reservations (pay at the lot)",
+    "Uncovered self-park",
+    "Covered self-park",
+    "Monthly parking"
+   ],
+   "offersNotes": "Rates as listed on 2026-12-14: uncovered $5/day, covered $7/day (covered spots first come, first served), monthly $100; holiday dates cost more. The site says partner employees, union members and veterans save 20%. Operated by International Parking Group, per its About page. Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Electric-fenced lot with a staffed booth and cameras, per the operator. The shuttle needs no reservation.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "Hobby Airport Parking homepage (rates, hours)",
+     "url": "https://hobbyairportparking.com/"
+    },
+    {
+     "label": "Hobby Airport Parking shuttle page",
+     "url": "https://hobbyairportparking.com/shuttle"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Houston Hobby Airport",
+   "area": "Airport Blvd.; the hotel says it is less than a mile from HOU",
+   "address": "8181 Airport Boulevard, Houston, TX 77061",
+   "phone": "+1 713-645-3000",
+   "website": "https://www.hilton.com/en/hotels/houhodt-doubletree-houston-hobby-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/houhodt-doubletree-houston-hobby-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary airport shuttle to William P. Hobby Airport, per the hotel’s information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Self-parking"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer (parking plus shuttle service to select airports). Hilton’s offer page says a 1-night stay includes parking for up to 7 nights, limited to 1 vehicle per room. Self-parking is listed at $13.00 per day (as listed on 2026-12-14). Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Parking is uncovered and not secured, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "DoubleTree Houston Hobby Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/houhodt-doubletree-houston-hobby-airport/offers/"
+    },
+    {
+     "label": "DoubleTree Houston Hobby Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/houhodt-doubletree-houston-hobby-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Garden Inn Houston Hobby Airport",
+   "area": "Monroe Blvd. near Airport Blvd.",
+   "address": "8001 Monroe Boulevard, Houston, TX 77061",
+   "phone": "+1 346-268-7603",
+   "website": "https://www.hilton.com/en/hotels/houmrgi-hilton-garden-inn-houston-hobby-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/houmrgi-hilton-garden-inn-houston-hobby-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary airport shuttle to William P. Hobby Airport, per the hotel’s information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Self-parking",
+    "EV charging"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer. Hilton’s offer page says a 1-night stay includes parking for up to 7 nights, limited to 1 vehicle per room. Self-parking is listed at $13.00 per day (as listed on 2026-12-14). Hobby Airport’s official parking pages do not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "On-site EV charging, per the hotel information page. Parking is uncovered.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-14",
+   "sources": [
+    {
+     "label": "Hilton Garden Inn Houston Hobby Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/houmrgi-hilton-garden-inn-houston-hobby-airport/offers/"
+    },
+    {
+     "label": "Hilton Garden Inn Houston Hobby Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/houmrgi-hilton-garden-inn-houston-hobby-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  }
+ ]
+}
