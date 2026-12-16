@@ -1,0 +1,523 @@
+{
+ "slug": "fl-tpa",
+ "city": "Tampa",
+ "citySlug": "tpa",
+ "state": "FL",
+ "stateName": "Florida",
+ "airportCode": "TPA",
+ "airportName": "Tampa International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-15",
+ "intro": "This page covers Tampa International Airport’s official parking, with rates copied on December 15, 2026 from the airport’s parking page: the Short Term Garage above the Main Terminal ($32 per 24 hours, tax included), the Long Term Garage next to the terminal ($26) and the Economy Garage south of the terminal on the SkyConnect train ($22). Every official facility has a 45-day limit and the first hour free. Below are 8 other options with their own pages: two independent off-airport lots with shuttles (Memorial Airport Parking on W. Chelsea St. and A1 Express on Avion Park Dr.) and six Westshore hotels whose official pages describe park-and-fly packages and a complimentary TPA shuttle (five Hilton-brand hotels on Hilton’s Park, Stay, & Go offer and the Holiday Inn Tampa Westshore). TPA has few independent off-airport lots, and the airport’s parking page does not list off-airport operators, so none is flagged as authorized. This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://park.tampaairport.com/",
+ "officialLots": [
+  {
+   "name": "Short Term Garage",
+   "category": "official",
+   "area": "Levels 4–9 above the Main Terminal",
+   "address": null,
+   "access": "Take the elevators to the Main Terminal.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$32 per 24 hours (tax included)",
+   "prebookRate": "The parking page offers online pre-booking (“Book online and save on all parking,” conditions apply). No separate prebook rate is published on the parking page.",
+   "hourlyOrIncrement": "First hour free; 1–2 hours $8; each additional hour $8; additional days: first hour, then daily rate, $8; $32 maximum per 24 hours (tax included); 45-day limit.",
+   "rateNotes": "Official rates as listed on 2026-12-15 on the TPA parking page. Maximum stay at any airport facility is 45 days. Except for parking booked online, the airport accepts cash, American Express, Discover, MasterCard, Visa, SunPass Plus, Apple Pay and Google Pay; on 2026-12-15 the parking page said SunPass Plus is temporarily unavailable for parking transactions.",
+   "heightRestriction": "6 feet 8 inches",
+   "reservationRequired": false,
+   "bookingUrl": "https://park.tampaairport.com/",
+   "visitNotes": "Accessible parking, SunPass Plus, restrooms and EV charging are listed for this garage. Smarte Carte luggage carts are by the Armstrong and Sikorsky elevators on Levels 4, 6 and 7.",
+   "sources": [
+    {
+     "label": "Official TPA parking page (Tampa International Airport)",
+     "url": "https://www.tampaairport.com/parking"
+    },
+    {
+     "label": "Official TPA parking reservations",
+     "url": "https://park.tampaairport.com/"
+    }
+   ],
+   "rateAsOf": "2026-12-15",
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Long Term Garage",
+   "category": "official",
+   "area": "Garage adjacent to the Main Terminal",
+   "address": null,
+   "access": "Take the moving walkway on Level 4 to the Main Terminal.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$26 per 24 hours (tax included)",
+   "prebookRate": "The parking page offers online pre-booking (“Book online and save on all parking,” conditions apply). No separate prebook rate is published on the parking page.",
+   "hourlyOrIncrement": "First hour free; 1–2 hours $8; each additional hour $8; additional days: first hour, then daily rate, $8; $26 maximum per 24 hours (tax included); 45-day limit.",
+   "rateNotes": "Official rates as listed on 2026-12-15 on the TPA parking page. Maximum stay at any airport facility is 45 days. Except for parking booked online, the airport accepts cash, American Express, Discover, MasterCard, Visa, SunPass Plus, Apple Pay and Google Pay; on 2026-12-15 the parking page said SunPass Plus is temporarily unavailable for parking transactions.",
+   "heightRestriction": "7 feet 10 inches",
+   "reservationRequired": false,
+   "bookingUrl": "https://park.tampaairport.com/",
+   "visitNotes": "Accessible parking, EV charging, SunPass Plus and restrooms are listed for this garage.",
+   "sources": [
+    {
+     "label": "Official TPA parking page (Tampa International Airport)",
+     "url": "https://www.tampaairport.com/parking"
+    },
+    {
+     "label": "Official TPA parking reservations",
+     "url": "https://park.tampaairport.com/"
+    }
+   ],
+   "rateAsOf": "2026-12-15",
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Economy Parking",
+   "category": "official",
+   "area": "South of the Main Terminal on airport property",
+   "address": null,
+   "access": "SkyConnect train to the Main Terminal; the station is reached from the elevators on Level 1 of the garage.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$22 per 24 hours (tax included)",
+   "prebookRate": "The parking page offers online pre-booking (“Book online and save on all parking,” conditions apply). No separate prebook rate is published on the parking page.",
+   "hourlyOrIncrement": "First hour free; each additional hour $5; additional days: first hour, then daily rate, $5; $22 maximum per 24 hours (tax included); 45-day limit.",
+   "rateNotes": "Official rates as listed on 2026-12-15 on the TPA parking page. Maximum stay at any airport facility is 45 days. Except for parking booked online, the airport accepts cash, American Express, Discover, MasterCard, Visa, SunPass Plus, Apple Pay and Google Pay; on 2026-12-15 the parking page said SunPass Plus is temporarily unavailable for parking transactions.",
+   "heightRestriction": "Levels 2–6: 8 feet; Level 1 and the surface lot: 13 feet",
+   "reservationRequired": false,
+   "bookingUrl": "https://park.tampaairport.com/",
+   "visitNotes": "Accessible parking (next to the elevators), EV charging, SunPass Plus and restrooms are listed. The airport says it offers free EV charging at most of its parking facilities.",
+   "sources": [
+    {
+     "label": "Official TPA parking page (Tampa International Airport)",
+     "url": "https://www.tampaairport.com/parking"
+    },
+    {
+     "label": "Official TPA parking reservations",
+     "url": "https://park.tampaairport.com/"
+    }
+   ],
+   "rateAsOf": "2026-12-15",
+   "lastChecked": "2026-12-15"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "Memorial Airport Parking",
+   "area": "W. Chelsea St. west of the airport; the operator says it is 1.5 miles (about a 5-minute drive) from TPA",
+   "address": "6010 West Chelsea St., Tampa, FL 33634",
+   "phone": "(813) 731-6309",
+   "website": "https://www.memorialairportparking.com/",
+   "bookingUrl": "https://www.memorialairportparking.com/reservation/book/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s FAQ answers “Yes” to “Are you open 24 hours?” and its contact block says office and shuttle are available 24 hours a day, 7 days a week."
+   },
+   "shuttle": "Free on-demand shuttle; the homepage says shuttles now run 24/7. Arrive about 20 minutes before you want to be at the airport; on return, call the number on your claim ticket after collecting your bags. The FAQ says waits are usually no longer than 15 minutes.",
+   "offers": [
+    "Online reservations",
+    "Self-park",
+    "Valet",
+    "Loyalty program"
+   ],
+   "offersNotes": "The homepage mentions valet or self parking and a loyalty program (one free day for every 10 paid days). Rates are shown only in the reservation tool, so none is copied here. The FAQ says reservations canceled 24 hours in advance get a full refund. Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Fully lit, gated lot with 24/7 security, per the FAQ. The operator recommends bringing your confirmation to speed check-in.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "Memorial Airport Parking homepage",
+     "url": "https://www.memorialairportparking.com/"
+    },
+    {
+     "label": "Memorial Airport Parking FAQ",
+     "url": "https://www.memorialairportparking.com/faq/"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "A1 Express Airport Parking",
+   "area": "Avion Park Dr. in the Westshore/Avion Park area east of the airport",
+   "address": "5317 Avion Park Drive, Tampa, FL",
+   "phone": "(813) 282-1480",
+   "website": "https://www.a1expressairportparking.com/",
+   "bookingUrl": "https://www.a1expressairportparking.com/reservation/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s pages do not publish lot or shuttle hours."
+   },
+   "shuttle": "Courtesy shuttle to TPA curbside; the operator asks you to arrive 15 minutes early to check in, and the driver loads your bags. Shuttle hours and frequency are not published.",
+   "offers": [
+    "Online reservations",
+    "Uncovered self-park",
+    "Covered self-park",
+    "Covered and uncovered valet",
+    "Car wash, detailing and oil changes",
+    "Rewards program"
+   ],
+   "offersNotes": "The operator says it has operated since 1994 with room for more than 1,200 vehicles. Self-park customers keep their keys (uncovered on the 5th floor, covered on the 3rd and 4th floors of the garage); valet customers stop in the A-1 spaces at the north end of level 1. Rates are shown only in the reservation tool, so none is copied here. Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Sign in at the A-1 office (via the elevator in the northwest corner of the garage) to get your claim check. The operator’s ZIP code is not published on its pages.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "A1 Express homepage",
+     "url": "https://www.a1expressairportparking.com/"
+    },
+    {
+     "label": "A1 Express parking options page",
+     "url": "https://www.a1expressairportparking.com/parking/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Tampa Airport Westshore",
+   "area": "N. Lois Ave. in Westshore",
+   "address": "2225 N Lois Ave, Tampa, FL 33607",
+   "phone": "+1 813-877-6688",
+   "website": "https://www.hilton.com/en/hotels/tpaahhf-hilton-tampa-airport-westshore/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/tpaahhf-hilton-tampa-airport-westshore/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to Tampa International Airport from 5:00 am to 11:30 pm, per the hotel information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Park & Stay offer",
+    "Self-parking"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer and a Park & Stay offer (daily parking each night of your stay). Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room. Self-parking is listed at $25.00 per day (as listed on 2026-12-15). Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Parking is uncovered with in/out privileges; no EV charging, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "Hilton Tampa Airport Westshore offers page",
+     "url": "https://www.hilton.com/en/hotels/tpaahhf-hilton-tampa-airport-westshore/offers/"
+    },
+    {
+     "label": "Hilton Tampa Airport Westshore hotel information",
+     "url": "https://www.hilton.com/en/hotels/tpaahhf-hilton-tampa-airport-westshore/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Tampa Airport Westshore",
+   "area": "N. Westshore Blvd. in the Westshore business district",
+   "address": "555 North Westshore Boulevard, Tampa, FL 33609",
+   "phone": "+1 813-875-1555",
+   "website": "https://www.hilton.com/en/hotels/tpafles-embassy-suites-tampa-airport-westshore/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/tpafles-embassy-suites-tampa-airport-westshore/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to Tampa International Airport, 6am–10pm, per the hotel information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Park & Stay offer",
+    "Self-parking"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer and a Park & Stay offer (daily parking each night of your stay). Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room. Self-parking is listed at $22.00 per day (as listed on 2026-12-15). Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Covered, secured self-parking with in/out privileges; no EV charging, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "Embassy Suites by Hilton Tampa Airport Westshore offers page",
+     "url": "https://www.hilton.com/en/hotels/tpafles-embassy-suites-tampa-airport-westshore/offers/"
+    },
+    {
+     "label": "Embassy Suites by Hilton Tampa Airport Westshore hotel information",
+     "url": "https://www.hilton.com/en/hotels/tpafles-embassy-suites-tampa-airport-westshore/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn & Suites Tampa Airport Avion Park Westshore",
+   "area": "Avion Park Dr. in Westshore",
+   "address": "5329 Avion Park Drive, Tampa, FL 33607",
+   "phone": "+1 813-287-8500",
+   "website": "https://www.hilton.com/en/hotels/tpaashx-hampton-suites-tampa-airport-avion-park-westshore/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/tpaashx-hampton-suites-tampa-airport-avion-park-westshore/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to Tampa International Airport, running every 30 minutes, per the hotel information page (hours not published).",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Self-parking"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer. Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room. Self-parking is listed at $15.00 per day (as listed on 2026-12-15). Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "Covered parking available with in/out privileges; no EV charging, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "Hampton Inn & Suites Tampa Airport Avion Park Westshore offers page",
+     "url": "https://www.hilton.com/en/hotels/tpaashx-hampton-suites-tampa-airport-avion-park-westshore/offers/"
+    },
+    {
+     "label": "Hampton Inn & Suites Tampa Airport Avion Park Westshore hotel information",
+     "url": "https://www.hilton.com/en/hotels/tpaashx-hampton-suites-tampa-airport-avion-park-westshore/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Homewood Suites by Hilton Tampa Airport - Westshore",
+   "area": "Avion Park Dr. in Westshore",
+   "address": "5325 Avion Park Drive, Tampa, FL 33607",
+   "phone": "+1 813-282-1950",
+   "website": "https://www.hilton.com/en/hotels/tpaaphw-homewood-suites-tampa-airport-westshore/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/tpaaphw-homewood-suites-tampa-airport-westshore/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to Tampa International Airport; call the hotel to arrange pickup, per the hotel information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Self-parking",
+    "EV charging"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer. Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room. Self-parking is listed at $15.00 per day (as listed on 2026-12-15). Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "On-site EV charging and covered parking with in/out privileges, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "Homewood Suites by Hilton Tampa Airport - Westshore offers page",
+     "url": "https://www.hilton.com/en/hotels/tpaaphw-homewood-suites-tampa-airport-westshore/offers/"
+    },
+    {
+     "label": "Homewood Suites by Hilton Tampa Airport - Westshore hotel information",
+     "url": "https://www.hilton.com/en/hotels/tpaaphw-homewood-suites-tampa-airport-westshore/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Garden Inn Tampa Airport Westshore",
+   "area": "Avion Park Dr. in Westshore",
+   "address": "5312 Avion Park Drive, Tampa, FL 33607",
+   "phone": "+1 813-289-2700",
+   "website": "https://www.hilton.com/en/hotels/tpawsgi-hilton-garden-inn-tampa-airport-westshore/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/tpawsgi-hilton-garden-inn-tampa-airport-westshore/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to Tampa International Airport; call the hotel to arrange pickup, per the hotel information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Self-parking",
+    "EV charging"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer. Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room. Self-parking is listed at $15.00 per day (as listed on 2026-12-15). Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "On-site EV charging and covered parking with in/out privileges, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "Hilton Garden Inn Tampa Airport Westshore offers page",
+     "url": "https://www.hilton.com/en/hotels/tpawsgi-hilton-garden-inn-tampa-airport-westshore/offers/"
+    },
+    {
+     "label": "Hilton Garden Inn Tampa Airport Westshore hotel information",
+     "url": "https://www.hilton.com/en/hotels/tpawsgi-hilton-garden-inn-tampa-airport-westshore/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Tampa Westshore - Airport Area",
+   "area": "N. Westshore Blvd.; the hotel says it is 2.1 miles from TPA",
+   "address": "700 North Westshore Blvd, Tampa, FL 33609",
+   "phone": "+1-813-289-8200",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/tampa/tpacp/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/tampa/tpacp/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary TPA airport shuttle daily, 6:00 AM–10:00 PM; pickup areas are at Red 1 and Blue 2 baggage claims — call the hotel at 813-289-8200, per the hotel page.",
+   "offers": [
+    "Park and fly packages",
+    "Self-parking (surface lot or adjacent covered garage)",
+    "EV chargers"
+   ],
+   "offersNotes": "The hotel page says it offers park and fly packages with on-site parking while you are away; package terms are not detailed on that page. Self-parking is listed at $15 per night plus tax for the first car (vehicles with trailers $35, additional vehicles $25, plus tax), as listed on 2026-12-15. Tampa International Airport’s parking page does not list off-airport parking operators, so none is flagged as authorized.",
+   "visitNotes": "The hotel page lists EV chargers and in/out privileges; buses, RVs and trailers are allowed.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-15",
+   "sources": [
+    {
+     "label": "Holiday Inn Tampa Westshore - Airport Area hotel page (IHG)",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/tampa/tpacp/hoteldetail"
+    }
+   ]
+  }
+ ]
+}
