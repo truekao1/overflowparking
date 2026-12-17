@@ -1,0 +1,558 @@
+{
+ "slug": "or-pdx",
+ "city": "Portland",
+ "citySlug": "pdx",
+ "state": "OR",
+ "stateName": "Oregon",
+ "airportCode": "PDX",
+ "airportName": "Portland International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-16",
+ "intro": "This page covers Portland International Airport’s official parking, with rates copied on December 16, 2026 from the Port of Portland’s PDX parking page: the Short-Term Garage ($30 per day), the Long-Term Garage ($24), the Economy Lot off Airport Way ($15, free shuttle, 7th day free) and Gold Key Valet at the terminal ($45). PDX does not take parking reservations; every lot is first-come, first-served. Below are 8 other options with their own pages: two independent off-airport lots on NE 82nd Ave. with 24-hour shuttles (AirPark PDX and Park Shuttle ’N Fly), both named in PDX’s ground transportation company list, and six nearby hotels whose official pages describe park-and-fly offers and a free PDX shuttle (Embassy Suites, Hampton Inn, Home2 Suites and Tru by Hilton on Hilton’s Park, Stay, & Go offer; Holiday Inn Portland-Airport (I-205); and Radisson Hotel Portland Airport). This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://www.flypdx.com/Parking",
+ "officialLots": [
+  {
+   "name": "Short-Term Garage",
+   "category": "official",
+   "area": "Garage across from the terminal",
+   "address": null,
+   "access": "Skybridges on level 4 and tunnels connect the garage to the terminal (shortest walk).",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$30 per day",
+   "prebookRate": "The parking page says reservations are not available; lots are first-come, first-served.",
+   "hourlyOrIncrement": "$4 per hour; $30 daily maximum.",
+   "rateNotes": "Official rates as listed on 2026-12-16 on the PDX parking page; the page’s cost calculator is for estimates only. PDX accepts cash, debit cards, American Express, Discover, MasterCard, Visa and Apple Pay. Disabled parking is $15 per day maximum in the short-term garage, long-term garage or economy lot with a valid state-issued disabled permit, placard or plate (paid at a staffed cashier booth). Arrange in advance with the parking office (503-460-4848) before parking more than 30 days.",
+   "heightRestriction": "8 feet",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flypdx.com/Parking",
+   "visitNotes": "3,750 public spaces; 24 EV charging stations (10 on level 4, 14 on level 3, near the south skybridge) at no extra cost beyond parking. Free jump starts and flat-tire assistance. Free motorcycle parking on Level 1.",
+   "sources": [
+    {
+     "label": "Official PDX parking page (Port of Portland)",
+     "url": "https://www.flypdx.com/Parking"
+    }
+   ],
+   "rateAsOf": "2026-12-16",
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Long-Term Garage",
+   "category": "official",
+   "area": "Garage next to the short-term garage",
+   "address": null,
+   "access": "Walk to the terminal through the North and South tunnels.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$24 per day",
+   "prebookRate": "The parking page says reservations are not available; lots are first-come, first-served.",
+   "hourlyOrIncrement": "$4 per hour; $24 daily maximum.",
+   "rateNotes": "Official rates as listed on 2026-12-16 on the PDX parking page; the page’s cost calculator is for estimates only. PDX accepts cash, debit cards, American Express, Discover, MasterCard, Visa and Apple Pay. Disabled parking is $15 per day maximum in the short-term garage, long-term garage or economy lot with a valid state-issued disabled permit, placard or plate (paid at a staffed cashier booth). Arrange in advance with the parking office (503-460-4848) before parking more than 30 days.",
+   "heightRestriction": "8 feet",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flypdx.com/Parking",
+   "visitNotes": "5,300 public spaces; 10 EV charging stations on level 2. Free jump starts and flat-tire assistance.",
+   "sources": [
+    {
+     "label": "Official PDX parking page (Port of Portland)",
+     "url": "https://www.flypdx.com/Parking"
+    }
+   ],
+   "rateAsOf": "2026-12-16",
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Economy Lot",
+   "category": "official",
+   "area": "Near I-205 off Airport Way",
+   "address": null,
+   "access": "Free parking shuttle to the terminal (about 7–9 minutes): every 7–9 minutes from 4:00 a.m. to midnight and every 15 minutes from midnight to 4:00 a.m.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The airport does not publish hours for this facility."
+   },
+   "driveUpDailyMax": "$15 per day",
+   "prebookRate": "The parking page says reservations are not available; lots are first-come, first-served.",
+   "hourlyOrIncrement": "$4 per hour; $15 daily maximum; 7th day free.",
+   "rateNotes": "Official rates as listed on 2026-12-16 on the PDX parking page; the page’s cost calculator is for estimates only. PDX accepts cash, debit cards, American Express, Discover, MasterCard, Visa and Apple Pay. Disabled parking is $15 per day maximum in the short-term garage, long-term garage or economy lot with a valid state-issued disabled permit, placard or plate (paid at a staffed cashier booth). Arrange in advance with the parking office (503-460-4848) before parking more than 30 days.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flypdx.com/Parking",
+   "visitNotes": "7,800 public spaces; 36 EV charging stations near the Red E and L shelters. Free jump starts and flat-tire assistance. Disabled spaces are next to the bus shelters in the red and blue economy lots. The parking page links to live shuttle arrival times at pdxparkingshuttle.com.",
+   "sources": [
+    {
+     "label": "Official PDX parking page (Port of Portland)",
+     "url": "https://www.flypdx.com/Parking"
+    }
+   ],
+   "rateAsOf": "2026-12-16",
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Gold Key Valet",
+   "category": "official",
+   "area": "Drop-off next to the ticket counter",
+   "address": null,
+   "access": "Valet staff take your car at the terminal; your car is waiting when you return.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The PDX parking page describes valet as “Always open, never full.”"
+   },
+   "driveUpDailyMax": "$45 per day",
+   "prebookRate": "The parking page says reservations are not available; lots are first-come, first-served.",
+   "hourlyOrIncrement": "$10 per hour; $45 daily maximum.",
+   "rateNotes": "Official rates as listed on 2026-12-16 on the PDX parking page; the page’s cost calculator is for estimates only. PDX accepts cash, debit cards, American Express, Discover, MasterCard, Visa and Apple Pay. Disabled parking is $15 per day maximum in the short-term garage, long-term garage or economy lot with a valid state-issued disabled permit, placard or plate (paid at a staffed cashier booth). Arrange in advance with the parking office (503-460-4848) before parking more than 30 days.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flypdx.com/Parking",
+   "visitNotes": "The parking page describes valet as “always open, never full” and lists EV charging stations. An optional online check-in form lets valet staff know when you will arrive.",
+   "sources": [
+    {
+     "label": "Official PDX parking page (Port of Portland)",
+     "url": "https://www.flypdx.com/Parking"
+    },
+    {
+     "label": "PDX Gold Key Valet check-in page",
+     "url": "https://www.flypdx.com/Parking/Valet"
+    }
+   ],
+   "rateAsOf": "2026-12-16",
+   "lastChecked": "2026-12-16"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "AirPark PDX",
+   "area": "NE 82nd Ave. south of the airport",
+   "address": "6935 NE 82nd Avenue, Portland, OR 97220",
+   "phone": "(503) 257-2559",
+   "website": "https://www.airpark.com/portland/",
+   "bookingUrl": "https://www.airpark.com/portland/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s homepage headlines “24/7 Airport Parking” and lists 24/7 availability; its Portland page says the shuttle runs 24 hours a day, seven days a week."
+   },
+   "shuttle": "Complimentary shuttle 24 hours a day, seven days a week, from the lot to the terminal and back. After landing, call for pickup and follow the return instructions on your AirPark locator card; help line (503) 257-2559.",
+   "offers": [
+    "Online reservations",
+    "Self-park",
+    "Valet at peak periods",
+    "Frequent Parker Club",
+    "Car wash and oil change services"
+   ],
+   "offersNotes": "The Portland page lists parking at $15 per day or $90 for seven days, with the seventh day free (as listed on 2026-12-16). A reservation does not guarantee a self-parking stall; valet may be required at peak periods or holidays at no extra cost. Call (503) 257-2559 to cancel or change a reservation. This operator appears in the company list on PDX’s official Ground Transportation page, so it is flagged as listed by the airport. (listed there as “Airpark - Douglas Parking”).",
+   "visitNotes": "The operator says the lot has 24/7 surveillance and on-site staff. Its homepage feature list also mentions covered parking and EV charging, but the Portland page does not confirm those for this lot, so they are not flagged here.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": true,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "AirPark Portland (PDX) page",
+     "url": "https://www.airpark.com/portland/"
+    },
+    {
+     "label": "AirPark homepage",
+     "url": "https://airpark.com/"
+    },
+    {
+     "label": "PDX Ground Transportation company list",
+     "url": "https://www.flypdx.com/GroundTransportation"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Park Shuttle ’N Fly (Portland)",
+   "area": "NE 82nd Ave.; the operator says it is about 3 miles from the airport",
+   "address": "6455 NE 82nd Avenue, Portland, OR",
+   "phone": "(503) 255-6374",
+   "website": "https://www.airportparknfly.com/portland-location/",
+   "bookingUrl": "https://www.airportparknfly.com/reservation/book/?loc=1155",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s FAQ says: “We are open 24 hours a day, 365 days a year.” The Portland page says the facility is staffed 24 hours daily."
+   },
+   "shuttle": "Free courtesy shuttles run on demand, which the FAQ says is usually every five to seven minutes; staff pick you up at your car and drop you at a shuttle stop at the terminal, and on return pick you up at the same place. The Portland page says you get to your flight within 7–10 minutes; allow an extra 10–15 minutes.",
+   "offers": [
+    "Online reservations",
+    "Self-park",
+    "Coupons and online promo codes",
+    "Corporate accounts"
+   ],
+   "offersNotes": "The rates page lists Portland Self-Park at $14.50 per day standard daily rate plus a $1.49 airport access fee per stay (as listed on 2026-12-16); online reservations may show discounted daily, weekly and monthly rates. The FAQ says the standard Web Special Rate needs no reservation fee or deposit, changes are free, and stays past drop-off time are billed hourly up to the daily rate. Vehicles longer than about 17 feet incur a surcharge; RVs are not accepted. This operator appears in the company list on PDX’s official Ground Transportation page, so it is flagged as listed by the airport. (listed there as “Park Shuttle and Fly”).",
+   "visitNotes": "The Portland page describes a fenced 550+ car lot with security gates, around-the-clock staffing and propane autogas shuttles. The operator’s pages do not publish a ZIP code for the Portland lot.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": true,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "Park Shuttle ’N Fly Portland location page",
+     "url": "https://www.airportparknfly.com/portland-location/"
+    },
+    {
+     "label": "Airport Park N’ Fly rates page",
+     "url": "https://www.airportparknfly.com/rates/"
+    },
+    {
+     "label": "Airport Park N’ Fly FAQ",
+     "url": "https://www.airportparknfly.com/faqs/"
+    },
+    {
+     "label": "PDX Ground Transportation company list",
+     "url": "https://www.flypdx.com/GroundTransportation"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Portland Airport",
+   "area": "NE 82nd Ave. near the airport",
+   "address": "7900 NE 82nd Avenue, Portland, OR 97220",
+   "phone": "+1 503-460-3000",
+   "website": "https://www.hilton.com/en/hotels/pdxeses-embassy-suites-portland-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/pdxeses-embassy-suites-portland-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to Portland International Airport, per the hotel information page (hours not published there).",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Park & Stay offer",
+    "Self-parking"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer and a Park & Stay offer (daily parking each night of your stay). Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room; shuttle service is for registered guests only. Self-parking is listed at $20.00 per day (as listed on 2026-12-16). Portland International Airport’s parking page does not list off-airport parking operators, and this hotel is not flagged as authorized.",
+   "visitNotes": "Uncovered self-parking with in/out privileges; no valet or EV charging, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "Embassy Suites by Hilton Portland Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/pdxeses-embassy-suites-portland-airport/offers/"
+    },
+    {
+     "label": "Embassy Suites by Hilton Portland Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/pdxeses-embassy-suites-portland-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn Portland-Airport",
+   "area": "NE Airport Way near the airport",
+   "address": "8633 NE Airport Way, Portland, OR 97220",
+   "phone": "+1 503-288-2423",
+   "website": "https://www.hilton.com/en/hotels/pdxaphx-hampton-portland-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/pdxaphx-hampton-portland-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to and from Portland International Airport only, per the hotel information page (hours not published there).",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Park & Stay offer",
+    "Self-parking",
+    "EV charging"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer and a Park & Stay offer (daily parking each night of your stay), plus hotel-specific “Parking Up to Seven Days” (stay at least one night, park up to 7 nights) and “Stay & Fly 8-14 Nights” (parking included with at least a one-night stay) offers. Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room; shuttle service is for registered guests only. Self-parking is listed at $25.00 per day (as listed on 2026-12-16). Portland International Airport’s parking page does not list off-airport parking operators, and this hotel is not flagged as authorized.",
+   "visitNotes": "On-site EV charging; uncovered self-parking with in/out privileges, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "Hampton Inn Portland-Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/pdxaphx-hampton-portland-airport/offers/"
+    },
+    {
+     "label": "Hampton Inn Portland-Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/pdxaphx-hampton-portland-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Home2 Suites by Hilton Portland Airport OR",
+   "area": "NE 82nd Ave. near the airport",
+   "address": "7001 NE 82nd Ave, Portland, OR 97220",
+   "phone": "+1 503-252-7001",
+   "website": "https://www.hilton.com/en/hotels/pdxaiht-home2-suites-portland-airport-or/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/pdxaiht-home2-suites-portland-airport-or/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary shuttle to Portland International Airport; call the hotel for pickup, per the hotel information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Park & Stay offer",
+    "Self-parking",
+    "EV charging"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer and a Park & Stay offer (daily parking each night of your stay). Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room; shuttle service is for registered guests only. Self-parking is listed at $10.00 per day (as listed on 2026-12-16). Portland International Airport’s parking page does not list off-airport parking operators, and this hotel is not flagged as authorized.",
+   "visitNotes": "On-site EV charging; uncovered self-parking without in/out privileges, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "Home2 Suites by Hilton Portland Airport OR offers page",
+     "url": "https://www.hilton.com/en/hotels/pdxaiht-home2-suites-portland-airport-or/offers/"
+    },
+    {
+     "label": "Home2 Suites by Hilton Portland Airport OR hotel information",
+     "url": "https://www.hilton.com/en/hotels/pdxaiht-home2-suites-portland-airport-or/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Tru by Hilton Portland Airport",
+   "area": "NE 82nd Ave. near the airport",
+   "address": "7077 NE 82nd Ave, Portland, OR 97220",
+   "phone": "+1 503-252-7077",
+   "website": "https://www.hilton.com/en/hotels/pdxarru-tru-portland-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/pdxarru-tru-portland-airport/offers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary 24-hour shuttle to Portland International Airport (“Free Shuttle Service 24hr”), per the hotel information page.",
+   "offers": [
+    "Park, Stay, & Go package",
+    "Park & Stay offer",
+    "Self-parking",
+    "EV charging"
+   ],
+   "offersNotes": "The hotel’s offers page lists Hilton’s Park, Stay, & Go offer and a Park & Stay offer (daily parking each night of your stay). Hilton’s offer page says a 1-night stay at a participating hotel includes parking for up to 7 nights plus airport shuttle service, limited to 1 vehicle per room; shuttle service is for registered guests only. Self-parking is listed at $10.00 per day (as listed on 2026-12-16). Portland International Airport’s parking page does not list off-airport parking operators, and this hotel is not flagged as authorized.",
+   "visitNotes": "On-site EV charging; uncovered self-parking with in/out privileges, per the hotel information page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "Tru by Hilton Portland Airport offers page",
+     "url": "https://www.hilton.com/en/hotels/pdxarru-tru-portland-airport/offers/"
+    },
+    {
+     "label": "Tru by Hilton Portland Airport hotel information",
+     "url": "https://www.hilton.com/en/hotels/pdxarru-tru-portland-airport/hotel-info/"
+    },
+    {
+     "label": "Hilton Park, Stay, & Go offer",
+     "url": "https://www.hilton.com/en/offers/park-go-2000000053"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Portland-Airport (I-205)",
+   "area": "NE Columbia Blvd. by I-205; the hotel says it is about 2 miles from PDX",
+   "address": "8439 NE Columbia Blvd, Portland, OR 97220",
+   "phone": "+1-503-256-5000",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/portland/pdxap/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/portland/pdxap/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel front desk; no parking-specific hours are published."
+   },
+   "shuttle": "Complimentary airport shuttle available 24 hours a day, every day; contact the front desk for time slots, per the hotel’s parking and transportation page.",
+   "offers": [
+    "Park, Stay & Go packages",
+    "On-site self-parking",
+    "Oversized vehicles allowed"
+   ],
+   "offersNotes": "The hotel pages mention Park, Stay & Go packages for long-term airport parking; package terms are not detailed on those pages. Overnight parking is listed at $12.00 per vehicle (as listed on 2026-12-16); short-term hourly parking is at posted rates. Portland International Airport’s parking page does not list off-airport parking operators, and this hotel is not flagged as authorized.",
+   "visitNotes": "On-site outdoor lot with controlled access and 725 spaces; buses, RVs, trailers and trucks are allowed, per the hotel pages. IHG prints the street as “Ne Columbia Court”; the Port of Portland’s ground transportation list names the hotel “Holiday Inn - Columbia Blvd.”",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "Holiday Inn Portland-Airport (I-205) hotel page (IHG)",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/portland/pdxap/hoteldetail"
+    },
+    {
+     "label": "Holiday Inn Portland-Airport (I-205) parking & transportation page (IHG)",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/portland/pdxap/hoteldetail/directions"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Radisson Hotel Portland Airport",
+   "area": "NE 78th Ct. near the airport",
+   "address": "6233 N.E. 78th Ct., Portland, OR 97218",
+   "phone": "(971) 361-3971",
+   "website": "https://www.choicehotels.com/oregon/portland/radisson-hotels/or424",
+   "bookingUrl": "https://www.choicehotels.com/oregon/portland/radisson-hotels/or424",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The hotel page lists office hours of 24/7 for the hotel; no parking-specific hours are published."
+   },
+   "shuttle": "Free 24-hour airport shuttle between PDX and the hotel, per the hotel page; the shuttle also runs to the MAX light rail station.",
+   "offers": [
+    "Park and fly packages",
+    "Gated self-parking"
+   ],
+   "offersNotes": "The hotel page tells guests who plan to park and fly to see its parking package options; package terms are not detailed on that page. Parking is listed at $14.00 per night, and a $5.00 per room per night hotel service fee includes the PDX shuttle (as listed on 2026-12-16). Portland International Airport’s parking page does not list off-airport parking operators, and this hotel is not flagged as authorized.",
+   "visitNotes": "The hotel says it has a parking gate system for vehicle security.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-16",
+   "sources": [
+    {
+     "label": "Radisson Hotel Portland Airport (Choice Hotels official page)",
+     "url": "https://www.choicehotels.com/oregon/portland/radisson-hotels/or424"
+    }
+   ]
+  }
+ ]
+}
