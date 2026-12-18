@@ -1,0 +1,636 @@
+{
+ "slug": "mo-stl",
+ "city": "St. Louis",
+ "citySlug": "stl",
+ "state": "MO",
+ "stateName": "Missouri",
+ "airportCode": "STL",
+ "airportName": "St. Louis Lambert International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-17",
+ "intro": "This page covers St. Louis Lambert International Airport’s seven official Super Park facilities, with rates copied on December 17, 2026 from STL’s official parking pages: Terminal 1 Garage ($31 per day), Terminal 2 Garage ($33), Lot A ($20, connected to Terminal 1 by tunnel), Lot B ($14), Lot C ($15 covered, $12 uncovered, or $12 plus a $5 reservation fee for reserved uncovered), Lot D ($11), and reservation-only Lot E ($27 per day plus a $10 reservation fee). All official STL parking facilities are open 24 hours a day, 365 days a year, and posted rates include tax. Below are 8 other options with their own operator pages: five independent off-airport lots (The Parking Spot 1, 2, 3, and East, plus family-owned Skypark Airport Parking at $10/day self-park and $15/day valet) and three nearby IHG airport hotels whose official pages describe Park Stay & Go packages or non-guest airport parking with a complimentary STL shuttle (Holiday Inn Express & Suites St Louis Airport, Holiday Inn St. Louis Arpt West-Earth City, and Crowne Plaza St. Louis Airport). This is a sample, not every lot near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://www.flystl.com/parking-transportation/",
+ "officialLots": [
+  {
+   "name": "Terminal 1 Parking Garage",
+   "category": "official",
+   "area": "Attached to Terminal 1",
+   "address": null,
+   "access": "Walk directly to Terminal 1 (Air Canada, Alaska, American, Delta, Frontier, Southern Airways Express, Sun Country, and United).",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "STL’s parking page states that all STL parking facilities are open 24 hours per day, 365 days per year."
+   },
+   "driveUpDailyMax": "$31.00 per day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–2 hours $5.00; 2–4 hours $14.00; 4–6 hours $20.00; 6–12 hours $26.00; 12–24 hours $31.00.",
+   "rateNotes": "Official rates as listed on 2026-12-17 on STL’s Terminal 1 Parking page. Payment is due at exit; accepts cash, Visa, MasterCard, and American Express. Tax is included in all posted rates.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flystl.com/parking-transportation/terminal-1-parking/",
+   "visitNotes": "Accessible parking is in rows G through L on each level closest to the elevators (van accessibility on the top level only). Super Park contact: (314) 890-2800.",
+   "sources": [
+    {
+     "label": "Official STL Terminal 1 Parking page",
+     "url": "https://www.flystl.com/parking-transportation/terminal-1-parking/"
+    },
+    {
+     "label": "Official STL Parking & Transportation page",
+     "url": "https://www.flystl.com/parking-transportation/"
+    }
+   ],
+   "rateAsOf": "2026-12-17",
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Terminal 2 Parking Garage",
+   "category": "official",
+   "area": "Attached to Terminal 2",
+   "address": null,
+   "access": "Walk directly to Terminal 2 (British Airways, Charter Flights, Lufthansa, and Southwest Airlines).",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "STL’s parking page states that all STL parking facilities are open 24 hours per day, 365 days per year."
+   },
+   "driveUpDailyMax": "$33.00 per day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–2 hours $5.00; 2–4 hours $14.00; 4–6 hours $20.00; 6–12 hours $27.00; 12–24 hours $33.00.",
+   "rateNotes": "Official rates as listed on 2026-12-17 on STL’s Terminal 2 Parking page. Payment is due at exit; accepts cash, Visa, MasterCard, and American Express. Tax is included in all posted rates.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flystl.com/parking-transportation/terminal-2-parking/",
+   "visitNotes": "Accessible parking is in row C on each level closest to the elevators. Super Park contact: (314) 890-2800.",
+   "sources": [
+    {
+     "label": "Official STL Terminal 2 Parking page",
+     "url": "https://www.flystl.com/parking-transportation/terminal-2-parking/"
+    },
+    {
+     "label": "Official STL Parking & Transportation page",
+     "url": "https://www.flystl.com/parking-transportation/"
+    }
+   ],
+   "rateAsOf": "2026-12-17",
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Super Park Lot A",
+   "category": "official",
+   "area": "Adjacent to Terminal 1 off Lambert International Blvd",
+   "address": null,
+   "access": "Connected to Terminal 1 by an adjoining tunnel (walkable); free 24-hour Super Park shuttles also run every 8–15 minutes.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "STL’s parking page states that all STL parking facilities are open 24 hours per day, 365 days per year."
+   },
+   "driveUpDailyMax": "$20.00 per day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–6 hours $11.00; 6–12 hours $17.00; 12–24 hours $20.00.",
+   "rateNotes": "Official rates as listed on 2026-12-17 on STL’s Lot A Parking page. Accepts Visa, MasterCard, American Express, and cash.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flystl.com/parking-transportation/lot-a-parking/",
+   "visitNotes": "Accessible parking is located at row G North. STL advises allowing 30 extra minutes for parking.",
+   "sources": [
+    {
+     "label": "Official STL Lot A Parking page",
+     "url": "https://www.flystl.com/parking-transportation/lot-a-parking/"
+    },
+    {
+     "label": "Official STL Parking & Transportation page",
+     "url": "https://www.flystl.com/parking-transportation/"
+    }
+   ],
+   "rateAsOf": "2026-12-17",
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Super Park Lot B",
+   "category": "official",
+   "area": "Long-term surface lot off Lambert International Blvd",
+   "address": null,
+   "access": "Free 24-hour Super Park shuttles arrive every 8–15 minutes.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "STL’s parking page states that all STL parking facilities are open 24 hours per day, 365 days per year."
+   },
+   "driveUpDailyMax": "$14.00 per day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–24 hours $14.00 (flat daily rate).",
+   "rateNotes": "Official rates as listed on 2026-12-17 on STL’s Lot B Parking page. Payment due at exit; accepts Visa, MasterCard, American Express, and Discover. Tax is included in all posted rates.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flystl.com/parking-transportation/lot-b-parking/",
+   "visitNotes": "Accessible parking is located at row A-2. Eligible for the Super Park Frequent Parker Program.",
+   "sources": [
+    {
+     "label": "Official STL Lot B Parking page",
+     "url": "https://www.flystl.com/parking-transportation/lot-b-parking/"
+    },
+    {
+     "label": "Official STL Parking & Transportation page",
+     "url": "https://www.flystl.com/parking-transportation/"
+    }
+   ],
+   "rateAsOf": "2026-12-17",
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Super Park Lot C",
+   "category": "official",
+   "area": "Long-term lot (covered and uncovered) off Lambert International Blvd",
+   "address": null,
+   "access": "Free 24-hour Super Park shuttles arrive every 8–15 minutes.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "STL’s parking page states that all STL parking facilities are open 24 hours per day, 365 days per year."
+   },
+   "driveUpDailyMax": "$15.00 per day (covered) / $12.00 per day (uncovered)",
+   "prebookRate": "Reserved uncovered parking: $12.00 per day plus $5.00 reservation fee (as listed on 2026-12-17).",
+   "hourlyOrIncrement": "Covered: 0–6h $8.00, 6–12h $10.00, 12–24h $15.00. Uncovered: 0–6h $7.00, 6–12h $9.00, 12–24h $12.00.",
+   "rateNotes": "Official rates as listed on 2026-12-17 on STL’s Lot C Parking page. Payment due at exit; accepts Visa, MasterCard, American Express, and cash. Tax is included in all posted rates.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flystl.com/parking-transportation/lot-c-parking/",
+   "visitNotes": "Accommodates larger vehicles including trucks, vehicles with trailers, pickups with campers, SUVs, vans, and buses. Accessible parking is at row C-5.",
+   "sources": [
+    {
+     "label": "Official STL Lot C Parking page",
+     "url": "https://www.flystl.com/parking-transportation/lot-c-parking/"
+    },
+    {
+     "label": "Official STL Parking & Transportation page",
+     "url": "https://www.flystl.com/parking-transportation/"
+    }
+   ],
+   "rateAsOf": "2026-12-17",
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Super Park Lot D",
+   "category": "official",
+   "area": "Economy surface lot off Natural Bridge Rd / Cypress Rd (Exit 235C)",
+   "address": null,
+   "access": "Free 24-hour Super Park shuttles arrive every 8–15 minutes.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "STL’s parking page states that all STL parking facilities are open 24 hours per day, 365 days per year."
+   },
+   "driveUpDailyMax": "$11.00 per day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–24 hours $11.00 (flat daily rate).",
+   "rateNotes": "Official rates as listed on 2026-12-17 on STL’s Lot D Parking page. Payment due at exit; accepts Visa, MasterCard, American Express, and Discover. Tax is included in all posted rates.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flystl.com/parking-transportation/lot-d-parking/",
+   "visitNotes": "Lowest-priced official STL lot. Accessible parking is located at row 4.",
+   "sources": [
+    {
+     "label": "Official STL Lot D Parking page",
+     "url": "https://www.flystl.com/parking-transportation/lot-d-parking/"
+    },
+    {
+     "label": "Official STL Parking & Transportation page",
+     "url": "https://www.flystl.com/parking-transportation/"
+    }
+   ],
+   "rateAsOf": "2026-12-17",
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Super Park Lot E (Reservation Only)",
+   "category": "official",
+   "area": "Directly east of Terminal 2",
+   "address": null,
+   "access": "Short walk to Terminal 2 or free 24-hour Super Park shuttle every 8–15 minutes.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "STL’s parking page states that all STL parking facilities are open 24 hours per day, 365 days per year."
+   },
+   "driveUpDailyMax": "$27.00 per day (reservation required)",
+   "prebookRate": "$27.00 per day plus $10.00 reservation fee (as listed on 2026-12-17); payment is collected at reservation.",
+   "hourlyOrIncrement": "0–2 hours $5.00; 2–4 hours $15.00; 4–6 hours $22.00; 6–24 hours $27.00; plus $10.00 reservation fee.",
+   "rateNotes": "Official rates as listed on 2026-12-17 on STL’s Lot E Parking page. Lot E is reservation-only; accepts Visa, MasterCard, American Express, and Discover. Tax is included in all posted rates.",
+   "heightRestriction": null,
+   "reservationRequired": true,
+   "bookingUrl": "https://www.flystl.com/parking-transportation/lot-e-parking/",
+   "visitNotes": "Accessible parking is at the front of the lot left of the cashier’s booth.",
+   "sources": [
+    {
+     "label": "Official STL Lot E Parking page",
+     "url": "https://www.flystl.com/parking-transportation/lot-e-parking/"
+    },
+    {
+     "label": "Official STL Parking & Transportation page",
+     "url": "https://www.flystl.com/parking-transportation/"
+    }
+   ],
+   "rateAsOf": "2026-12-17",
+   "lastChecked": "2026-12-17"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot 1",
+   "area": "Natural Bridge Rd & Airflight Dr, across from Terminal 1 (0.4 mi to STL)",
+   "address": "10534 Natural Bridge Road, St. Louis, MO 63134",
+   "phone": "(314) 426-4510",
+   "website": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "bookingUrl": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Parking Spot’s St. Louis locations page does not print a daily hours table for this facility."
+   },
+   "shuttle": "Complimentary door-to-door shuttle service; shuttle picks you up at your vehicle with luggage assistance.",
+   "offers": [
+    "Online reservations",
+    "Covered garage parking",
+    "Premium covered (first floor)",
+    "Uncovered rooftop parking",
+    "QR code entry"
+   ],
+   "offersNotes": "Dynamic online pricing is quoted through the reservation tool rather than a fixed posted daily rate (checked 2026-12-17). Reservations can be modified up to 1 hour prior to check-in and extended up to midnight on the last day of the reservation. Garage clearance is 9'6\" across uncovered rooftop, covered, and premium covered levels.",
+   "visitNotes": "Enclosed parking garage located off I-70 (Exit 236 from I-70W) at Natural Bridge Rd and Airflight Dr, across the street from Terminal 1.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "The Parking Spot St. Louis (STL) locations page",
+     "url": "https://www.theparkingspot.com/locations/st-louis/stl"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot 2",
+   "area": "Natural Bridge Rd across from Terminal 1, just past Drury Inn (0.6 mi to STL)",
+   "address": "10486 Natural Bridge Road, St. Louis, MO 63134",
+   "phone": "(314) 428-5146",
+   "website": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "bookingUrl": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Parking Spot’s St. Louis locations page does not print a daily hours table for this facility."
+   },
+   "shuttle": "Complimentary shuttle picks you up at your vehicle with luggage assistance; stops first at Terminal 1, then Terminal 2.",
+   "offers": [
+    "Online reservations",
+    "Covered parking (warehouse-style canopy)",
+    "Extra-wide covered (oversized)",
+    "Uncovered parking",
+    "QR code entry"
+   ],
+   "offersNotes": "Dynamic online pricing is quoted through the reservation tool rather than a fixed posted daily rate (checked 2026-12-17). Covered parking clearance is listed as 9'6\"; the page notes its warehouse-style canopy provides higher clearance and offers extra-wide covered spaces for oversized vehicles.",
+   "visitNotes": "Located off I-70 Exit 236 on Natural Bridge Road, directly across the road from Terminal 1.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "The Parking Spot St. Louis (STL) locations page",
+     "url": "https://www.theparkingspot.com/locations/st-louis/stl"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot 3",
+   "area": "Airflight Dr just south of The Parking Spot 1 (0.3 mi to STL)",
+   "address": "4607 Airflight Drive, St. Louis, MO 63134",
+   "phone": "(314) 428-4204",
+   "website": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "bookingUrl": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Parking Spot’s St. Louis locations page does not print a daily hours table for this facility."
+   },
+   "shuttle": "Complimentary shuttle picks you up at your vehicle with luggage assistance and easy access to Terminal 1.",
+   "offers": [
+    "Online reservations",
+    "Covered parking",
+    "Uncovered parking",
+    "QR code entry"
+   ],
+   "offersNotes": "Dynamic online pricing is quoted through the reservation tool rather than a fixed posted daily rate (checked 2026-12-17). Covered clearance is listed as 9'6\". Reservations can be modified up to 1 hour prior to check-in.",
+   "visitNotes": "Situated on Airflight Drive between The Parking Spot 1 garage and the Marriott Hotel, off I-70 Exit 236.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "The Parking Spot St. Louis (STL) locations page",
+     "url": "https://www.theparkingspot.com/locations/st-louis/stl"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot East",
+   "area": "Southeast corner of Natural Bridge Rd & I-170 (2.7 mi to STL)",
+   "address": "9050 Natural Bridge Rd, St. Louis, MO 63121",
+   "phone": "(314) 427-7275",
+   "website": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "bookingUrl": "https://www.theparkingspot.com/locations/st-louis/stl",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The Parking Spot’s St. Louis locations page does not print a daily hours table for this facility."
+   },
+   "shuttle": "Complimentary shuttle to Terminals 1 and 2; stops at Terminal 2 (Southwest Airlines) first, then Terminal 1. Picks up and drops off a short walk from your parking spot.",
+   "offers": [
+    "Online reservations",
+    "Covered parking (2nd and 3rd floors)",
+    "Premium covered (1st floor)",
+    "Uncovered parking",
+    "EV charging available",
+    "QR code entry"
+   ],
+   "offersNotes": "Dynamic online pricing is quoted through the reservation tool rather than a fixed posted daily rate (checked 2026-12-17). Garage clearance is 9'2\" for covered and premium covered levels. Uniquely among The Parking Spot’s STL locations, this facility lists EV charging stations.",
+   "visitNotes": "Located off I-170N Exit 6 (Natural Bridge Rd), convenient for drivers arriving from the east on I-70 or from the south on I-170.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "The Parking Spot St. Louis (STL) locations page",
+     "url": "https://www.theparkingspot.com/locations/st-louis/stl"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "Skypark Airport Parking",
+   "area": "Crestshire Ln in St. Ann, 3 blocks from STL off I-70",
+   "address": "4500 Crestshire Lane, St. Ann, MO 63074",
+   "phone": "(314) 423-3800",
+   "website": "https://www.skyparkstl.com/",
+   "bookingUrl": "https://www.skyparkstl.com/rates/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s homepage says its shuttle buses operate 24/7, but it does not publish a separate lot-hours table."
+   },
+   "shuttle": "24/7 shuttle buses to and from St. Louis Lambert International Airport with complimentary luggage assistance.",
+   "offers": [
+    "Self-park ($10.00/day)",
+    "Valet parking ($15.00/day)",
+    "No reservations needed",
+    "Fully lit and fenced facility"
+   ],
+   "offersNotes": "As listed on 2026-12-17 on Skypark’s rates page: Self Parking $10.00 per day and Valet Parking $15.00 per day, both with no reservations needed.",
+   "visitNotes": "Family-owned and operated off-airport lot 3 blocks from STL with easy access to Interstate 70.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "Skypark Airport Parking homepage",
+     "url": "https://www.skyparkstl.com/"
+    },
+    {
+     "label": "Skypark Airport Parking rates page",
+     "url": "https://www.skyparkstl.com/rates/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Express & Suites St Louis Airport",
+   "area": "Natural Bridge Rd across from STL (about 1 mile from the airport)",
+   "address": "10000 Natural Bridge Road, St. Louis, MO 63134",
+   "phone": "+1-314-736-1710",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/st-louis/stllf/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/st-louis/stllf/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel check-in is 3:00 PM and check-out is 11:00 AM. The complimentary airport shuttle is listed as running daily 3:00 PM – 11:00 PM."
+   },
+   "shuttle": "Complimentary STL airport shuttle listed as operating Monday–Sunday, 3:00 PM – 11:00 PM; call (314) 736-1710 once you have your luggage for the pickup point.",
+   "offers": [
+    "Park Stay & Go Package (limited extended parking for an additional charge)",
+    "Complimentary daily self-parking during hotel stay",
+    "EV charging stations (EZ Charging Stations)",
+    "96 well-lit parking spaces"
+   ],
+   "offersNotes": "The official IHG hotel page states that complimentary parking is included for registered guests during their stay and that limited extended parking is available for an additional charge for guests who book the Park Stay & Go Package (checked 2026-12-17). Package rates vary by date and are not fixed on the page.",
+   "visitNotes": "Parking is for registered guests only. Check shuttle hours carefully if you have an early-morning departure or late-night arrival outside the 3:00 PM – 11:00 PM published window.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "Holiday Inn Express & Suites St Louis Airport official IHG page",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/st-louis/stllf/hoteldetail"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn St. Louis Arpt West-Earth City",
+   "area": "Earth City Corporate Business Park (about 6.4 miles west of STL)",
+   "address": "3400 Rider Trail South, St. Louis, MO 63045",
+   "phone": "+1-314-291-6800",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/st-louis/stlhi/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/st-louis/stlhi/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel check-in is 3:00 PM and check-out is 11:00 AM. The hotel page says the complimentary airport shuttle runs daily, without publishing exact shuttle hours."
+   },
+   "shuttle": "Complimentary daily shuttle service to and from St. Louis Lambert International Airport (STL); exact operating hours are not published on the hotel detail page.",
+   "offers": [
+    "Park, Stay, & Go Packages (up to 8 days parking with a one-night stay)",
+    "Extended parking ($10 per night)",
+    "Complimentary daily self-parking during hotel stay",
+    "Large vehicles allowed (bus, RV, trailer, truck)"
+   ],
+   "offersNotes": "As listed on 2026-12-17 on the official IHG page: Park, Stay, & Go Packages allow parking for up to 8 days with a one-night stay, and extended parking is listed at $10 per night. Parking is for registered guests only.",
+   "visitNotes": "Located 6.4 miles from STL in Earth City; also allows oversized vehicles including buses, RVs, trailers, and trucks.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "Holiday Inn St. Louis Arpt West-Earth City official IHG page",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/st-louis/stlhi/hoteldetail"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Crowne Plaza St. Louis Airport",
+   "area": "Lone Eagle Dr in Bridgeton, about 1 mile (5 minutes) from STL",
+   "address": "11228 Lone Eagle Drive, Bridgeton, MO 63044",
+   "phone": "+1-314-291-6700",
+   "website": "https://www.ihg.com/crowneplaza/hotels/us/en/bridgeton/stlap/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/crowneplaza/hotels/us/en/bridgeton/stlap/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel check-in is 3:00 PM and check-out is 12:00 PM. The complimentary airport shuttle is listed as running 12:00 AM – 12:00 AM (24 hours) daily."
+   },
+   "shuttle": "Complimentary 24-hour STL airport shuttle (listed as 12:00 AM – 12:00 AM daily); picks up at Terminal 1 MT 18 and Terminal 2 ET 15 (Hotel Shuttle Pick Up Area).",
+   "offers": [
+    "Self-parking ($15/night overnight guests; $20/night non-registered guests)",
+    "424 uncovered spaces",
+    "In-and-out privileges",
+    "Large vehicles allowed (bus, RV, trailer)"
+   ],
+   "offersNotes": "As listed on 2026-12-17 on the official IHG page: 424 uncovered spaces primarily on the west side of the hotel, $15 per night for overnight guests and $20 for non-registered guests. The FAQ also includes a generic “Parking for registered guests only” tag, so call the front desk at (314) 291-6700 to confirm non-guest parking availability before arriving.",
+   "visitNotes": "Does not describe a dedicated Park & Fly package on the hotel detail page, so it is not flagged as a hotel park-and-fly package here.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-17",
+   "sources": [
+    {
+     "label": "Crowne Plaza St. Louis Airport official IHG page",
+     "url": "https://www.ihg.com/crowneplaza/hotels/us/en/bridgeton/stlap/hoteldetail"
+    }
+   ]
+  }
+ ]
+}
