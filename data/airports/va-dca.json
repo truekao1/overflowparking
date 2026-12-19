@@ -1,0 +1,604 @@
+{
+ "slug": "va-dca",
+ "city": "Washington Reagan National",
+ "citySlug": "dca",
+ "state": "VA",
+ "stateName": "Virginia",
+ "airportCode": "DCA",
+ "airportName": "Ronald Reagan Washington National Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-18",
+ "intro": "This page covers Ronald Reagan Washington National Airport’s three official self-park facilities, with drive-up rates copied on December 18, 2026 from DCA’s official parking pages: Parking 1 and Parking 2 ($7 per hour, $35 per day, connected to Terminal 1 and Terminal 2) and Economy Parking ($7 per hour, $25 per day, shuttle to all terminals every 10 minutes). The airport says lower rates are available by reserving at least 12 hours ahead, but reserved prices appear only in its booking tool, so no prebook rate is copied. Below are 10 nearby hotels in Arlington whose official pages list parking and a complimentary DCA shuttle, including the Hyatt Regency Crystal City, which says guests can park at the hotel and fly from DCA, and the Crystal Gateway Marriott, which lists long-term parking and is The Parking Spot’s DCA partner. No stand-alone off-airport shuttle lot with its own operator page was found. Marriott, Hilton, and Hyatt pages did not allow automated retrieval on December 18, 2026, so their details come from the latest Internet Archive copies of the official pages (dated October 2025 to August 2026) and should be confirmed with each hotel. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://www.flyreagan.com/parking-transportation/parking-information",
+ "officialLots": [
+  {
+   "name": "Parking 1",
+   "category": "official",
+   "area": "Garage on the west side of the airport, connected to Terminal 1",
+   "address": null,
+   "access": "Connected by an underground walkway to Terminal 1 (Gates A1-A9); take the elevator to the basement level. A shuttle is available to all terminals from the “Parking/Rental Cars” bus stop outside Level 1.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "DCA’s official parking pages do not publish daily operating hours for this facility (checked 2026-12-18). The Parking Information page says free shuttle bus service between terminals and all on-airport parking facilities operates 24 hours a day."
+   },
+   "driveUpDailyMax": "$35 per day (24-hour period), non-reserved drive-up",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Hourly rate: $7 per hour.",
+   "rateNotes": "Official drive-up rates as listed on 2026-12-18 on DCA’s Parking 1 page. The airport says the lowest rates can be obtained by reserving in advance (at least 12 hours before arrival); reserved pricing is shown only in the reservation tool, so no prebook rate is copied here. Drive-up customers keep the parking ticket and pay at a Cash or Credit exit-lane booth; reserved customers enter and exit with the QR code in their confirmation using any Prepaid lane. Accepts cash and Visa, Mastercard, American Express, and Discover.",
+   "heightRestriction": "Vehicle height clearance 7 ft. Oversized vehicles should make arrangements with the parking management company at 703-417-4300.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flyreagan.com/parking-transportation/parking-information/parking-1",
+   "visitNotes": "Enter Parking 1 on the west side of the airport; the entrance adjacent to the car rental return gives access to levels 4 and 5, the only levels available for public parking. Rental car counters are on Level 1. The Parking Information page offers a grace period of up to 60 minutes in the terminal garages.",
+   "sources": [
+    {
+     "label": "Official DCA Parking 1 page",
+     "url": "https://www.flyreagan.com/parking-transportation/parking-information/parking-1"
+    },
+    {
+     "label": "Official DCA Parking Information page",
+     "url": "https://www.flyreagan.com/parking-transportation/parking-information"
+    }
+   ],
+   "rateAsOf": "2026-12-18",
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Parking 2",
+   "category": "official",
+   "area": "Garage connected by covered walkways to Terminal 2",
+   "address": null,
+   "access": "Connected by covered walkways to Terminal 2 (Gates B10-E59); take the elevator to Level 2. A shuttle is available to all terminals from the “Parking/Rental Cars” bus stop outside Level 1.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "DCA’s official parking pages do not publish daily operating hours for this facility (checked 2026-12-18). The Parking Information page says free shuttle bus service between terminals and all on-airport parking facilities operates 24 hours a day."
+   },
+   "driveUpDailyMax": "$35 per day (24-hour period), non-reserved drive-up",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Hourly rate: $7 per hour.",
+   "rateNotes": "Official drive-up rates as listed on 2026-12-18 on DCA’s Parking 2 page. The airport says the lowest rates can be obtained by reserving in advance (at least 12 hours before arrival); reserved pricing is shown only in the reservation tool, so no prebook rate is copied here. Drive-up customers keep the parking ticket and pay at a Cash or Credit exit-lane booth; reserved customers enter and exit with the QR code in their confirmation using any Prepaid lane. Accepts cash and Visa, Mastercard, American Express, and Discover.",
+   "heightRestriction": "Vehicle height clearance 8 ft 2 in. Oversized vehicles should make arrangements with the parking contractor at 703-417-4300.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flyreagan.com/parking-transportation/parking-information/parking-2",
+   "visitNotes": "Electric vehicle charging stations are available on a first-come basis inside Parking 2 on the ground level. The Parking Information page offers a grace period of up to 60 minutes in the terminal garages.",
+   "sources": [
+    {
+     "label": "Official DCA Parking 2 page",
+     "url": "https://www.flyreagan.com/parking-transportation/parking-information/parking-2"
+    },
+    {
+     "label": "Official DCA Parking Information page",
+     "url": "https://www.flyreagan.com/parking-transportation/parking-information"
+    }
+   ],
+   "rateAsOf": "2026-12-18",
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Economy Parking",
+   "category": "official",
+   "area": "Economy parking facility served by shuttle to all terminals",
+   "address": null,
+   "access": "Shuttle service to all terminals; the shuttle arrives every 10 minutes.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "DCA’s official parking pages do not publish daily operating hours for this facility (checked 2026-12-18). The Parking Information page says free shuttle bus service between terminals and all on-airport parking facilities operates 24 hours a day."
+   },
+   "driveUpDailyMax": "$25 per day (24-hour period), non-reserved drive-up",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Hourly rate: $7 per hour.",
+   "rateNotes": "Official drive-up rates as listed on 2026-12-18 on DCA’s Economy Parking page. The airport says the lowest rates can be obtained by reserving in advance (at least 12 hours before arrival); reserved pricing is shown only in the reservation tool, so no prebook rate is copied here. Drive-up customers keep the parking ticket and pay at a Cash or Credit exit-lane booth; reserved customers enter and exit with the QR code in their confirmation using any Prepaid lane. Accepts cash and Visa, Mastercard, American Express, and Discover.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://www.flyreagan.com/parking-transportation/parking-information/economy-parking",
+   "visitNotes": "No minimum or maximum length of stay, but vehicles left longer than 45 days must be registered with the parking office (703-417-4300). Free assistance is available 24/7 at 703-417-7275.",
+   "sources": [
+    {
+     "label": "Official DCA Economy Parking page",
+     "url": "https://www.flyreagan.com/parking-transportation/parking-information/economy-parking"
+    },
+    {
+     "label": "Official DCA Parking Information page",
+     "url": "https://www.flyreagan.com/parking-transportation/parking-information"
+    }
+   ],
+   "rateAsOf": "2026-12-18",
+   "lastChecked": "2026-12-18"
+  }
+ ],
+ "listings": [
+  {
+   "category": "hotel",
+   "name": "Holiday Inn National Airport/Crystal City",
+   "area": "Richmond Highway, Crystal City, Arlington; IHG lists DCA about 0.5 miles away",
+   "address": "2650 Richmond Highway, Arlington, VA 22202",
+   "phone": "+1-703-684-7200",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/arlington/wasdc/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/arlington/wasdc/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel check-in is 3:00 PM and check-out is 11:00 AM. Shuttle hours are listed separately."
+   },
+   "shuttle": "Complimentary DCA shuttle, 4:30 a.m. to 11:00 p.m. daily, departing every 30 minutes on an automatic schedule (no reservation needed); stops at the designated “Hotel Shuttle” areas at each terminal (Terminal 1 at the Hotel Shuttle shelter; Terminal 2 on Level 1 at Hotel Shuttle signs).",
+   "offers": [
+    "Covered on-site garage parking (375 spaces)",
+    "In/out privileges",
+    "Complimentary DCA airport shuttle"
+   ],
+   "offersNotes": "As listed on 2026-12-18 on the official IHG amenities page: overnight guest parking in the on-site covered garage is $46/night, with in/out privileges. The amenities page says parking is available for hotel customers, guests, and visitors, while the hotel FAQ says “Parking for registered guests only,” so confirm with the front desk before relying on it for parking without a stay. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 3:00 PM, check-out 11:00 AM. No shuttle outside 4:30 a.m.–11:00 p.m.; IHG suggests rideshare as an alternative.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Holiday Inn National Airport/Crystal City official IHG page",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/arlington/wasdc/hoteldetail"
+    },
+    {
+     "label": "Holiday Inn National Airport/Crystal City IHG amenities page",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/arlington/wasdc/hoteldetail/amenities"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Crowne Plaza Crystal City-Washington, D.C.",
+   "area": "Crystal Drive, Crystal City, Arlington; IHG lists DCA about 1.2 miles away",
+   "address": "1480 Crystal Drive, Arlington, VA 22202",
+   "phone": null,
+   "website": "https://www.ihg.com/crowneplaza/hotels/us/en/arlington/wasna/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/crowneplaza/hotels/us/en/arlington/wasna/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary DCA airport shuttle, daily 4:30 a.m. to 11:00 p.m., departing the hotel every 30 minutes on an automatic schedule; pickup at Terminal 1 at the Hotel Shuttle shelter and at Terminal 2 on Level 1 at Hotel Shuttle signs.",
+   "offers": [
+    "Covered on-site garage parking (185 spaces, max height 6' 6\")",
+    "In/out privileges",
+    "Complimentary DCA airport shuttle"
+   ],
+   "offersNotes": "As listed on 2026-12-18 on the official IHG amenities page: overnight guest parking in the on-site covered garage is $48/night. The amenities page says parking is available for hotel customers, guests, and visitors, while the hotel detail FAQ says “Parking for registered guests only,” so confirm with the hotel before relying on it for parking without a stay. The page does not describe a stay-and-park package.",
+   "visitNotes": "Garage height limit 6' 6 in. No local-area shuttle.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Crowne Plaza Crystal City official IHG page",
+     "url": "https://www.ihg.com/crowneplaza/hotels/us/en/arlington/wasna/hoteldetail"
+    },
+    {
+     "label": "Crowne Plaza Crystal City IHG amenities page",
+     "url": "https://www.ihg.com/crowneplaza/hotels/us/en/arlington/wasna/hoteldetail/amenities"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hyatt Regency Crystal City at Reagan National Airport",
+   "area": "Richmond Highway, Crystal City, Arlington",
+   "address": "2799 Richmond Highway, Arlington, VA 22202",
+   "phone": "+1 703 418 1234",
+   "website": "https://www.hyatt.com/hyatt-regency/en-US/wasrc-hyatt-regency-crystal-city-at-reagan-national-airport/parking-and-transportation",
+   "bookingUrl": "https://www.hyatt.com/hyatt-regency/en-US/wasrc-hyatt-regency-crystal-city-at-reagan-national-airport/parking-and-transportation",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Free DCA shuttle; departs the hotel front drive every 20 minutes from 4:20 a.m. to 12:40 a.m., seven days a week. Terminal 1 pickup is outside the main doors (Hotel Shuttle Pickup signs); Terminal 2 pickup is outside Doors 4 and 7 on the baggage claim level. Track the shuttle at trackmyshuttle.com with hotel code 2799.",
+   "offers": [
+    "Valet-only covered underground garage parking with unlimited in/out privileges",
+    "Park at the hotel and fly from DCA (secure valet covered parking)",
+    "EV charging via valet for a flat fee",
+    "Free DCA airport shuttle"
+   ],
+   "offersNotes": "Hyatt’s official parking & transportation page says the hotel offers valet-only parking with unlimited in/out privileges and “the option to park at our hotel and fly from nearby Reagan National Airport with secure valet covered parking accommodations.” Valet parking rates were not captured, so none are listed. EV charging is available for a flat fee of $30, with valet connecting the vehicle.",
+   "visitNotes": "Underground garage clearance is 6’ 8\"; an additional fee may apply for oversized vehicles. Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2025-10-02), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Hyatt Regency Crystal City official parking & transportation page",
+     "url": "https://www.hyatt.com/hyatt-regency/en-US/wasrc-hyatt-regency-crystal-city-at-reagan-national-airport/parking-and-transportation"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-10-02)",
+     "url": "https://web.archive.org/web/20251002135952/https://www.hyatt.com/hyatt-regency/en-US/wasrc-hyatt-regency-crystal-city-at-reagan-national-airport/parking-and-transportation"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Crystal Gateway Marriott",
+   "area": "Richmond Highway, Crystal City, Arlington; Marriott lists DCA about 2.0 miles away",
+   "address": "1700 Richmond Highway, Arlington, VA 22202",
+   "phone": "+1 703-920-3230",
+   "website": "https://www.marriott.com/en-us/hotels/wasgw-crystal-gateway-marriott/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/wasgw-crystal-gateway-marriott/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary scheduled DCA airport shuttle; the official page says the shuttle runs 5am to midnight every 30 minutes, with the last hotel departure at 11:30pm.",
+   "offers": [
+    "On-site parking",
+    "Long-term parking",
+    "Valet parking",
+    "Complimentary DCA airport shuttle"
+   ],
+   "offersNotes": "The official Marriott page lists on-site parking, long-term parking, and valet. The Parking Spot’s DCA page identifies the Crystal Gateway Marriott as its partner location for prepaid DCA parking reservations. Rates on the archived copy are not repeated here because they could not be re-checked live on 2026-12-18.",
+   "visitNotes": "Garage vehicle height clearance is 6'. Marriott says EV charging is not available. Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2026-04-18), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Crystal Gateway Marriott official page",
+     "url": "https://www.marriott.com/en-us/hotels/wasgw-crystal-gateway-marriott/overview/"
+    },
+    {
+     "label": "The Parking Spot Washington Reagan (DCA) page naming Crystal Gateway Marriott as partner",
+     "url": "https://www.theparkingspot.com/locations/washington-dc"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-04-18)",
+     "url": "https://web.archive.org/web/20260418042522/https://www.marriott.com/en-us/hotels/wasgw-crystal-gateway-marriott/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "The Westin Crystal City Reagan National Airport",
+   "area": "Richmond Highway, Crystal City, Arlington; Marriott lists DCA about 1.0 mile away",
+   "address": "1800 Richmond Highway, Arlington, VA 22202",
+   "phone": "+1 703-486-1111",
+   "website": "https://www.marriott.com/en-us/hotels/waswi-the-westin-crystal-city-reagan-national-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/waswi-the-westin-crystal-city-reagan-national-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary DCA airport shuttle, per the official page; shuttle hours are not published on the overview page.",
+   "offers": [
+    "On-site self parking",
+    "Long-term parking",
+    "Complimentary DCA airport shuttle"
+   ],
+   "offersNotes": "As listed on the official Marriott page (archived copy dated 2026-08-15; live page not retrievable on 2026-12-18): on-site self parking $24.00 per hour and $48.00 per day. The page lists long-term parking but does not describe a stay-and-park package.",
+   "visitNotes": "Marriott says EV charging is not available. Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2026-08-15), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "The Westin Crystal City Reagan National Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/waswi-the-westin-crystal-city-reagan-national-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-08-15)",
+     "url": "https://web.archive.org/web/20260815231632/https://www.marriott.com/en-us/hotels/waswi-the-westin-crystal-city-reagan-national-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Courtyard by Marriott Arlington Crystal City/Reagan National Airport",
+   "area": "Richmond Highway, Arlington; Marriott lists DCA about 0.5 miles away",
+   "address": "2899 Richmond Highway, Arlington, VA 22202",
+   "phone": "+1 703-549-3434",
+   "website": "https://www.marriott.com/en-us/hotels/wasct-courtyard-arlington-crystal-city-reagan-national-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/wasct-courtyard-arlington-crystal-city-reagan-national-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary shuttle to and from DCA, daily from 5 a.m. to 12 a.m. every 30 minutes, per the official page; contact the front desk at 703-549-3434 with questions.",
+   "offers": [
+    "On-site parking (garage max clearance 6'6 in)",
+    "Long-term parking",
+    "Complimentary DCA airport shuttle"
+   ],
+   "offersNotes": "The official Marriott page lists on-site daily parking and long-term parking, with garage max clearance 6'6 in. It does not describe a stay-and-park package.",
+   "visitNotes": "Marriott says EV charging is not available. Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2026-02-11), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Courtyard Arlington Crystal City/Reagan National Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/wasct-courtyard-arlington-crystal-city-reagan-national-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-02-11)",
+     "url": "https://web.archive.org/web/20260211155957/https://www.marriott.com/en-us/hotels/wasct-courtyard-arlington-crystal-city-reagan-national-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Arlington National Landing at Washington Reagan National Airport",
+   "area": "Richmond Highway, National Landing, Arlington",
+   "address": "2399 Richmond Highway, Arlington, VA 22202",
+   "phone": "+1 703-418-6800",
+   "website": "https://www.hilton.com/en/hotels/dcanahf-hilton-arlington-national-landing/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/dcanahf-hilton-arlington-national-landing/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary DCA airport shuttle. Terminal 1 curbside pickup is under the “Off Airport Shuttle” sign; Terminal 2 pickup is on the baggage claim level (1st floor), outside doors 4 and 7. A shuttle tracker link is provided. Shuttle hours were not captured.",
+   "offers": [
+    "Covered, secured self-parking with in/out privileges",
+    "On-site EV charging (Blink, extra fee)",
+    "Complimentary DCA airport shuttle"
+   ],
+   "offersNotes": "Hilton’s official hotel info page lists covered, secured self-parking with in/out privileges and on-site EV charging; valet is not available. It does not describe a stay-and-park package. Parking rates are not repeated here.",
+   "visitNotes": "Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2026-03-08), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Hilton Arlington National Landing official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/dcanahf-hilton-arlington-national-landing/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-03-08)",
+     "url": "https://web.archive.org/web/20260308204757/https://www.hilton.com/en/hotels/dcanahf-hilton-arlington-national-landing/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Washington DC – Crystal City",
+   "area": "Army Navy Drive, Crystal City, Arlington",
+   "address": "300 Army Navy Drive, Arlington, VA 22202",
+   "phone": "+1 703-416-4100",
+   "website": "https://www.hilton.com/en/hotels/dcaaedt-doubletree-washington-dc-crystal-city/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/dcaaedt-doubletree-washington-dc-crystal-city/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary on-demand shuttle to and from DCA, listed as “Shuttle 5am - 12am,” with a shuttle reservation system. Terminal 1 curbside pickup is under the “Off Airport Shuttle” sign; Terminal 2 pickup is on the baggage claim level (1st floor), outside doors 4 and 7.",
+   "offers": [
+    "Covered, secured self-parking with in/out privileges (max clearance 6'3 in)",
+    "Complimentary on-demand DCA airport shuttle"
+   ],
+   "offersNotes": "Hilton’s official hotel info page lists covered, secured self-parking with in/out privileges and max clearance 6'3 in; valet is not available. It does not describe a stay-and-park package. Parking rates are not repeated here.",
+   "visitNotes": "Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2026-02-08), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "DoubleTree Washington DC – Crystal City official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/dcaaedt-doubletree-washington-dc-crystal-city/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-02-08)",
+     "url": "https://web.archive.org/web/20260208024811/https://www.hilton.com/en/hotels/dcaaedt-doubletree-washington-dc-crystal-city/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Crystal City National Airport",
+   "area": "S Eads St, Crystal City, Arlington",
+   "address": "1393 S Eads St, Arlington, VA 22202",
+   "phone": "+1 703-979-9799",
+   "website": "https://www.hilton.com/en/hotels/wascres-embassy-suites-crystal-city-national-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/wascres-embassy-suites-crystal-city-national-airport/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Free shuttle to and from Reagan National Airport, departing the hotel every 20 minutes from 6:00 am to 12:00 am. Terminal 1 curbside pickup is under the “Off Airport Shuttle” sign; Terminal 2 pickup is on the baggage claim level (1st floor) outside doors 4 and 7.",
+   "offers": [
+    "Covered, secured garage self-parking with in/out privileges",
+    "Outside parking for oversized vehicles",
+    "Free DCA airport shuttle"
+   ],
+   "offersNotes": "Hilton’s official hotel info page lists covered, secured garage self-parking; valet is not available. It does not describe a stay-and-park package. Parking rates are not repeated here.",
+   "visitNotes": "Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2025-10-11), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Embassy Suites Crystal City National Airport official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/wascres-embassy-suites-crystal-city-national-airport/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-10-11)",
+     "url": "https://web.archive.org/web/20251011081145/https://www.hilton.com/en/hotels/wascres-embassy-suites-crystal-city-national-airport/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Renaissance Arlington Capital View Hotel",
+   "area": "South Potomac Ave, Arlington; Marriott lists DCA about 0.9 miles away",
+   "address": "2800 South Potomac Ave, Arlington, VA 22202",
+   "phone": "+1 703-413-1300",
+   "website": "https://www.marriott.com/en-us/hotels/waspy-renaissance-arlington-capital-view-hotel/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/waspy-renaissance-arlington-capital-view-hotel/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary DCA airport shuttle, daily 5:05 AM – 11:05 PM, per the official page.",
+   "offers": [
+    "On-site parking",
+    "Valet parking",
+    "Electric car charging station",
+    "Complimentary DCA airport shuttle"
+   ],
+   "offersNotes": "The official Marriott page lists on-site parking, valet, and an electric car charging station. It does not list long-term parking or a stay-and-park package.",
+   "visitNotes": "Marriott, Hilton, and Hyatt sites did not allow automated retrieval on 2026-12-18, so the official page was read from its latest Internet Archive copy (2026-05-20), so confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-18",
+   "sources": [
+    {
+     "label": "Renaissance Arlington Capital View Hotel official page",
+     "url": "https://www.marriott.com/en-us/hotels/waspy-renaissance-arlington-capital-view-hotel/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-05-20)",
+     "url": "https://web.archive.org/web/20260520112058/https://www.marriott.com/en-us/hotels/waspy-renaissance-arlington-capital-view-hotel/overview/"
+    }
+   ]
+  }
+ ]
+}
