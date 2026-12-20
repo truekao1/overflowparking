@@ -1,0 +1,596 @@
+{
+ "slug": "nc-rdu",
+ "city": "Raleigh-Durham",
+ "citySlug": "rdu",
+ "state": "NC",
+ "stateName": "North Carolina",
+ "airportCode": "RDU",
+ "airportName": "Raleigh-Durham International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-19",
+ "intro": "This page covers Raleigh-Durham International Airport’s four official ParkRDU facilities, with drive-up rates copied on December 19, 2026 from RDU’s official Parking Information page: ParkRDU Premier (covered ground level, walk to both terminals, $34.50 per day), ParkRDU Central (garage between Terminal 1 and Terminal 2, $23 per day), ParkRDU Express (24/7 shuttle, $18.50 per day), and ParkRDU Economy (24/7 shuttle, $14.50 per day). The separate Premier and Central lot pages show slightly different figures, so confirm current rates with RDU. Below are 9 off-airport options: Fast Park & Relax, a covered off-airport lot with a free shuttle that is open and staffed 24/7, and eight nearby hotels in Morrisville, Raleigh, and Durham whose official pages list an RDU airport shuttle, including four that mention park-and-fly or long-term parking packages. Hilton, Marriott, Choice, and IHG pages did not allow automated retrieval on December 19, 2026, so their details come from Internet Archive copies of the official pages and should be confirmed with each hotel. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://www.rdu.com/parking",
+ "officialLots": [
+  {
+   "name": "ParkRDU Premier",
+   "category": "official",
+   "area": "Covered, ground-level spaces in the main parking garage between Terminal 1 and Terminal 2",
+   "address": "",
+   "access": "Walk: Premier is on the ground floor of the garage between Terminal 1 and Terminal 2, steps from both terminals, with direct access to both.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "RDU’s official parking pages do not publish daily operating hours for this facility (checked 2026-12-19). "
+   },
+   "driveUpDailyMax": "$34.50 per day (over 3 hours or each additional day), drive-up",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Up to 3 hours on day of entry: $8.65 per hour or partial hour.",
+   "rateNotes": "Drive-up rates as listed on 2026-12-19 on RDU’s Parking Information page. RDU says you can book parking online at least 24 hours in advance to guarantee a space; no dated prebook rate was copied. Note: the separate ParkRDU Premier page shows different figures ($8.50 per hour for up to four hours, $34 daily maximum), so confirm the current rate with RDU. RDU parking is cashless (major credit cards, Apple Pay, Google Pay).",
+   "heightRestriction": "Premier accepts small cars and light vehicles up to 8.5 feet in height and up to 20 feet in length (Parking FAQ).",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.rdu.com/parking/premier",
+   "visitNotes": "Follow roadway signs to Terminal Parking; at the entry plaza, signs indicate the Premier and Central lanes. Handicapped spaces are provided in Premier.",
+   "sources": [
+    {
+     "label": "Official RDU Parking Information page",
+     "url": "https://www.rdu.com/parking"
+    },
+    {
+     "label": "Official ParkRDU Premier page",
+     "url": "https://www.rdu.com/parking/premier"
+    },
+    {
+     "label": "Official RDU Parking FAQ",
+     "url": "https://www.rdu.com/parking/parking-faq"
+    }
+   ],
+   "rateAsOf": "2026-12-19",
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "ParkRDU Central",
+   "category": "official",
+   "area": "Main parking garage between Terminal 1 and Terminal 2; covered and outdoor spaces",
+   "address": "",
+   "access": "Walk: centrally located between Terminal 1 and Terminal 2, with a short walk to both terminals. Nearly 10,000 covered and outdoor spaces.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "RDU’s official parking pages do not publish daily operating hours for this facility (checked 2026-12-19). The Parking FAQ says Central may also be used for meeting or accompanying passengers inside the terminals or other short visits."
+   },
+   "driveUpDailyMax": "$23 per day (over 3 hours or each additional day), drive-up",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Up to 3 hours on day of entry: $5.75 per hour or partial hour.",
+   "rateNotes": "Drive-up rates as listed on 2026-12-19 on RDU’s Parking Information page. RDU says you can book parking online at least 24 hours in advance to guarantee a space; no dated prebook rate was copied. Note: the separate ParkRDU Central page shows different figures ($5.70 per hour for up to four hours, $22.75 daily maximum), so confirm the current rate with RDU. The FAQ says that if you have not booked online and Central is full, follow roadway signage to one of the available ParkRDU car parks.",
+   "heightRestriction": "Central accepts small cars and light vehicles up to 7.5 feet in height and up to 20 feet in length (Parking FAQ).",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.rdu.com/parking/central",
+   "visitNotes": "Handicapped spaces are on all floors of the Central garage near the elevators. Travel time from Central or Premier to ParkRDU Economy 3 or ParkRDU Express is approximately 5 minutes, per the FAQ.",
+   "sources": [
+    {
+     "label": "Official RDU Parking Information page",
+     "url": "https://www.rdu.com/parking"
+    },
+    {
+     "label": "Official ParkRDU Central page",
+     "url": "https://www.rdu.com/parking/central"
+    },
+    {
+     "label": "Official RDU Parking FAQ",
+     "url": "https://www.rdu.com/parking/parking-faq"
+    }
+   ],
+   "rateAsOf": "2026-12-19",
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "ParkRDU Express",
+   "category": "official",
+   "area": "Remote trunk-to-terminal lot; access from 1725 E. International Drive near the FAA tower",
+   "address": "",
+   "access": "Free shuttle to both terminals, 24 hours a day, seven days a week, approximately every five to 10 minutes; luggage assistance and complimentary bottled water. Shuttles pick up and drop off curbside at Terminal 1 (commercial curb outside Door 3) and on the upper departures level of Terminal 2 (outside Door 5).",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "RDU’s official parking pages do not publish daily operating hours for this facility (checked 2026-12-19). The Express shuttle operates 24 hours a day, seven days a week."
+   },
+   "driveUpDailyMax": "$18.50 per day (over 3 hours or each additional day), drive-up",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Up to 3 hours on day of entry: $4.65 per hour or partial hour.",
+   "rateNotes": "Drive-up rates as listed on 2026-12-19 on RDU’s Parking Information page; the ParkRDU Express page shows the same daily maximum. No dated prebook rate was copied.",
+   "heightRestriction": "Not published",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.rdu.com/parking/express",
+   "visitNotes": "The FAQ describes Express as a trunk-to-terminal option within a five-minute shuttle ride of the terminal buildings. Handicapped spaces are next to the bus shelters.",
+   "sources": [
+    {
+     "label": "Official RDU Parking Information page",
+     "url": "https://www.rdu.com/parking"
+    },
+    {
+     "label": "Official ParkRDU Express page",
+     "url": "https://www.rdu.com/parking/express"
+    },
+    {
+     "label": "Official RDU Parking FAQ",
+     "url": "https://www.rdu.com/parking/parking-faq"
+    }
+   ],
+   "rateAsOf": "2026-12-19",
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "ParkRDU Economy",
+   "category": "official",
+   "area": "Remote economy lots; easy access from Interstate 40 and Interstate 540",
+   "address": "",
+   "access": "Free 24/7 shuttle service, plus restrooms and vending machines. The FAQ says the ParkRDU Economy 3 shuttle runs approximately every 20 minutes and takes about seven minutes to Terminal 1 and 10 minutes to Terminal 2.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "RDU’s official parking pages do not publish daily operating hours for this facility (checked 2026-12-19). The FAQ says the Economy 3 shuttle operates 24 hours a day, seven days a week."
+   },
+   "driveUpDailyMax": "$14.50 each additional day or portion",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Up to 3 hours on day of entry only: $3.65 per hour or partial hour; then $14.50 per day for each subsequent day (charged for any portion of a day).",
+   "rateNotes": "Drive-up rates as listed on 2026-12-19 on RDU’s Parking Information page. The ParkRDU Economy page lists $3.65 per hour for up to four hours and a $14.50 daily maximum. Reserved spaces are available for larger vehicles for an additional cost. No dated prebook rate was copied.",
+   "heightRestriction": "Economy is the only airport lot able to accommodate oversized vehicles (RVs, campers, motor homes, trucks with trailers), for an additional cost (Parking FAQ).",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.rdu.com/parking/economy",
+   "visitNotes": "Described by RDU as its lowest-cost on-airport parking.",
+   "sources": [
+    {
+     "label": "Official RDU Parking Information page",
+     "url": "https://www.rdu.com/parking"
+    },
+    {
+     "label": "Official ParkRDU Economy page",
+     "url": "https://www.rdu.com/parking/economy"
+    },
+    {
+     "label": "Official RDU Parking FAQ",
+     "url": "https://www.rdu.com/parking/parking-faq"
+    }
+   ],
+   "rateAsOf": "2026-12-19",
+   "lastChecked": "2026-12-19"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "Fast Park & Relax (RDU)",
+   "area": "8820 Fast Park Drive, Raleigh; the operator says about 5 minutes to the airport (average shuttle ride time)",
+   "address": "8820 Fast Park Drive, Raleigh, NC 27617",
+   "phone": "919-791-0910",
+   "website": "https://www.thefastpark.com/airport-parking/raleigh-durham-rdu",
+   "bookingUrl": "https://www.thefastpark.com/airport-parking/raleigh-durham-rdu",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s RDU page says the facility is “Open & Staffed 24/7”."
+   },
+   "shuttle": "Free shuttle service. On arrival a Guest Ambassador directs you to a space and the driver pulls up to your car to help with luggage; the same door-to-door service applies on return. The page gives an average shuttle ride of about 5 minutes to the airport.",
+   "offers": [
+    "100% covered parking",
+    "Free shuttle service",
+    "Open and staffed 24/7",
+    "Complimentary luggage assistance",
+    "Emergency car care (flat tires, battery jumps)",
+    "Outdoor-rated GFIs for EV charging"
+   ],
+   "offersNotes": "The operator’s RDU page lists 100% covered parking, free shuttle service, open and staffed 24/7, complimentary luggage assistance, emergency car care, and outdoor-rated GFIs for EV charging. Credit/debit card only. The page showed a daily parking rate excluding airport fees, which changes with demand, so no rate is copied here.",
+   "visitNotes": "The page notes a reservation is the only way to guarantee a space when the lot fills up.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Fast Park & Relax RDU location page",
+     "url": "https://www.thefastpark.com/airport-parking/raleigh-durham-rdu"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Raleigh-Durham Airport",
+   "area": "Airport Blvd, Morrisville; IHG says off I-40 about one mile from the RDU entrance",
+   "address": "930 Airport Blvd., Morrisville, NC 27560",
+   "phone": "+1-919-465-1910",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/morrisville/rdums/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/morrisville/rdums/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table. Shuttle hours are listed separately."
+   },
+   "shuttle": "Complimentary RDU airport shuttle with extended hours from 4 a.m. to 1 a.m. daily; on-demand service and peak-time reservations. Call after baggage claim for pickup.",
+   "offers": [
+    "On-site parking",
+    "Long-term parking with Park Stay & Go Package",
+    "Complimentary RDU airport shuttle (4 a.m.–1 a.m.)",
+    "EV charging stations"
+   ],
+   "offersNotes": "As listed on 2026-12-19 (from the archived official page): self-parking $10 per day, free for guests staying 4 or more nights; for guests flying out of RDU, long-term parking is offered with the Park Stay & Go Package or by paying $10 per night, and the front desk should be notified at check-in. In and out privileges; parking for registered guests only.",
+   "visitNotes": "Check-in 3:00 PM, check-out 12:00 PM. IHG’s site did not allow automated retrieval on 2026-12-19, so the official page was read from its Internet Archive copy (2026-12-04); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Holiday Inn Raleigh-Durham Airport official IHG page",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/morrisville/rdums/hoteldetail"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-12-04)",
+     "url": "http://web.archive.org/web/20261204011739/https://www.ihg.com/holidayinn/hotels/us/en/morrisville/rdums/hoteldetail"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn Raleigh/Durham-Airport",
+   "area": "Airport Blvd, Morrisville",
+   "address": "1010 Airport Blvd., Morrisville, NC 27560",
+   "phone": "+1 919-462-1620",
+   "website": "https://www.hilton.com/en/hotels/rdumvhx-hampton-raleigh-durham-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/rdumvhx-hampton-raleigh-durham-airport/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary RDU airport shuttle, 4am–1am. No child seats.",
+   "offers": [
+    "Complimentary self-parking with in/out privileges",
+    "Complimentary RDU airport shuttle (4am–1am)",
+    "On-site EV charging"
+   ],
+   "offersNotes": "Hilton’s official hotel info page lists self-parking as complimentary, in/out privileges available, valet not available, covered not available, and on-site EV charging. It does not describe a stay-and-park package.",
+   "visitNotes": "Hilton’s site did not allow automated retrieval on 2026-12-19, so the official hotel info page was read from its latest Internet Archive copy (2026-01-16); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Hampton Inn Raleigh/Durham-Airport official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/rdumvhx-hampton-raleigh-durham-airport/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-01-16)",
+     "url": "http://web.archive.org/web/20260116010542/https://www.hilton.com/en/hotels/rdumvhx-hampton-raleigh-durham-airport/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Days Inn by Wyndham Raleigh-Airport-Research Triangle Park",
+   "area": "Airport Boulevard, Morrisville; located off I-40",
+   "address": "1000 Airport Boulevard, Morrisville, NC 27560",
+   "phone": "+1-919-234-5211",
+   "website": "https://www.wyndhamhotels.com/days-inn/morrisville-north-carolina/days-inn-raleigh-airport-research-triangle-park/overview",
+   "bookingUrl": "https://www.wyndhamhotels.com/days-inn/morrisville-north-carolina/days-inn-raleigh-airport-research-triangle-park/overview",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking and shuttle hours are not published."
+   },
+   "shuttle": "Free shuttle service to and from Raleigh-Durham International Airport, per the hotel’s Wyndham page. Shuttle hours are not published.",
+   "offers": [
+    "Free airport shuttle to RDU",
+    "Park Before You Fly packages",
+    "Onsite parking"
+   ],
+   "offersNotes": "The official Wyndham page says to ask the staff about Park Before You Fly packages and to take advantage of the free airport shuttle to RDU. Parking fees for the package are not published on the page.",
+   "visitNotes": "The page lists a 24-hour front desk among amenities.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Days Inn by Wyndham Raleigh-Airport-Research Triangle Park official page",
+     "url": "https://www.wyndhamhotels.com/days-inn/morrisville-north-carolina/days-inn-raleigh-airport-research-triangle-park/overview"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Microtel Inn & Suites by Wyndham Raleigh Durham Airport",
+   "area": "Factory Shops Road, Morrisville; the hotel says less than a mile from RDU",
+   "address": "104 Factory Shops Road, Morrisville, NC 27560",
+   "phone": "+1-919-651-3793",
+   "website": "https://www.wyndhamhotels.com/microtel/morrisville-north-carolina/microtel-inn-raleigh-durham-airport/overview",
+   "bookingUrl": "https://www.wyndhamhotels.com/microtel/morrisville-north-carolina/microtel-inn-raleigh-durham-airport/overview",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking and shuttle hours are not published."
+   },
+   "shuttle": "Airport shuttle to and from RDU for guests, per the hotel’s Wyndham page. Shuttle hours are not published.",
+   "offers": [
+    "Airport shuttle to and from RDU",
+    "On-site parking",
+    "Park and Fly packages (extra fees)"
+   ],
+   "offersNotes": "The official Wyndham page says the hotel offers guests an airport shuttle to and from RDU, on-site parking, and Park and Fly packages for extra fees. The fee amounts are not published on the page.",
+   "visitNotes": "The page says front desk staff is on hand around the clock.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Microtel Inn & Suites by Wyndham Raleigh Durham Airport official page",
+     "url": "https://www.wyndhamhotels.com/microtel/morrisville-north-carolina/microtel-inn-raleigh-durham-airport/overview"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Cambria Hotel Raleigh-Durham Airport",
+   "area": "Airgate Drive, Morrisville; Choice says less than a mile from RDU",
+   "address": "300 Airgate Drive, Morrisville, NC 27560",
+   "phone": "(919) 361-3311",
+   "website": "https://www.choicehotels.com/north-carolina/morrisville/cambria-hotels/nc570",
+   "bookingUrl": "https://www.choicehotels.com/north-carolina/morrisville/cambria-hotels/nc570",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Free airport transportation daily from 4:15 a.m. until 12 a.m.",
+   "offers": [
+    "Free airport shuttle (4:15 a.m.–12 a.m. daily)",
+    "Park and Fly available at additional charge",
+    "Truck parking"
+   ],
+   "offersNotes": "The official Choice page lists free airport transportation and says “Park and Fly available at additional charge.” The charge amount is not published on the page.",
+   "visitNotes": "Check-in 3:00 PM, check-out 11:00 AM. The page notes the pool and bar are temporarily closed. Choice’s site did not allow automated retrieval on 2026-12-19, so the official page was read from its Internet Archive copy (2026-06-06); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Cambria Hotel Raleigh-Durham Airport official Choice page",
+     "url": "https://www.choicehotels.com/north-carolina/morrisville/cambria-hotels/nc570"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-06-06)",
+     "url": "http://web.archive.org/web/20260606193419/https://www.choicehotels.com/north-carolina/morrisville/cambria-hotels/nc570"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Raleigh Durham Airport Brier Creek",
+   "area": "Arco Corporate Drive, Brier Creek, Raleigh",
+   "address": "8001 Arco Corporate Drive, Raleigh, NC 27617",
+   "phone": "+1 919-572-2200",
+   "website": "https://www.hilton.com/en/hotels/rduaces-embassy-suites-raleigh-durham-airport-brier-creek/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/rduaces-embassy-suites-raleigh-durham-airport-brier-creek/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary RDU airport shuttle (hotel shuttle). Shuttle hours are not listed.",
+   "offers": [
+    "Complimentary self-parking",
+    "Covered parking available",
+    "Complimentary RDU airport shuttle"
+   ],
+   "offersNotes": "Hilton’s official hotel info page lists self-parking as complimentary, covered parking available, valet not available, and EV charging nearby (0.60 miles). It does not describe a stay-and-park package.",
+   "visitNotes": "Hilton’s site did not allow automated retrieval on 2026-12-19, so the official hotel info page was read from its latest Internet Archive copy (2025-08-14); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Embassy Suites Raleigh Durham Airport Brier Creek official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/rduaces-embassy-suites-raleigh-durham-airport-brier-creek/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-08-14)",
+     "url": "http://web.archive.org/web/20250814122248/https://www.hilton.com/en/hotels/rduaces-embassy-suites-raleigh-durham-airport-brier-creek/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Hotel Raleigh-Durham Airport at Research Triangle Park",
+   "area": "Page Creek Lane, Durham",
+   "address": "4810 Page Creek Lane, Durham, NC 27703",
+   "phone": "+1 919-941-6000",
+   "website": "https://www.hilton.com/en/hotels/rdudadt-doubletree-raleigh-durham-airport-at-research-triangle-park/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/rdudadt-doubletree-raleigh-durham-airport-at-research-triangle-park/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary RDU airport shuttle, 4:30am–12:30am; call hotel.",
+   "offers": [
+    "Complimentary self-parking",
+    "Complimentary RDU airport shuttle (4:30am–12:30am)"
+   ],
+   "offersNotes": "Hilton’s official hotel info page lists self-parking as complimentary; valet, covered, and EV charging not available. It does not describe a stay-and-park package.",
+   "visitNotes": "Hilton’s site did not allow automated retrieval on 2026-12-19, so the official hotel info page was read from its latest Internet Archive copy (2025-08-14); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "DoubleTree Raleigh-Durham Airport at Research Triangle Park official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/rdudadt-doubletree-raleigh-durham-airport-at-research-triangle-park/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-08-14)",
+     "url": "http://web.archive.org/web/20250814111645/https://www.hilton.com/en/hotels/rdudadt-doubletree-raleigh-durham-airport-at-research-triangle-park/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Sheraton Imperial Hotel Raleigh-Durham Airport at Research Triangle Park",
+   "area": "Emperor Blvd, I-40 at Exit 282 (Page Road), Durham; Marriott lists RDU about 4.0 miles away",
+   "address": "4700 Emperor Blvd, Durham, NC 27703",
+   "phone": "+1 919-941-5050",
+   "website": "https://www.marriott.com/en-us/hotels/rduis-sheraton-imperial-hotel-raleigh-durham-airport-at-research-triangle-park/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/rduis-sheraton-imperial-hotel-raleigh-durham-airport-at-research-triangle-park/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Complimentary scheduled airport shuttle to RDU.",
+   "offers": [
+    "On-site parking",
+    "Long-term parking",
+    "Valet parking",
+    "Complimentary scheduled RDU airport shuttle"
+   ],
+   "offersNotes": "As listed on 2026-12-19 (from the archived official page): on-site parking $10.00 per day, valet $12.00 per day, and long-term parking $15.00 per day. The page does not say whether long-term parking requires a hotel stay.",
+   "visitNotes": "Marriott’s site did not allow automated retrieval on 2026-12-19, so the official page was read from its Internet Archive copy (2026-07-11); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-19",
+   "sources": [
+    {
+     "label": "Sheraton Imperial Hotel official Marriott page",
+     "url": "https://www.marriott.com/en-us/hotels/rduis-sheraton-imperial-hotel-raleigh-durham-airport-at-research-triangle-park/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-07-11)",
+     "url": "http://web.archive.org/web/20260711090739/https://www.marriott.com/en-us/hotels/rduis-sheraton-imperial-hotel-raleigh-durham-airport-at-research-triangle-park/overview/"
+    }
+   ]
+  }
+ ]
+}
