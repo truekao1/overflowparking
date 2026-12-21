@@ -1,0 +1,584 @@
+{
+ "slug": "tx-dal",
+ "city": "Dallas",
+ "citySlug": "dal",
+ "state": "TX",
+ "stateName": "Texas",
+ "airportCode": "DAL",
+ "airportName": "Dallas Love Field",
+ "focus": "",
+ "lastUpdated": "2026-12-20",
+ "intro": "This page covers Dallas Love Field’s official parking: Garages A, B and C next to the terminal, plus Contactless Valet, with daily rates copied on December 20, 2026 from the airport’s official Garages & Valet page ($24 per day in Garage A; $18–$21 in Garage B; $20–$30 in Garage C; $35 per day for valet). Hourly increments come from the airport’s linked Hourly Parking Rates PDF, read from an archived copy. Below are 9 off-airport options: The Parking Spot’s two Dallas Love Field lots, which offer complimentary shuttle service, and seven nearby hotels whose official pages list an airport shuttle, including DoubleTree, Aloft, Element, Embassy Suites, Spark by Hilton, Wingate and La Quinta. Hilton and Marriott pages did not allow automated retrieval on December 20, 2026, so their details come from Internet Archive copies of the official pages and should be confirmed with each hotel. None of the hotel pages checked describes a stay-and-park package. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet",
+ "officialLots": [
+  {
+   "name": "Garage A",
+   "category": "official",
+   "area": "Adjacent to the Love Field terminal; 5-minute walk to the ticketing hall",
+   "address": "8008 Herb Kelleher Way, Dallas, TX (airport address)",
+   "access": "Walk: about a 5-minute walk to the ticketing hall. The Skybridge connecting Garages A and B to the terminal is on level three of the garages.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Garages & Valet page does not publish daily operating hours for this facility (checked 2026-12-20)."
+   },
+   "driveUpDailyMax": "$24 per day, all levels",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–30 minutes free; 30 minutes–1 hour $5; 1–2 hours $8; 2–3 hours $12; 3–5 hours $15; 5–24 hours $24.",
+   "rateNotes": "Daily rate as listed on 2026-12-20 on the official Garages & Valet page. Hourly increments are from the airport’s official Hourly Parking Rates PDF linked on that page, read from its Internet Archive copy of 2025-11-25; confirm current hourly rates with the airport. The airport says no advance reservation is required.",
+   "heightRestriction": "Garage A: 8’2” ground level; 6’10” upper levels.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet",
+   "visitNotes": "Garages A, B and C are adjacent to the Love Field terminal. Proceed north on Herb Kelleher Way; entrances to Garages A and B are on the lower level of the roadway to the left, and Garage C is reached by angling right at the Aviation Place stoplight and proceeding north. All spaces are first-come, first-served. Customers may pay with NTTA TollTag, cash, or credit on exit or at a Skidata kiosk near the garage entrances. Parking is limited to 60 days.",
+   "sources": [
+    {
+     "label": "Official Dallas Love Field Garages & Valet page",
+     "url": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet"
+    },
+    {
+     "label": "Official Dallas Love Field Hourly Parking Rates PDF (linked from the Garages & Valet page; read from Internet Archive copy of 2025-11-25)",
+     "url": "http://web.archive.org/web/20251125123120/https://www.dallas-lovefield.com/home/showpublisheddocument/3132/638847965226370000"
+    }
+   ],
+   "rateAsOf": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Garage B",
+   "category": "official",
+   "area": "Adjacent to the Love Field terminal; 8-minute walk to the terminal",
+   "address": "8008 Herb Kelleher Way, Dallas, TX (airport address)",
+   "access": "Walk: about an 8-minute walk to the terminal. The Skybridge connecting Garages A and B to the terminal is on level three of the garages.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Garages & Valet page does not publish daily operating hours for this facility (checked 2026-12-20)."
+   },
+   "driveUpDailyMax": "$21 per day, covered levels; $18 per day, roof (uncovered)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–30 minutes free; 30 minutes–1 hour $5; 1–2 hours $8; 2–3 hours $12; 3–5 hours $15; 5–24 hours $21; 5–24 hours on the roof $18.",
+   "rateNotes": "Daily rates as listed on 2026-12-20 on the official Garages & Valet page. Hourly increments are from the airport’s official Hourly Parking Rates PDF linked on that page, read from its Internet Archive copy of 2025-11-25; confirm current hourly rates with the airport. The airport says no advance reservation is required.",
+   "heightRestriction": "Garage B: 8’2” ground level; 6’10” upper levels.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet",
+   "visitNotes": "Garages A, B and C are adjacent to the Love Field terminal. Proceed north on Herb Kelleher Way; entrances to Garages A and B are on the lower level of the roadway to the left, and Garage C is reached by angling right at the Aviation Place stoplight and proceeding north. All spaces are first-come, first-served. Customers may pay with NTTA TollTag, cash, or credit on exit or at a Skidata kiosk near the garage entrances. Parking is limited to 60 days.",
+   "sources": [
+    {
+     "label": "Official Dallas Love Field Garages & Valet page",
+     "url": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet"
+    },
+    {
+     "label": "Official Dallas Love Field Hourly Parking Rates PDF (linked from the Garages & Valet page; read from Internet Archive copy of 2025-11-25)",
+     "url": "http://web.archive.org/web/20251125123120/https://www.dallas-lovefield.com/home/showpublisheddocument/3132/638847965226370000"
+    }
+   ],
+   "rateAsOf": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Garage C",
+   "category": "official",
+   "area": "Adjacent to the Love Field terminal; 4-minute walk to the ticketing hall",
+   "address": "8008 Herb Kelleher Way, Dallas, TX (airport address)",
+   "access": "Walk: about a 4-minute walk to the ticketing hall. The Garage C Skybridge bypasses the ticketing wing for passengers who do not need a printed boarding pass or to check luggage.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Garages & Valet page does not publish daily operating hours for this facility (checked 2026-12-20)."
+   },
+   "driveUpDailyMax": "$21 per day, covered levels; $20 per day, roof (uncovered); $21 per day, second-level Dallas Mavericks; $30 per day, third-level Premium",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–60 minutes free (except Level 3); 1–2 hours $8; 2–3 hours $12; 3–5 hours $15; 5–24 hours $21; 5–24 hours on the roof $20; 5–24 hours Premium $30.",
+   "rateNotes": "Daily rates as listed on 2026-12-20 on the official Garages & Valet page. Hourly increments are from the airport’s official Hourly Parking Rates PDF linked on that page, read from its Internet Archive copy of 2025-11-25; confirm current hourly rates with the airport. Garage C has a parking guidance system. The airport says no advance reservation is required.",
+   "heightRestriction": "Garage C: 8’2” entrance; 7’0” basement.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet",
+   "visitNotes": "Garages A, B and C are adjacent to the Love Field terminal. Proceed north on Herb Kelleher Way; entrances to Garages A and B are on the lower level of the roadway to the left, and Garage C is reached by angling right at the Aviation Place stoplight and proceeding north. All spaces are first-come, first-served. Customers may pay with NTTA TollTag, cash, or credit on exit or at a Skidata kiosk near the garage entrances. Parking is limited to 60 days.",
+   "sources": [
+    {
+     "label": "Official Dallas Love Field Garages & Valet page",
+     "url": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet"
+    },
+    {
+     "label": "Official Dallas Love Field Hourly Parking Rates PDF (linked from the Garages & Valet page; read from Internet Archive copy of 2025-11-25)",
+     "url": "http://web.archive.org/web/20251125123120/https://www.dallas-lovefield.com/home/showpublisheddocument/3132/638847965226370000"
+    }
+   ],
+   "rateAsOf": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Contactless Valet",
+   "category": "official",
+   "area": "South end of the ticketing wing; connected to the ticketing hall",
+   "address": "8008 Herb Kelleher Way, Dallas, TX (airport address)",
+   "access": "Walk: valet is located on the south end of the ticketing wing and is connected to the ticketing hall.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Garages & Valet page does not publish daily operating hours for this facility (checked 2026-12-20)."
+   },
+   "driveUpDailyMax": "$35 per day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0–1 hour $10; 1–2 hours $15; 2–3 hours $20; 3–5 hours $25; 5–24 hours $35.",
+   "rateNotes": "Daily rate as listed on 2026-12-20 on the official Garages & Valet page, which says no advance reservation is required and gives 469-484-7722 for valet questions. Hourly increments are from the airport’s official Hourly Parking Rates PDF, read from its Internet Archive copy of 2025-11-25. Valet offers vehicle services such as auto detailing for an added fee.",
+   "heightRestriction": "Not published.",
+   "reservationRequired": false,
+   "bookingUrl": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet",
+   "visitNotes": "Valet is located on the south end of the ticketing wing. Parking is limited to 60 days.",
+   "sources": [
+    {
+     "label": "Official Dallas Love Field Garages & Valet page",
+     "url": "https://www.dallas-lovefield.com/passenger-services/parking-and-transportation/garages-valet"
+    },
+    {
+     "label": "Official Dallas Love Field Hourly Parking Rates PDF (linked from the Garages & Valet page; read from Internet Archive copy of 2025-11-25)",
+     "url": "http://web.archive.org/web/20251125123120/https://www.dallas-lovefield.com/home/showpublisheddocument/3132/638847965226370000"
+    }
+   ],
+   "rateAsOf": "2026-12-20",
+   "lastChecked": "2026-12-20"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "The Parking Spot 1 (DAL)",
+   "area": "6900 Cedar Springs Road, Dallas; the operator says 1.0 mile to the airport, next to the Love Field cell phone lot",
+   "address": "6900 Cedar Springs Road, Dallas, TX 75235",
+   "phone": "214.350.2410",
+   "website": "https://www.theparkingspot.com/locations/dallas/dal",
+   "bookingUrl": "https://www.theparkingspot.com/locations/dallas/dal",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s DAL page does not publish lot hours."
+   },
+   "shuttle": "Shuttle picks you up at your vehicle, with luggage assistance. The operator describes complimentary door-to-door shuttle service to and from the airport; shuttle hours for DAL are not published on the DAL page.",
+   "offers": [
+    "Covered parking (9'6\" clearance)",
+    "Premium covered (first dropped off on return)",
+    "Complimentary shuttle"
+   ],
+   "offersNotes": "The DAL page lists covered and premium covered parking types for The Parking Spot 1 and says rates depend on dates in the reservation tool; no dated rate was copied. Directions: located off Dallas North Tollway N.",
+   "visitNotes": "The operator says it is next to the Love Field cell phone lot, with easy access off Herb Kelleher Way.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "The Parking Spot Dallas Love Field locations page",
+     "url": "https://www.theparkingspot.com/locations/dallas/dal"
+    },
+    {
+     "label": "The Parking Spot location info: addresses and phone numbers",
+     "url": "https://support.theparkingspot.com/hc/en-us/articles/34874163428759-Location-Info-Addresses-Phone-Numbers"
+    }
+   ]
+  },
+  {
+   "category": "offsite",
+   "name": "The Parking Spot 2 (DAL)",
+   "area": "3258 Hawes Avenue, Dallas; the operator says 1.6 miles to the airport, at the intersection of Hawes Avenue and Herb Kelleher Way",
+   "address": "3258 Hawes Avenue, Dallas, TX 75235",
+   "phone": "214.366.7679",
+   "website": "https://www.theparkingspot.com/locations/dallas/dal",
+   "bookingUrl": "https://www.theparkingspot.com/locations/dallas/dal",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s DAL page does not publish lot hours."
+   },
+   "shuttle": "Shuttle picks you up at your vehicle. The operator describes complimentary door-to-door shuttle service to and from the airport; shuttle hours for DAL are not published on the DAL page.",
+   "offers": [
+    "Uncovered parking",
+    "Complimentary shuttle"
+   ],
+   "offersNotes": "The DAL page lists uncovered parking for The Parking Spot 2 and says rates depend on dates in the reservation tool; no dated rate was copied. Directions: located off Dallas North Tollway N, with easy access off Mockingbird Ave. or Herb Kelleher Way.",
+   "visitNotes": "The operator says every guest is met at their vehicle by the shuttle team.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "The Parking Spot Dallas Love Field locations page",
+     "url": "https://www.theparkingspot.com/locations/dallas/dal"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Hotel Dallas - Love Field",
+   "area": "3300 West Mockingbird Lane, Dallas",
+   "address": "3300 West Mockingbird Lane, Dallas, TX 75235",
+   "phone": "+1 214-357-8500",
+   "website": "https://www.hilton.com/en/hotels/dallodt-doubletree-dallas-love-field/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/dallodt-doubletree-dallas-love-field/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Hilton’s hotel info page lists an airport shuttle to Dallas Love Field as available, complimentary (free hotel shuttle). Shuttle hours are not published.",
+   "offers": [
+    "Complimentary Dallas Love Field airport shuttle",
+    "On-site self-parking",
+    "Secured parking",
+    "In/out privileges"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking $25.00 per day; valet not available; covered not available; secured parking available; in/out privileges available. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 3 pm, check-out 12 pm. Hilton’s site did not allow automated retrieval on 2026-12-20, so the official hotel info page was read from its Internet Archive copy (2025-09-12); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "DoubleTree by Hilton Hotel Dallas - Love Field official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/dallodt-doubletree-dallas-love-field/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-09-12)",
+     "url": "http://web.archive.org/web/20250912155105/https://www.hilton.com/en/hotels/dallodt-doubletree-dallas-love-field/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Aloft by Marriott Dallas Love Field",
+   "area": "2333 West Mockingbird Lane, Dallas; Marriott lists the hotel 1.4 miles from DAL",
+   "address": "2333 West Mockingbird Lane, Dallas, TX 75235",
+   "phone": "+1 214-358-7575",
+   "website": "https://www.marriott.com/en-us/hotels/dallo-aloft-dallas-love-field/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/dallo-aloft-dallas-love-field/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Marriott lists a complimentary Love Field airport shuttle, on request. Transportation is guaranteed when booked within 24 hours; otherwise it is based on availability. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary Love Field airport shuttle (on request)",
+    "On-site parking",
+    "Long-term parking listed",
+    "Electric car charging station"
+   ],
+   "offersNotes": "As listed on the archived official page: on-site parking $20.00 daily; “Long Term Parking” is listed, but the page does not describe a stay-and-park package, so it is not flagged as hotel park-and-fly.",
+   "visitNotes": "Marriott’s site did not allow automated retrieval on 2026-12-20, so the official overview page was read from its Internet Archive copy (2026-07-22); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "Aloft by Marriott Dallas Love Field official overview page",
+     "url": "https://www.marriott.com/en-us/hotels/dallo-aloft-dallas-love-field/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-07-22)",
+     "url": "http://web.archive.org/web/20260722203335/https://www.marriott.com/en-us/hotels/dallo-aloft-dallas-love-field/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Element Dallas Love Field",
+   "area": "2333 West Mockingbird Ln., Dallas; Marriott lists the hotel 0.5 miles from DAL",
+   "address": "2333 West Mockingbird Ln., Dallas, TX 75235",
+   "phone": "+1 469-466-8072",
+   "website": "https://www.marriott.com/en-us/hotels/dalel-element-dallas-love-field/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/dalel-element-dallas-love-field/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Marriott lists a complimentary Love Field airport shuttle, on request. Transportation is guaranteed when booked within 24 hours; otherwise it is based on availability. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary Love Field airport shuttle (on request)",
+    "On-site parking",
+    "Electric car charging station"
+   ],
+   "offersNotes": "As listed on the archived official page: on-site parking $16 daily. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 4:00 pm, check-out 11:00 am. Marriott’s site did not allow automated retrieval on 2026-12-20, so the official overview page was read from its Internet Archive copy (2025-09-09); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "Element Dallas Love Field official overview page",
+     "url": "https://www.marriott.com/en-us/hotels/dalel-element-dallas-love-field/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-09-09)",
+     "url": "http://web.archive.org/web/20250909160253/https://www.marriott.com/en-us/hotels/dalel-element-dallas-love-field/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Embassy Suites by Hilton Dallas Love Field",
+   "area": "3880 West Northwest Highway, Dallas; Hilton lists the hotel 1.5 miles from Dallas Love Field Airport in one place and four miles via free shuttle in another",
+   "address": "3880 West Northwest Highway, Dallas, TX 75220",
+   "phone": "+1 214-357-4500",
+   "website": "https://www.hilton.com/en/hotels/dallfes-embassy-suites-dallas-love-field/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/dallfes-embassy-suites-dallas-love-field/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Hilton lists a complimentary airport shuttle to Dallas Love Field running 4:30am–12am.",
+   "offers": [
+    "Complimentary Dallas Love Field airport shuttle (4:30am–12am)",
+    "On-site self-parking in a gated parking garage",
+    "Covered parking",
+    "In/out privileges"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking $16.00 per day on-site; gated parking garage onsite, based on availability; valet not available; covered available; secured available; in/out privileges available. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 3 pm, check-out 12 pm. Hilton’s site did not allow automated retrieval on 2026-12-20, so the official pages were read from Internet Archive copies (hotel info 2025-09-18; overview 2026-08-17); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "Embassy Suites by Hilton Dallas Love Field official page",
+     "url": "https://www.hilton.com/en/hotels/dallfes-embassy-suites-dallas-love-field/"
+    },
+    {
+     "label": "Internet Archive copy of the official overview page (2026-08-17)",
+     "url": "http://web.archive.org/web/20260817195736/https://www.hilton.com/en/hotels/dallfes-embassy-suites-dallas-love-field/"
+    },
+    {
+     "label": "Embassy Suites by Hilton Dallas Love Field official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/dallfes-embassy-suites-dallas-love-field/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official hotel info page (2025-09-18)",
+     "url": "http://web.archive.org/web/20250918092345/https://www.hilton.com/en/hotels/dallfes-embassy-suites-dallas-love-field/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Spark by Hilton Dallas Medical District Love Field",
+   "area": "2979 N. Stemmons Fwy, Dallas; Hilton lists the hotel three miles from Dallas Love Field Airport",
+   "address": "2979 N. Stemmons Fwy, Dallas, TX 75247",
+   "phone": "+1 469-840-5077",
+   "website": "https://www.hilton.com/en/hotels/dfwetpe-spark-dallas-medical-district-love-field/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/dfwetpe-spark-dallas-medical-district-love-field/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Hilton lists a complimentary airport shuttle to Dallas Love Field on a set schedule: 5a–11a and 4p–11p.",
+   "offers": [
+    "Complimentary Dallas Love Field airport shuttle (5a–11a, 4p–11p)",
+    "Complimentary secured self-parking",
+    "In/out privileges"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking on-site complimentary; other parking information says complimentary secured parking during your stay; in/out privileges available. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 3 pm, check-out 12 pm. Hilton’s site did not allow automated retrieval on 2026-12-20, so the official page was read from its Internet Archive copy (2026-07-18); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "Spark by Hilton Dallas Medical District Love Field official page",
+     "url": "https://www.hilton.com/en/hotels/dfwetpe-spark-dallas-medical-district-love-field/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-07-18)",
+     "url": "http://web.archive.org/web/20260718023929/https://www.hilton.com/en/hotels/dfwetpe-spark-dallas-medical-district-love-field/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Wingate by Wyndham Dallas Love Field",
+   "area": "8650 North Stemmons Freeway, Dallas; the hotel says Dallas/Love Field Airport is only five minutes away",
+   "address": "8650 North Stemmons Freeway, Dallas, TX 75247",
+   "phone": "+1-214-531-6127",
+   "website": "https://www.wyndhamhotels.com/wingate/dallas-texas/wingate-by-wyndham-dallas-love-field/overview",
+   "bookingUrl": "https://www.wyndhamhotels.com/wingate/dallas-texas/wingate-by-wyndham-dallas-love-field/overview",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s Wyndham page says it offers free airport shuttle service to Dallas Love Field Airport (DAL), running daily from 4–10 a.m. and 5–11 p.m.",
+   "offers": [
+    "Free airport shuttle to DAL (4–10 a.m. and 5–11 p.m.)",
+    "Self-parking (fee not published)"
+   ],
+   "offersNotes": "The page says self-parking is available for a fee, without publishing the amount. It does not describe a stay-and-park package.",
+   "visitNotes": "Checked on the hotel’s official Wyndham overview page on 2026-12-20.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "Wingate by Wyndham Dallas Love Field official overview page",
+     "url": "https://www.wyndhamhotels.com/wingate/dallas-texas/wingate-by-wyndham-dallas-love-field/overview"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "La Quinta Inn & Suites by Wyndham Dallas Love Field",
+   "area": "8300 John Carpenter Fwy., Dallas; the hotel says it is located near Dallas Love Field Airport",
+   "address": "8300 John Carpenter Fwy., Dallas, TX 75247",
+   "phone": "+1-214-414-9000",
+   "website": "https://www.wyndhamhotels.com/laquinta/dallas-texas/la-quinta-dallas-love-field/overview",
+   "bookingUrl": "https://www.wyndhamhotels.com/laquinta/dallas-texas/la-quinta-dallas-love-field/overview",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s Wyndham page mentions a free airport shuttle and says its free shuttle service runs daily from 4:30 a.m.–12 p.m. and 4–11 p.m. The page does not name the airport in the shuttle sentence.",
+   "offers": [
+    "Free airport shuttle (4:30 a.m.–12 p.m. and 4–11 p.m.)",
+    "Free on-site parking"
+   ],
+   "offersNotes": "The page lists free on-site parking among extras. It does not describe a stay-and-park package.",
+   "visitNotes": "Checked on the hotel’s official Wyndham overview page on 2026-12-20.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-20",
+   "sources": [
+    {
+     "label": "La Quinta Inn & Suites by Wyndham Dallas Love Field official overview page",
+     "url": "https://www.wyndhamhotels.com/laquinta/dallas-texas/la-quinta-dallas-love-field/overview"
+    }
+   ]
+  }
+ ]
+}
