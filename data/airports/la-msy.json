@@ -1,0 +1,620 @@
+{
+ "slug": "la-msy",
+ "city": "New Orleans",
+ "citySlug": "msy",
+ "state": "LA",
+ "stateName": "Louisiana",
+ "airportCode": "MSY",
+ "airportName": "Louis Armstrong New Orleans International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-21",
+ "intro": "This page covers Louis Armstrong New Orleans International Airport’s official parking: the Short Term Parking Garage, Long Term Parking Garage, Surface Lot, remote Economy Garage with 24/7 shuttle, and Valet, with daily maximums copied on December 21, 2026 from the airport’s official parking pages ($26 Short Term; $22 Long Term; $20 Surface Lot; $12 Economy; $36 per day valet). Below are 9 nearby hotels in Kenner whose official pages list an airport shuttle: Hilton New Orleans Airport, DoubleTree, Home2 Suites, Holiday Inn New Orleans Airport North, Holiday Inn Express Kenner, Comfort Inn & Suites New Orleans Airport North, Clarion, Ramada and Days Inn. Hilton New Orleans Airport says park-and-fly packages are offered, and the Ramada and Days Inn pages mention Park Before You Fly. Hilton, IHG and Choice pages did not allow automated retrieval on December 21, 2026, so their details come from Internet Archive copies of the official pages and should be confirmed with each hotel. Dedicated off-airport shuttle lots such as The Parking Spot / Park ’N Fly were not included because their sites also blocked automated retrieval. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://flymsy.com/parking/",
+ "officialLots": [
+  {
+   "name": "Short Term Parking Garage",
+   "category": "official",
+   "area": "At the terminal; a walkway runs from the 4th floor of the garage to Ticketing and Check-in on the 3rd level of the terminal",
+   "address": "1 Terminal Drive, Kenner, LA 70062 (airport address)",
+   "access": "Walk: walkway directly from the 4th floor of the garage to the Ticketing and Check-in area on the 3rd level of the terminal.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official MSY parking pages do not publish daily operating hours for this facility (checked 2026-12-21). The airport says Louis Armstrong New Orleans International Airport is open 24 hours daily, including holidays."
+   },
+   "driveUpDailyMax": "Maximum Daily Rate: $26",
+   "prebookRate": null,
+   "hourlyOrIncrement": "First half hour: FREE; each additional half hour: $3.",
+   "rateNotes": "Rates as listed on 2026-12-21 on the official MSY parking and Short Term Parking pages. The airport says parking reservations are available for all parking facilities; reserved parking is non-refundable if canceled.",
+   "heightRestriction": "12′ 6″ (1st floor); 7′ 6″ (2nd floor and above)",
+   "reservationRequired": false,
+   "bookingUrl": "https://flymsy.com/short-term-parking/",
+   "visitNotes": "The Short Term Parking Garage features a walkway directly from the 4th floor to Ticketing and Check-in. Park Assist lights show available spaces. The parking pages say credit card only is accepted.",
+   "sources": [
+    {
+     "label": "Official MSY Parking page",
+     "url": "https://flymsy.com/parking/"
+    },
+    {
+     "label": "Official MSY Short Term Parking page",
+     "url": "https://flymsy.com/short-term-parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-21",
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Long Term Parking Garage",
+   "category": "official",
+   "area": "Across from the arrivals area on the east side of the facility",
+   "address": "1 Terminal Drive, Kenner, LA 70062 (airport address)",
+   "access": "The Long Term Parking Garage is located across from the arrivals area on the east side of the facility.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official MSY parking pages do not publish daily operating hours for this facility (checked 2026-12-21). The airport says Louis Armstrong New Orleans International Airport is open 24 hours daily, including holidays."
+   },
+   "driveUpDailyMax": "Maximum Daily Rate: $22",
+   "prebookRate": null,
+   "hourlyOrIncrement": "First half hour: $4; each additional half hour: $3.",
+   "rateNotes": "Rates as listed on 2026-12-21 on the official MSY parking and Long Term Parking pages. The airport says parking reservations are available for all parking facilities.",
+   "heightRestriction": "13′ (1st floor); 7’4″ (2nd floor and above)",
+   "reservationRequired": false,
+   "bookingUrl": "https://flymsy.com/long-term-parking/",
+   "visitNotes": "Dedicated electric car charging spaces are available on the 1st and 2nd floors of the Long Term Garage. Park Assist lights show available spaces.",
+   "sources": [
+    {
+     "label": "Official MSY Parking page",
+     "url": "https://flymsy.com/parking/"
+    },
+    {
+     "label": "Official MSY Long Term Parking page",
+     "url": "https://flymsy.com/long-term-parking/"
+    },
+    {
+     "label": "Official MSY Parking Amenities page",
+     "url": "https://flymsy.com/parking-amenities/"
+    }
+   ],
+   "rateAsOf": "2026-12-21",
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Surface Lot",
+   "category": "official",
+   "area": "Adjacent to the terminal, a short walk away",
+   "address": "1 Terminal Drive, Kenner, LA 70062 (airport address)",
+   "access": "Walk: the Surface Parking Lot is adjacent to the terminal, a short walk away.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official MSY parking pages do not publish daily operating hours for this facility (checked 2026-12-21). The airport says Louis Armstrong New Orleans International Airport is open 24 hours daily, including holidays."
+   },
+   "driveUpDailyMax": "Maximum Daily Rate: $20",
+   "prebookRate": null,
+   "hourlyOrIncrement": "First half hour: FREE; each additional half hour: $3.",
+   "rateNotes": "Rates as listed on 2026-12-21 on the official MSY parking and Surface Lot Parking pages. The airport says parking reservations are available for all parking facilities.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flymsy.com/surface-lot-parking/",
+   "visitNotes": "The airport describes the Surface Parking Lot as another parking option adjacent to the terminal, offering convenient parking just a short walk away at a lower rate.",
+   "sources": [
+    {
+     "label": "Official MSY Parking page",
+     "url": "https://flymsy.com/parking/"
+    },
+    {
+     "label": "Official MSY Surface Lot Parking page",
+     "url": "https://flymsy.com/surface-lot-parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-21",
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Economy Garage (remote)",
+   "category": "official",
+   "area": "900 Airline Drive, Kenner; remote garage with shuttle to the terminal",
+   "address": "900 Airline Drive, Kenner, LA 70062",
+   "access": "Official shuttle: the airport operates optimized shuttle service to and from the terminal 24 hours a day, 7 days a week. The shuttle picks up on Level 1 of the Economy Garage and drops off outside Level 1 Baggage Claim on the far curb outside Door 9. The shuttle operator guarantees a shuttle ride of 15 minutes or less.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official MSY parking pages do not publish daily operating hours for this facility (checked 2026-12-21). The airport says Louis Armstrong New Orleans International Airport is open 24 hours daily, including holidays."
+   },
+   "driveUpDailyMax": "Maximum Daily Rate: $12",
+   "prebookRate": null,
+   "hourlyOrIncrement": "First half hour: $4; each additional half hour: $2 on the Economy Parking page (the main Parking page lists $3).",
+   "rateNotes": "Daily maximum as listed on 2026-12-21 on the official MSY parking pages. The two official pages disagree on the additional half-hour charge ($2 on the Economy Parking page, $3 on the main Parking page), so confirm with the airport. The airport says parking reservations are available for all parking facilities.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flymsy.com/economy-parking/",
+   "visitNotes": "The Economy Garage is at 900 Airline Drive, Kenner. Complimentary Check ‘N Fly airline baggage check-in is offered in this garage for American, Delta and United domestic flights, 4 am – 4 pm; arrive at least 90 minutes before the flight. Dedicated electric car charging spaces are on the 1st floor.",
+   "sources": [
+    {
+     "label": "Official MSY Economy Parking page",
+     "url": "https://flymsy.com/economy-parking/"
+    },
+    {
+     "label": "Official MSY Parking page",
+     "url": "https://flymsy.com/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-21",
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Valet Parking",
+   "category": "official",
+   "area": "Valet drop-off at Departures curbside near United; key pickup at the valet desk in Baggage Claim near Door 5",
+   "address": "1 Terminal Drive, Kenner, LA 70062 (airport address)",
+   "access": "Drop off is at the Valet Drop Off Area at Departures curbside near United. On return, pay and pick up keys from the valet desk in Baggage Claim near Door 5.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official MSY parking pages do not publish daily operating hours for this facility (checked 2026-12-21). The airport says Louis Armstrong New Orleans International Airport is open 24 hours daily, including holidays."
+   },
+   "driveUpDailyMax": "$36 per day",
+   "prebookRate": null,
+   "hourlyOrIncrement": null,
+   "rateNotes": "Rate as listed on 2026-12-21 on the official MSY parking and Valet Parking pages. Credit card only.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flymsy.com/valet-parking/",
+   "visitNotes": "Valet drop off is available from 5 am until 10 pm, 7 days a week. After-hours pickup is available 24/7 by calling New South Parking at (504) 471-1301. The main parking page says valet is available 6 am – 12 am.",
+   "sources": [
+    {
+     "label": "Official MSY Valet Parking page",
+     "url": "https://flymsy.com/valet-parking/"
+    },
+    {
+     "label": "Official MSY Parking page",
+     "url": "https://flymsy.com/parking/"
+    }
+   ],
+   "rateAsOf": "2026-12-21",
+   "lastChecked": "2026-12-21"
+  }
+ ],
+ "listings": [
+  {
+   "category": "hotel",
+   "name": "Hilton New Orleans Airport",
+   "area": "901 Airline Drive, Kenner; the hotel says the airport is three miles away via its free 24-hour shuttle",
+   "address": "901 Airline Drive, Kenner, LA 70062",
+   "phone": "+1 504-469-5000",
+   "website": "https://www.hilton.com/en/hotels/msyahhh-hilton-new-orleans-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/msyahhh-hilton-new-orleans-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official page says Louis Armstrong International Airport is three miles away via its free 24-hour shuttle, and lists the Louis Armstrong New Orleans International Airport shuttle as available and complimentary.",
+   "offers": [
+    "Free 24-hour airport shuttle",
+    "Park and Fly packages offered",
+    "On-site self-parking"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking on-site $15.00 per day; valet, EV charging, secured and covered parking not available; in/out privileges available. The page says “Park and Fly Packages Offered.”",
+   "visitNotes": "Check-in 3 pm, check-out 12 pm. The hotel’s brand site did not allow automated retrieval on 2026-12-21, so the official page was read from its Internet Archive copy (2023-10-03); confirm current details with the hotel. The archived page is from 2023, so details may have changed.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Hilton New Orleans Airport official page",
+     "url": "https://www.hilton.com/en/hotels/msyahhh-hilton-new-orleans-airport/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2023-10-03)",
+     "url": "http://web.archive.org/web/20231003142205/https://www.hilton.com/en/hotels/msyahhh-hilton-new-orleans-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Hotel New Orleans Airport",
+   "area": "2150 Veterans Memorial Boulevard, Kenner",
+   "address": "2150 Veterans Memorial Boulevard, Kenner, LA 70062",
+   "phone": "+1 504-467-3111",
+   "website": "https://www.hilton.com/en/hotels/msykndt-doubletree-new-orleans-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/msykndt-doubletree-new-orleans-airport/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Hilton’s hotel info page lists an airport shuttle to Louis Armstrong New Orleans International Airport as available and complimentary. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary airport shuttle",
+    "Self-parking",
+    "Secured parking",
+    "In/out privileges"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking $14.00 per day; valet, EV charging and covered parking not available; secured parking and in/out privileges available. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 4 pm, check-out 11 am. The hotel’s brand site did not allow automated retrieval on 2026-12-21, so the official page was read from its Internet Archive copy (2026-04-10); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "DoubleTree by Hilton Hotel New Orleans Airport official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/msykndt-doubletree-new-orleans-airport/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-04-10)",
+     "url": "http://web.archive.org/web/20260410234315/https://www.hilton.com/en/hotels/msykndt-doubletree-new-orleans-airport/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Home2 Suites by Hilton Kenner New Orleans Airport",
+   "area": "1112 Veterans Memorial Blvd, Kenner (the archived page spells it “Veteran Memorial Blvd”)",
+   "address": "1112 Veterans Memorial Blvd, Kenner, LA 70062",
+   "phone": "+1 504-800-4357",
+   "website": "https://www.hilton.com/en/hotels/msykeht-home2-suites-kenner-new-orleans-airport/hotel-info/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/msykeht-home2-suites-kenner-new-orleans-airport/hotel-info/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "Hilton’s hotel info page lists the Louis Armstrong New Orleans International Airport shuttle as available and complimentary, 4:00 am – 8:00 pm daily.",
+   "offers": [
+    "Complimentary airport shuttle, 4:00 am – 8:00 pm daily",
+    "Self-parking",
+    "Free hot breakfast"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking $8.65 per day; valet, EV charging, secured and covered parking not available; in/out privileges not available. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 3 pm, check-out 11 am. The hotel’s brand site did not allow automated retrieval on 2026-12-21, so the official page was read from its Internet Archive copy (2025-08-08); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Home2 Suites by Hilton Kenner New Orleans Airport official hotel info page",
+     "url": "https://www.hilton.com/en/hotels/msykeht-home2-suites-kenner-new-orleans-airport/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-08-08)",
+     "url": "http://web.archive.org/web/20250808085926/https://www.hilton.com/en/hotels/msykeht-home2-suites-kenner-new-orleans-airport/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn New Orleans Airport North",
+   "area": "1300 Veterans Boulevard, Kenner; the hotel says it is less than 1 mile to the airport",
+   "address": "1300 Veterans Boulevard, Kenner, LA 70062",
+   "phone": "+1 504-325-5720",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/kenner/msyve/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/kenner/msyve/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official page says: “Enjoy our shuttle service to and from Louis Armstrong New Orleans International Airport. Our shuttle hours are from 4AM-12 AM Monday- Sunday.” It describes the shuttle as complimentary.",
+   "offers": [
+    "Complimentary airport shuttle, 4 AM – 12 AM Monday–Sunday",
+    "Onsite parking",
+    "Complimentary parking for hotel guests"
+   ],
+   "offersNotes": "The archived official page’s FAQ says complimentary parking is available for hotel guests. It does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 3:00 PM. The IHG site did not allow automated retrieval on 2026-12-21, so the official page was read from its Internet Archive copy (2024-11-05); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Holiday Inn New Orleans Airport North official IHG page",
+     "url": "https://www.ihg.com/holidayinn/hotels/us/en/kenner/msyve/hoteldetail"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2024-11-05)",
+     "url": "http://web.archive.org/web/20241105073941/https://www.ihg.com/holidayinn/hotels/us/en/kenner/msyve/hoteldetail?cm_mmc=YextLocal-_-HI-_-US-_-MSYVE"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Express Kenner - New Orleans Airport",
+   "area": "1801 32nd Street, Kenner; the hotel says it is just 2 miles from the airport",
+   "address": "1801 32nd Street, Kenner, LA 70065",
+   "phone": "+1 504-443-9800",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/kenner/msyke/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/kenner/msyke/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official page says it “features a 24-hour, complimentary airport shuttle.”",
+   "offers": [
+    "24-hour complimentary airport shuttle",
+    "On-site parking",
+    "Complimentary parking for hotel guests"
+   ],
+   "offersNotes": "The archived official page’s FAQ says complimentary parking is available for hotel guests. It does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 4:00 PM, check-out 11:00 AM. The IHG site did not allow automated retrieval on 2026-12-21, so the official page was read from its Internet Archive copy (2026-02-13); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Holiday Inn Express Kenner - New Orleans Airport official IHG page",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/kenner/msyke/hoteldetail"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-02-13)",
+     "url": "http://web.archive.org/web/20260213170825/https://www.ihg.com/holidayinnexpress/hotels/us/en/kenner/msyke/hoteldetail"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Comfort Inn & Suites New Orleans Airport North",
+   "area": "1501 Veterans Memorial Blvd, Kenner",
+   "address": "1501 Veterans Memorial Blvd, Kenner, LA 70062",
+   "phone": "(504) 305-6800",
+   "website": "https://www.choicehotels.com/louisiana/kenner/comfort-inn-hotels/la460",
+   "bookingUrl": "https://www.choicehotels.com/louisiana/kenner/comfort-inn-hotels/la460",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official Choice Hotels page lists “Free Airport Transportation.” A hotel alert says: “Our complimentary shuttle service operates based on availability. Please contact the hotel directly for more details.”",
+   "offers": [
+    "Free airport transportation",
+    "Outdoor parking",
+    "Parking for guests with a vehicle"
+   ],
+   "offersNotes": "As listed on the archived official page: guests parking a vehicle have a 3.00 USD per night parking charge added to the stay. The page does not describe a stay-and-park package.",
+   "visitNotes": "Check-in 3:00 PM. The Choice Hotels site did not allow automated retrieval on 2026-12-21, so the official page was read from its Internet Archive copy (2026-06-06); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Comfort Inn & Suites New Orleans Airport North official Choice Hotels page",
+     "url": "https://www.choicehotels.com/louisiana/kenner/comfort-inn-hotels/la460"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-06-06)",
+     "url": "http://web.archive.org/web/20260606205311/https://www.choicehotels.com/louisiana/kenner/comfort-inn-hotels/la460"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Clarion Hotel New Orleans - Airport & Conference Center",
+   "area": "2829 Williams Blvd., Kenner",
+   "address": "2829 Williams Blvd., Kenner, LA 70062",
+   "phone": "(504) 602-9710",
+   "website": "https://www.choicehotels.com/louisiana/kenner/clarion-hotels/la418",
+   "bookingUrl": "https://www.choicehotels.com/louisiana/kenner/clarion-hotels/la418",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official Choice Hotels page lists “Free Airport Shuttle.” Its policy text says: “Complimentary airport shuttle with advance notice required from 7:00am to 11:00pm. Shuttle pick up is at T2 at the airport.” (The T2 pickup note is from a 2024 copy and may predate terminal changes.)",
+   "offers": [
+    "Free airport shuttle, 7:00 am – 11:00 pm, advance notice required"
+   ],
+   "offersNotes": "The archived official page does not publish a parking rate or describe a stay-and-park package.",
+   "visitNotes": "The Choice Hotels site did not allow automated retrieval on 2026-12-21, so the official page was read from its Internet Archive copy (2024-04-19); confirm current details with the hotel.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Clarion Hotel New Orleans - Airport & Conference Center official Choice Hotels page",
+     "url": "https://www.choicehotels.com/louisiana/kenner/clarion-hotels/la418"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2024-04-19)",
+     "url": "http://web.archive.org/web/20240419001406/https://www.choicehotels.com/louisiana/kenner/clarion-hotels/la418"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Ramada by Wyndham Kenner/New Orleans Airport South",
+   "area": "1021 Airline Drive, Kenner; the hotel says it is just four miles from MSY",
+   "address": "1021 Airline Drive, Kenner, LA 70062",
+   "phone": "+1-504-315-1343",
+   "website": "https://www.wyndhamhotels.com/ramada/kenner-louisiana/ramada-kenner-new-orleans-airport-south",
+   "bookingUrl": "https://www.wyndhamhotels.com/ramada/kenner-louisiana/ramada-kenner-new-orleans-airport-south",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official Wyndham page says it is “reachable via a free 24/7 shuttle” to Louis Armstrong New Orleans International Airport (MSY), and that the free 24/7 airport shuttle requires a reservation.",
+   "offers": [
+    "Free 24/7 airport shuttle (reservation required)",
+    "Free parking",
+    "Paid Park Before You Fly services"
+   ],
+   "offersNotes": "The official page says free parking is offered and lists “paid Park Before You Fly services.” No Park Before You Fly price is published on the page.",
+   "visitNotes": "Checked on the hotel’s official Wyndham page on 2026-12-21.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Ramada by Wyndham Kenner/New Orleans Airport South official Wyndham page",
+     "url": "https://www.wyndhamhotels.com/ramada/kenner-louisiana/ramada-kenner-new-orleans-airport-south"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Days Inn by Wyndham Kenner/New Orleans Airport South",
+   "area": "1021b Airline Drive, Kenner; the hotel says it is four miles from MSY",
+   "address": "1021b Airline Drive, Kenner, LA 70062",
+   "phone": "+1-504-645-5473",
+   "website": "https://www.wyndhamhotels.com/days-inn/kenner-louisiana/days-inn-kenner-new-orleans-airport-south",
+   "bookingUrl": "https://www.wyndhamhotels.com/days-inn/kenner-louisiana/days-inn-kenner-new-orleans-airport-south",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official Wyndham page says it is “reachable via a free 24/7 shuttle” to Louis Armstrong New Orleans International Airport (MSY), and that the free 24/7 airport shuttle requires a reservation.",
+   "offers": [
+    "Free 24/7 airport shuttle (reservation required)",
+    "Free parking",
+    "Park Before You Fly for a fee"
+   ],
+   "offersNotes": "The official page says free parking is offered and “Park Before You Fly for a fee (inquire at front desk).” No fee amount is published.",
+   "visitNotes": "Checked on the hotel’s official Wyndham page on 2026-12-21.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-21",
+   "sources": [
+    {
+     "label": "Days Inn by Wyndham Kenner/New Orleans Airport South official Wyndham page",
+     "url": "https://www.wyndhamhotels.com/days-inn/kenner-louisiana/days-inn-kenner-new-orleans-airport-south"
+    }
+   ]
+  }
+ ]
+}
