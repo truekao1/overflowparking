@@ -1,0 +1,582 @@
+{
+ "slug": "ca-sjc",
+ "city": "San Jose",
+ "citySlug": "sjc",
+ "state": "CA",
+ "stateName": "California",
+ "airportCode": "SJC",
+ "airportName": "San José Mineta International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-22",
+ "intro": "This page covers San José Mineta International Airport’s official parking: Economy Lot 1 (Parking Lot & Garage, $20/day, with complimentary 24/7 shuttles), Hourly Lot 2 (Terminal A Garage, $26/day), Hourly Lot 3 (Terminal B Garage, $41/day), Daily Lot 4 ($31/day) and Hourly & Daily Lot 5 ($31/day), with rates copied on December 22, 2026 from the airport’s official parking page. Below are 8 nearby options: three off-airport shuttle lots (Joy Park Fly on North 4th Street, Spring Park SJC on Technology Drive, and QuikPark SJC at the DoubleTree on Gateway Place) and five airport-area hotels whose official pages list an airport shuttle (DoubleTree by Hilton San Jose, Courtyard by Marriott San Jose Airport, Sonesta Select San Jose Airport, Spark by Hilton San Jose Airport, and Hampton Inn & Suites San Jose Airport). Hilton and Marriott pages did not allow automated retrieval on December 22, 2026, so their details come from Internet Archive copies of the official pages and should be confirmed with each hotel; none of the hotel pages we used described a park-and-fly package, so none is flagged as hotel park-and-fly. Hyatt House and Hyatt Place San Jose Airport and Sonesta ES Suites did not mention an airport shuttle on the pages we could read, and The Parking Spot / Park ’N Fly blocked automated retrieval, so they are not listed. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://www.flysanjose.com/parking",
+ "officialLots": [
+  {
+   "name": "Economy Lot 1 (Parking Lot & Garage)",
+   "category": "official",
+   "area": "North end of the airport on Airport Blvd; served by complimentary 24/7 shuttles to Terminals A and B",
+   "address": "2300 Airport Blvd., San José, CA 95110",
+   "access": "Complimentary shuttles to Terminals A and B are available 24/7 at Economy Lot 1; shuttles arrive every 7-10 minutes.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SJC parking page and General Parking FAQ do not publish daily operating hours for this facility (checked 2026-12-22)."
+   },
+   "driveUpDailyMax": "$20/Day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "Not published; the daily rate accrues at the beginning of each 24-hour period.",
+   "rateNotes": "Rate as listed on 2026-12-22 on the official SJC parking page. The airport calls Economy Lot 1 the most affordably priced lot for longer stays. The airport says reservations are available in Economy Lot 1, Hourly Lot 2, Daily Lot 4, and Hourly & Daily Lot 5; reservations are not required to use any parking lot (Premium Parking in Hourly Lot 2 requires a reservation) but guarantee a space.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flysanjose.com/book/SJC/Parking",
+   "visitNotes": "The surface portion only of Economy Lot 1 can accommodate larger vehicles, including RVs, subject to space availability; oversized vehicle owners should contact Airport Parking Services (408-441-5579) in advance. All SJC lots and garages enforce a maximum limit of 30 days.",
+   "sources": [
+    {
+     "label": "Official SJC Parking page",
+     "url": "https://www.flysanjose.com/parking"
+    },
+    {
+     "label": "Official SJC General Parking FAQ",
+     "url": "https://www.flysanjose.com/faq/general-parking"
+    }
+   ],
+   "rateAsOf": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Hourly Lot 2 (Terminal A Garage)",
+   "category": "official",
+   "area": "Terminal A garage",
+   "address": "2075 Airport Blvd., San José, CA 95110",
+   "access": "Walk: the official page lists an estimated walking distance of 15 mins. to Terminal B.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SJC parking page and General Parking FAQ do not publish daily operating hours for this facility (checked 2026-12-22)."
+   },
+   "driveUpDailyMax": "$26/Day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$4/30 Minutes (first day only)",
+   "rateNotes": "Rates as listed on 2026-12-22 on the official SJC parking page. The General Parking FAQ says Premium Parking is also available in Hourly Lot 2 by reservation only, from $30/day. ChargePoint charging stations are available in Hourly Lot 2 on a first-come, first-served basis at no additional fee. The airport says reservations are available in Economy Lot 1, Hourly Lot 2, Daily Lot 4, and Hourly & Daily Lot 5; reservations are not required to use any parking lot (Premium Parking in Hourly Lot 2 requires a reservation) but guarantee a space.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flysanjose.com/book/SJC/Parking",
+   "visitNotes": "Covered garage next to Terminal A. Discounted parking is available by reserving in advance.",
+   "sources": [
+    {
+     "label": "Official SJC Parking page",
+     "url": "https://www.flysanjose.com/parking"
+    },
+    {
+     "label": "Official SJC General Parking FAQ",
+     "url": "https://www.flysanjose.com/faq/general-parking"
+    }
+   ],
+   "rateAsOf": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Hourly Lot 3 (Terminal B Garage)",
+   "category": "official",
+   "area": "Terminal B garage",
+   "address": "1659 Airport Blvd., San José, CA 95110",
+   "access": "Walk: the official page lists an estimated walking distance of 15 mins. to Terminal A.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SJC parking page and General Parking FAQ do not publish daily operating hours for this facility (checked 2026-12-22)."
+   },
+   "driveUpDailyMax": "$41/Day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$5/30 Minutes (first day only)",
+   "rateNotes": "Rates as listed on 2026-12-22 on the official SJC parking page. The General Parking FAQ does not list Hourly Lot 3 among the lots where reservations are available. Reservations: the General Parking FAQ does not list Hourly Lot 3 among lots where reservations are available (checked 2026-12-22).",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flysanjose.com/book/SJC/Parking",
+   "visitNotes": "Highest published daily rate of the SJC lots. All SJC lots and garages enforce a maximum limit of 30 days.",
+   "sources": [
+    {
+     "label": "Official SJC Parking page",
+     "url": "https://www.flysanjose.com/parking"
+    },
+    {
+     "label": "Official SJC General Parking FAQ",
+     "url": "https://www.flysanjose.com/faq/general-parking"
+    }
+   ],
+   "rateAsOf": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Daily Lot 4",
+   "category": "official",
+   "area": "Between the terminals area on Airport Blvd",
+   "address": "1639 Airport Blvd., San José, CA 95110",
+   "access": "Walk: the official page lists estimated walking distances of 25 mins. to Terminal A and 10 mins. to Terminal B.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SJC parking page and General Parking FAQ do not publish daily operating hours for this facility (checked 2026-12-22)."
+   },
+   "driveUpDailyMax": "$31/Day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$4/30 Minutes (first day only)",
+   "rateNotes": "Rates as listed on 2026-12-22 on the official SJC parking page. The airport says reservations are available in Economy Lot 1, Hourly Lot 2, Daily Lot 4, and Hourly & Daily Lot 5; reservations are not required to use any parking lot (Premium Parking in Hourly Lot 2 requires a reservation) but guarantee a space.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flysanjose.com/book/SJC/Parking",
+   "visitNotes": "All SJC lots and garages enforce a maximum limit of 30 days.",
+   "sources": [
+    {
+     "label": "Official SJC Parking page",
+     "url": "https://www.flysanjose.com/parking"
+    },
+    {
+     "label": "Official SJC General Parking FAQ",
+     "url": "https://www.flysanjose.com/faq/general-parking"
+    }
+   ],
+   "rateAsOf": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Hourly & Daily Lot 5",
+   "category": "official",
+   "area": "Near Terminal B on Airport Blvd",
+   "address": "1661 Airport Blvd., San José, CA 95110",
+   "access": "Walk: the official page lists estimated walking distances of 20 mins. to Terminal A and 10 mins. to Terminal B.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SJC parking page and General Parking FAQ do not publish daily operating hours for this facility (checked 2026-12-22)."
+   },
+   "driveUpDailyMax": "$31/Day",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$4/30 Minutes (first day only)",
+   "rateNotes": "Rates as listed on 2026-12-22 on the official SJC parking page. ChargePoint charging stations are available in Hourly & Daily Lot 5 on a first-come, first-served basis at no additional fee. The airport says reservations are available in Economy Lot 1, Hourly Lot 2, Daily Lot 4, and Hourly & Daily Lot 5; reservations are not required to use any parking lot (Premium Parking in Hourly Lot 2 requires a reservation) but guarantee a space.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://parking.flysanjose.com/book/SJC/Parking",
+   "visitNotes": "All SJC lots and garages enforce a maximum limit of 30 days.",
+   "sources": [
+    {
+     "label": "Official SJC Parking page",
+     "url": "https://www.flysanjose.com/parking"
+    },
+    {
+     "label": "Official SJC General Parking FAQ",
+     "url": "https://www.flysanjose.com/faq/general-parking"
+    }
+   ],
+   "rateAsOf": "2026-12-22",
+   "lastChecked": "2026-12-22"
+  }
+ ],
+ "listings": [
+  {
+   "name": "Joy Park Fly",
+   "category": "offsite",
+   "area": "North 4th Street, San Jose, north of the airport; the operator says its shuttles reach the terminal in under 3 minutes",
+   "address": "1740 N. 4th St., San Jose, CA 95112 (the site footer lists 1785 N 4th street, San Jose, CA 95112)",
+   "phone": "[408] 565 5243",
+   "website": "https://www.joyparkfly.com/",
+   "bookingUrl": "https://www.joyparkfly.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator’s home page says “Open 24 Hours a Day 365 Days Year” and “We are open 24hrs 7 Days a week.”"
+   },
+   "shuttle": "The operator says its shuttle service is free, that shuttles run round the clock every 5-10 minutes, and that the ride to the terminal takes under 3 minutes. Staff carry luggage.",
+   "offers": [
+    "Free shuttle to and from the airport",
+    "Self park or valet parking (valet at no additional cost)",
+    "Staffed, fenced and lighted lot",
+    "Car covers for rent"
+   ],
+   "offersNotes": "The home page says the lot is guarded 24/7 by trained security and that valet parking is provided at no additional cost. The operator’s site lists two street addresses (1740 N. 4th St. in the header and on its feature pages; 1785 N 4th street in the footer), so confirm the entrance with the operator.",
+   "visitNotes": "Checked on the operator’s own site on 2026-12-22. The operator’s About Us page contains unrelated injected text about online casinos, so it was not used as a source.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "Joy Park Fly home page",
+     "url": "https://www.joyparkfly.com/"
+    },
+    {
+     "label": "Joy Park Fly Self Park and Valet Parking page",
+     "url": "https://www.joyparkfly.com/home-page-features-boxes/self-park-and-valet-parking/"
+    }
+   ]
+  },
+  {
+   "name": "Spring Park SJC (Spring Park Indoor Garage)",
+   "category": "offsite",
+   "area": "Technology Drive, San Jose, near the airport",
+   "address": "1652 Technology Drive, San Jose, CA 95110",
+   "phone": "(408) 858-5250",
+   "website": "https://springairportparking.com/",
+   "bookingUrl": "https://springairportparking.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s home page does not publish daily operating hours (checked 2026-12-22)."
+   },
+   "shuttle": "The operator says it offers a complimentary shuttle to and from SJC, described as complimentary on-demand shuttle service; on return, customers call for shuttle pickup.",
+   "offers": [
+    "Complimentary on-demand airport shuttle",
+    "Self park indoor",
+    "Self park rooftop",
+    "Secure monitored facility",
+    "Online pre-paid reservations (free cancellation, per the operator)"
+   ],
+   "offersNotes": "The operator says reservations are pre-paid online and that cancellation is free for all reservations.",
+   "visitNotes": "Checked on the operator’s own site on 2026-12-22. Some customer testimonials on the page mention a car rental company, so they were not used.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "Spring Park SJC home page",
+     "url": "https://springairportparking.com/"
+    }
+   ]
+  },
+  {
+   "name": "QuikPark SJC (at the DoubleTree Hotel San Jose)",
+   "category": "offsite",
+   "area": "Gateway Place, San Jose; the operator says it is less than a quarter mile from the airport",
+   "address": "2050 Gateway Place, San Jose, CA 95110",
+   "phone": "(408) 437-2185",
+   "website": "https://www.quikparksjc.com/",
+   "bookingUrl": "https://www.quikparksjc.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator’s site does not publish daily lot hours (checked 2026-12-22). The About Us page says the airport shuttles run from 4:30 AM – 12:00 AM daily."
+   },
+   "shuttle": "The operator says airport shuttles are on demand and complimentary; the About Us page says the shuttles run from 4:30 AM – 12:00 AM daily.",
+   "offers": [
+    "Complimentary on-demand airport shuttles (4:30 AM – 12:00 AM daily)",
+    "Reservations through Airport Parking Connection",
+    "Hotel package at the DoubleTree Hotel San Jose"
+   ],
+   "offersNotes": "Rates page, as listed on 2026-12-22: reservations $11.00 per 24 hour period (tax included; additional service fees may apply); non-reservation $14.00 a day per 24 hour period (tax included); hotel package deal at the DoubleTree Hotel San Jose: free parking for 7 days with one night accommodation. The site footer shows ©2020, so confirm current rates. The contact page says no reservations are taken by phone.",
+   "visitNotes": "The operator says all cars must be in drivable condition and free of trailer hitches and bike racks. Checked on 2026-12-22.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "QuikPark SJC home page",
+     "url": "https://www.quikparksjc.com/"
+    },
+    {
+     "label": "QuikPark SJC rates page",
+     "url": "https://www.quikparksjc.com/rates"
+    },
+    {
+     "label": "QuikPark SJC About Us page",
+     "url": "https://www.quikparksjc.com/about-us"
+    },
+    {
+     "label": "QuikPark SJC contact page",
+     "url": "https://www.quikparksjc.com/contacts"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "DoubleTree by Hilton Hotel San Jose",
+   "area": "2050 Gateway Place, San Jose; the hotel says it is less than a half-mile from San Jose International Airport",
+   "address": "2050 Gateway Place, San Jose, CA 95110",
+   "phone": null,
+   "website": "https://www.hilton.com/en/hotels/jose-dt-doubletree-san-jose/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/jose-dt-doubletree-san-jose/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official location page lists the San Jose International Airport shuttle as available and complimentary, every 30 minutes, 5am-11p.",
+   "offers": [
+    "Complimentary airport shuttle (every 30 minutes, 5am-11p)",
+    "On-site self-parking",
+    "Secured parking listed as available"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking $32.00 per day on-site; valet and EV charging not available; secured parking available; parking details: “Visit Special Offers section for airport parking.”",
+   "visitNotes": "Hilton’s site did not allow automated retrieval on 2026-12-22, so the official page was read from its Internet Archive copy (2026-07-10); confirm current details with the hotel. The hotel is at the same address as QuikPark SJC. The page lists only the toll-free number +1-800-222-TREE, so no local phone is recorded.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "DoubleTree by Hilton Hotel San Jose official location page",
+     "url": "https://www.hilton.com/en/hotels/jose-dt-doubletree-san-jose/hotel-location/"
+    },
+    {
+     "label": "Internet Archive copy of the official location page (2026-07-10)",
+     "url": "https://web.archive.org/web/20260710074526/https://www.hilton.com/en/hotels/jose-dt-doubletree-san-jose/hotel-location/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Courtyard by Marriott San Jose Airport",
+   "area": "1471 North 4th Street, San Jose; the hotel lists Norman Y Mineta San Jose International Airport 1.7 miles from the property",
+   "address": "1471 North 4th Street, San Jose, CA 95112",
+   "phone": "+1 408-452-0200",
+   "website": "https://www.marriott.com/en-us/hotels/sjcya-courtyard-san-jose-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/sjcya-courtyard-san-jose-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page says: “Enjoy our complimentary airport shuttle service to/from San Jose International Airport (SJC). The shuttle operates every 30 minutes from 5:00 AM to 11:00 PM daily. Reservations are encouraged.” It lists the shuttle as complimentary and scheduled.",
+   "offers": [
+    "Complimentary scheduled airport shuttle (every 30 minutes, 5:00 AM to 11:00 PM daily)",
+    "On-site parking"
+   ],
+   "offersNotes": "As listed on the archived official page: on-site parking daily $15.00.",
+   "visitNotes": "Marriott’s site did not allow automated retrieval on 2026-12-22, so the official page was read from its Internet Archive copy (2026-03-11); confirm current details with the hotel. Check-in and parking-package terms were not stated.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "Courtyard by Marriott San Jose Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/sjcya-courtyard-san-jose-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-03-11)",
+     "url": "https://web.archive.org/web/20260311124155/https://www.marriott.com/en-us/hotels/sjcya-courtyard-san-jose-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Sonesta Select San Jose Airport",
+   "area": "1727 Technology Drive, San Jose; the hotel says it is located less than a mile from San Jose Airport",
+   "address": "1727 Technology Drive, San Jose, CA 95110",
+   "phone": "(408) 441-6111",
+   "website": "https://www.sonesta.com/sonesta-select/ca/san-jose/sonesta-select-san-jose-airport",
+   "bookingUrl": "https://www.sonesta.com/sonesta-select/ca/san-jose/sonesta-select-san-jose-airport",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official page lists “Free Airport Shuttle” among its hotel amenities and has a “Free Airport Shuttle Services” heading under Location & Transportation. Shuttle hours are not published on the page.",
+   "offers": [
+    "Free airport shuttle",
+    "Self-parking in a well-lit lot"
+   ],
+   "offersNotes": "As listed on 2026-12-22 on the official page: self-parking $3 USD hourly, $20 USD daily.",
+   "visitNotes": "Checked on the hotel’s official Sonesta page on 2026-12-22. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "Sonesta Select San Jose Airport official page",
+     "url": "https://www.sonesta.com/sonesta-select/ca/san-jose/sonesta-select-san-jose-airport"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Spark by Hilton San Jose Airport",
+   "area": "2585 Seaboard Ave, San Jose",
+   "address": "2585 Seaboard Ave, San Jose, CA 95131",
+   "phone": "+1 408-435-8800",
+   "website": "https://www.hilton.com/en/hotels/sjcpepe-spark-san-jose-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/sjcpepe-spark-san-jose-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official hotel-info page lists “Airport shuttle” as an amenity and lists the San Jose International Airport shuttle as available, complimentary, hotel airport shuttle.",
+   "offers": [
+    "Complimentary hotel airport shuttle",
+    "Complimentary self-parking",
+    "EV charging on-site"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking complimentary; valet not available; EV charging on-site; covered parking not available; in/out privileges available.",
+   "visitNotes": "Hilton’s site did not allow automated retrieval on 2026-12-22, so the official page was read from its Internet Archive copy (2025-10-17); confirm current details with the hotel. Check-in 3 pm, check-out 11 am on the archived page.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "Spark by Hilton San Jose Airport official hotel-info page",
+     "url": "https://www.hilton.com/en/hotels/sjcpepe-spark-san-jose-airport/hotel-info/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-10-17)",
+     "url": "https://web.archive.org/web/20251017021942/https://www.hilton.com/en/hotels/sjcpepe-spark-san-jose-airport/hotel-info/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn & Suites San Jose Airport",
+   "area": "2088 North First Street, San Jose; the archived official page lists San Jose International Airport 1 mile away",
+   "address": "2088 North First Street, San Jose, CA 95131",
+   "phone": null,
+   "website": "https://www.hilton.com/en/hotels/sjcnfhx-hampton-suites-san-jose-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/sjcnfhx-hampton-suites-san-jose-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official location page lists the airport shuttle as available, complimentary shuttle, for San Jose International Airport. Shuttle hours are not published on that page.",
+   "offers": [
+    "Complimentary airport shuttle",
+    "Complimentary on-site self-parking"
+   ],
+   "offersNotes": "As listed on the archived official page: self-parking complimentary on-site; valet, EV charging, secured and covered parking not available.",
+   "visitNotes": "Hilton’s site did not allow automated retrieval on 2026-12-22, so the official pages were read from Internet Archive copies (location page 2022-10-06; hotel-info page 2022-10-01). A July 2026 search excerpt of the Hilton page showed self-parking at $15.00 per day, so parking fees may have changed; confirm with the hotel. The archived pages list only the toll-free number, so no local phone is recorded.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-22",
+   "sources": [
+    {
+     "label": "Hampton Inn & Suites San Jose Airport official location page",
+     "url": "https://www.hilton.com/en/hotels/sjcnfhx-hampton-suites-san-jose-airport/hotel-location/"
+    },
+    {
+     "label": "Internet Archive copy of the official location page (2022-10-06)",
+     "url": "https://web.archive.org/web/20221006124527/https://www.hilton.com/en/hotels/sjcnfhx-hampton-suites-san-jose-airport/hotel-location/"
+    },
+    {
+     "label": "Internet Archive copy of the official hotel-info page (2022-10-01)",
+     "url": "https://web.archive.org/web/20221001060940/https://www.hilton.com/en/hotels/sjcnfhx-hampton-suites-san-jose-airport/hotel-info/"
+    }
+   ]
+  }
+ ]
+}
