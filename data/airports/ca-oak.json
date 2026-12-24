@@ -1,0 +1,561 @@
+{
+ "slug": "ca-oak",
+ "city": "Oakland",
+ "citySlug": "oak",
+ "state": "CA",
+ "stateName": "California",
+ "airportCode": "OAK",
+ "airportName": "Oakland San Francisco Bay Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-23",
+ "intro": "This page covers Oakland San Francisco Bay Airport’s (OAK) official parking: the Premier Lot (directly in front of the terminals, $40 maximum per 24 hours), the Hourly Lot ($36 maximum per 24 hours), the Daily Lot (5-8 minute walk, $26 maximum per 24 hours) and the Economy Lot (free shuttle, $18 maximum per 24 hours), with rates copied on December 23, 2026 from the airport’s official parking page. The airport says reservations can be made in any of the four lots and let reservation holders enter even when drive-up parking is sold out. Below are 8 nearby options: four off-airport shuttle lots on 98th Avenue and Hegenberger Road (AirPark Oakland, Expresso Airport Parking, Park ’N Fly by The Parking Spot, and Spring Park OAK) and four airport-area hotels whose official pages list an airport shuttle (Holiday Inn & Suites Oakland - Airport, which advertises a Park and Fly Package; Holiday Inn Express & Suites Oakland-Airport; Courtyard by Marriott Oakland Airport; and Hampton Inn & Suites Oakland Airport-Alameda). Hilton, Marriott and IHG pages did not allow automated retrieval on December 23, 2026, so hotel details partly come from Internet Archive copies of the official pages and should be confirmed with each hotel. Hilton Oakland Airport and Oakland Airport Executive Hotel could not be verified from an official page, so they are not listed. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://book.iflyoak.com/",
+ "officialLots": [
+  {
+   "name": "Premier Lot",
+   "category": "official",
+   "area": "Directly in front of the terminals",
+   "address": null,
+   "access": "Closest lot to the terminals; the airport directs drivers to stay in the left-hand lane on Bessie Coleman Drive/Airport Drive and follow the blue overhead signs to Premier Parking.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official OAK parking pages do not publish daily operating hours for this facility (checked 2026-12-23)."
+   },
+   "driveUpDailyMax": "$40 (after 2 hours) per 24-hour period",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$5 per 30 minutes",
+   "rateNotes": "Rates as listed on 2026-12-23 on the official OAK parking page, effective as of July 1, 2025; rates include City of Oakland Parking Tax. The official Parking FAQ says you can book in any of the four parking lots (Premier, Hourly, Daily, Economy), that reservations must be made at least 2 hours in advance, and that reservation holders can scan into their reserved lot even if drive-up parking is sold out. The FAQ also says OAK offers promotional rates exclusive to customers who reserve.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://book.iflyoak.com/",
+   "visitNotes": "The airport lists free electric vehicle charging in front of Terminal 2 near sections G2, J2 and K2, a security checkpoint fast pass dispensed when entering the Premier Lot, dedicated ADA spaces and call boxes for 24/7 assistance.",
+   "sources": [
+    {
+     "label": "Official OAK Parking Information page",
+     "url": "https://www.iflyoak.com/park/book-parking/"
+    },
+    {
+     "label": "Official OAK Parking FAQ",
+     "url": "https://www.iflyoak.com/park/frequently-asked-questions/"
+    }
+   ],
+   "rateAsOf": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Hourly Lot",
+   "category": "official",
+   "area": "Near the terminals; the airport calls it the second closest lot to the terminals",
+   "address": null,
+   "access": "Walk to the terminals; the airport directs drivers to stay in the far left-hand lane on Bessie Coleman Drive/Airport Drive and follow the blue overhead signs to Hourly and Daily Parking.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official OAK parking pages do not publish daily operating hours for this facility (checked 2026-12-23)."
+   },
+   "driveUpDailyMax": "$36 per 24-hour period",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$4 per 30 minutes",
+   "rateNotes": "Rates as listed on 2026-12-23 on the official OAK parking page, effective as of July 1, 2025; rates include City of Oakland Parking Tax. The airport describes it as short-term parking charged in 30-minute increments. The official Parking FAQ says you can book in any of the four parking lots (Premier, Hourly, Daily, Economy), that reservations must be made at least 2 hours in advance, and that reservation holders can scan into their reserved lot even if drive-up parking is sold out. The FAQ also says OAK offers promotional rates exclusive to customers who reserve.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://book.iflyoak.com/",
+   "visitNotes": "Dedicated ADA and special needs spaces; call boxes for 24/7 assistance.",
+   "sources": [
+    {
+     "label": "Official OAK Parking Information page",
+     "url": "https://www.iflyoak.com/park/book-parking/"
+    },
+    {
+     "label": "Official OAK Parking FAQ",
+     "url": "https://www.iflyoak.com/park/frequently-asked-questions/"
+    }
+   ],
+   "rateAsOf": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Daily Lot",
+   "category": "official",
+   "area": "Long-term lot with a 5-8 minute walk to either terminal",
+   "address": null,
+   "access": "Walk: the airport says protected walkways lead to either terminal in a 5-8 minute, flat walk. Quick Gate license plate recognition access is for reservations only.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official OAK parking pages do not publish daily operating hours for this facility (checked 2026-12-23)."
+   },
+   "driveUpDailyMax": "$26 (after 2 hours) per 24-hour period",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$4 per 30 minutes",
+   "rateNotes": "Rates as listed on 2026-12-23 on the official OAK parking page, effective as of July 1, 2025; rates include City of Oakland Parking Tax. The airport invites drivers to book online for discounted rates. The official Parking FAQ says you can book in any of the four parking lots (Premier, Hourly, Daily, Economy), that reservations must be made at least 2 hours in advance, and that reservation holders can scan into their reserved lot even if drive-up parking is sold out. The FAQ also says OAK offers promotional rates exclusive to customers who reserve.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://book.iflyoak.com/",
+   "visitNotes": "The airport lists free electric vehicle charging in section L6. The Parking FAQ says reservations can be booked for up to 30 days.",
+   "sources": [
+    {
+     "label": "Official OAK Parking Information page",
+     "url": "https://www.iflyoak.com/park/book-parking/"
+    },
+    {
+     "label": "Official OAK Parking FAQ",
+     "url": "https://www.iflyoak.com/park/frequently-asked-questions/"
+    }
+   ],
+   "rateAsOf": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Economy Lot",
+   "category": "official",
+   "area": "Long-term lot with a free shuttle to either terminal; the airport calls it the most affordable long-term lot",
+   "address": null,
+   "access": "Free shuttle buses depart from 7 shuttle stops every 15-20 minutes; the airport lists 510-563-3890 for on-demand shuttle service between 2:00 and 5:00 AM. The Parking FAQ says shuttles arrive every 15 minutes between 5am and 2am and to call the number in the shuttle shelter for a Night Shuttle between 2am and 5am; the lot is also within walking distance of both terminals.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official OAK parking pages do not publish daily operating hours for this facility (checked 2026-12-23)."
+   },
+   "driveUpDailyMax": "$18 (after 2 hours) per 24-hour period",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$3 per 30 minutes",
+   "rateNotes": "Rates as listed on 2026-12-23 on the official OAK parking page, effective as of July 1, 2025; rates include City of Oakland Parking Tax. The airport invites drivers to book online for discounted rates. The official Parking FAQ says you can book in any of the four parking lots (Premier, Hourly, Daily, Economy), that reservations must be made at least 2 hours in advance, and that reservation holders can scan into their reserved lot even if drive-up parking is sold out. The FAQ also says OAK offers promotional rates exclusive to customers who reserve.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://book.iflyoak.com/",
+   "visitNotes": "The airport lists 2 free EV chargers in section M1.",
+   "sources": [
+    {
+     "label": "Official OAK Parking Information page",
+     "url": "https://www.iflyoak.com/park/book-parking/"
+    },
+    {
+     "label": "Official OAK Parking FAQ",
+     "url": "https://www.iflyoak.com/park/frequently-asked-questions/"
+    }
+   ],
+   "rateAsOf": "2026-12-23",
+   "lastChecked": "2026-12-23"
+  }
+ ],
+ "listings": [
+  {
+   "name": "AirPark Oakland",
+   "category": "offsite",
+   "area": "98th Avenue, Oakland, near Oakland International Airport",
+   "address": "111 98th Ave, Oakland, CA 94621",
+   "phone": "(510) 568-1221",
+   "website": "https://www.airpark.com/oakland/",
+   "bookingUrl": "https://www.airpark.com/oakland/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator's Oakland pages do not publish lot hours as a daily table. They describe the lot as 24/7 monitored with on-site staff and say the shuttle operates 24 hours a day, 7 days a week."
+   },
+   "shuttle": "Every AirPark reservation includes complimentary 24/7 shuttle service, with pickup at the lot and drop-off at the terminal. Returning travelers are collected curbside at designated pickup areas at Oakland airport. Luggage assistance is available.",
+   "offers": [
+    "Complimentary 24/7 shuttle",
+    "24/7 surveillance and on-site staff",
+    "Short-term, long-term and economy parking options",
+    "Frequent Parker Club",
+    "Car wash"
+   ],
+   "offersNotes": "The reservation form states: \"I acknowledge valet may be required during peak periods or holidays at no extra cost. Reservation does not guarantee self-parking stall.\"",
+   "visitNotes": "Checked on the operator's own site on 2026-12-23.",
+   "feeNotes": "The operator's FAQ says AirPark OAK parking is $15 per day, or $90 for a seven-day stay with the seventh day free (as listed on 2026-12-23).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "AirPark Oakland home page",
+     "url": "https://www.airpark.com/oakland/"
+    },
+    {
+     "label": "AirPark Oakland shuttle services page",
+     "url": "https://www.airpark.com/oakland/shuttle-services/"
+    }
+   ]
+  },
+  {
+   "name": "Expresso Airport Parking (Express Park Fly)",
+   "category": "offsite",
+   "area": "98th Avenue, Oakland; the operator says it is approximately one mile from Oakland International Airport, a quick five-minute shuttle ride",
+   "address": "195 98th Ave, Oakland, CA 94603",
+   "phone": "510 633 9917",
+   "website": "https://www.expressoparking.com/",
+   "bookingUrl": "https://www.expressoparking.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The operator's contact page says the facility is open and an attendant is on site 24/7/365, and shuttle services run 24 hours a day."
+   },
+   "shuttle": "The operator says its shuttle leaves the facility approximately every 10 minutes, 24 hours a day, and that the designated shuttle drop-off and pick-up area at the airport is curb 4F. A bus with a lift is available for powered wheelchairs and mobility scooters.",
+   "offers": [
+    "Self-serve parking",
+    "Shuttle to and from OAK about every 10 minutes, 24 hours a day",
+    "Handicapped parking spaces and a lift-equipped bus",
+    "Big Shots 2.0 rewards program"
+   ],
+   "offersNotes": "The FAQ says reservations are not required but recommended during peak periods, and that the facility is credit/debit card only; cash is not accepted.",
+   "visitNotes": "Operated by Propark Mobility, per the operator's site. Checked on 2026-12-23.",
+   "feeNotes": "The home page advertises \"Outdoor Parking Starting At $12.95\" and a \"7 Day Parking Special $79\", with taxes and fees not included (as listed on 2026-12-23). The FAQ says partial days are charged hourly until the daily rate is reached, with a grace period of up to 60 minutes.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": true,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "Expresso Airport Parking home page",
+     "url": "https://www.expressoparking.com/"
+    },
+    {
+     "label": "Expresso Airport Parking FAQ",
+     "url": "https://www.expressoparking.com/faq/"
+    },
+    {
+     "label": "Expresso Airport Parking contact page",
+     "url": "https://www.expressoparking.com/contact/"
+    },
+    {
+     "label": "Expresso Airport Parking About page",
+     "url": "https://www.expressoparking.com/about/"
+    }
+   ]
+  },
+  {
+   "name": "Park 'N Fly by The Parking Spot (OAK)",
+   "category": "offsite",
+   "area": "82 98th Avenue, Oakland, off I-880 on 98th Avenue, just before the Hilton Oakland Airport; the operator lists it as 1.2 miles to OAK",
+   "address": "82 98th Ave., Oakland, CA 94603",
+   "phone": "510-633-0889",
+   "website": "https://www.theparkingspot.com/locations/oakland",
+   "bookingUrl": "https://www.theparkingspot.com/locations/oakland",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The location page does not publish lot hours."
+   },
+   "shuttle": "The shuttle picks you up at your vehicle or meets you at the shuttle pickup location; the operator's app shows where the shuttle is. Shuttle hours are not published on the location page.",
+   "offers": [
+    "Uncovered parking",
+    "Covered parking",
+    "Premium uncovered parking (first dropped off on return)",
+    "QR-code entry",
+    "Shuttle pickup at your vehicle"
+   ],
+   "offersNotes": "Directions on the location page: located off I-880 on 98th Avenue.",
+   "visitNotes": "Read on 2026-12-23 through a fetch tool because the site did not allow direct automated retrieval. Park N Fly has combined with The Parking Spot.",
+   "feeNotes": "The location page says uncovered parking starts at $8.95 per day, no promo code needed (as listed on 2026-12-23).",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "Park 'N Fly by The Parking Spot Oakland location page",
+     "url": "https://www.theparkingspot.com/locations/oakland"
+    },
+    {
+     "label": "The Parking Spot location info: addresses and phone numbers",
+     "url": "https://support.theparkingspot.com/hc/en-us/articles/34874163428759-Location-Info-Addresses-Phone-Numbers"
+    }
+   ]
+  },
+  {
+   "name": "Spring Park OAK",
+   "category": "offsite",
+   "area": "Hegenberger Road, Oakland, near Oakland International Airport",
+   "address": "250 Hegenberger Rd, Oakland, CA 94621",
+   "phone": "(510) 333 - 6603",
+   "website": "https://springparkoak.com/",
+   "bookingUrl": "https://springparkoak.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The operator's home page does not publish lot hours."
+   },
+   "shuttle": "The operator says its airport shuttle is completely free for all customers and runs frequently; when you return, call the shuttle number and the driver picks you up at the designated airport shuttle pickup area.",
+   "offers": [
+    "Self-parking (keep your keys)",
+    "Valet parking",
+    "Free airport shuttle",
+    "Well-lit, monitored lot"
+   ],
+   "offersNotes": "Reservations are highly recommended to guarantee a space, per the operator's FAQ.",
+   "visitNotes": "Checked on the operator's own site on 2026-12-23.",
+   "feeNotes": "No dated daily rate is published on the home page; check the reservation tool.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": true,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "Spring Park OAK home page",
+     "url": "https://springparkoak.com/"
+    }
+   ]
+  },
+  {
+   "name": "Holiday Inn & Suites Oakland - Airport (Park and Fly Package)",
+   "category": "hotel",
+   "area": "Hegenberger Road, Oakland; the hotel says it is about 1.2 miles from Oakland International Airport",
+   "address": "77 Hegenberger Rd, Oakland, CA 94621",
+   "phone": "510-638-7777",
+   "website": "https://www.hisuitesoaklandairport.com/",
+   "bookingUrl": "https://www.hisuitesoaklandairport.com/oakland-hotel-deals/park-fly-package-oakland/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel's own site says it offers complimentary 24-hour airport shuttle service. An archived IHG page for the same hotel (December 2026) says the shuttle to OAK runs on a 24 hour schedule for a one time fee of $10.00 and that the hotel does not offer free airport shuttle service, so confirm the shuttle fee with the hotel.",
+   "offers": [
+    "Park and Fly Package: one night, free on-site parking for up to 7 days, and 24-hour airport shuttle",
+    "$10 parking fee per day after 7 days"
+   ],
+   "offersNotes": "Package details as listed on the hotel's own Park & Fly Package page on 2026-12-23.",
+   "visitNotes": "IHG's site did not allow automated retrieval, so IHG details come from Internet Archive copies (directions page 2025-12-28; hotel page 2026-12-03). The archived IHG directions page lists parking for registered guests only at a daily parking fee of $20.00.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "Holiday Inn & Suites Oakland - Airport Park & Fly Package page",
+     "url": "https://www.hisuitesoaklandairport.com/oakland-hotel-deals/park-fly-package-oakland/"
+    },
+    {
+     "label": "Holiday Inn & Suites Oakland - Airport official site",
+     "url": "https://www.hisuitesoaklandairport.com/"
+    },
+    {
+     "label": "Internet Archive copy of the IHG directions page (2025-12-28)",
+     "url": "https://web.archive.org/web/20251228010914/https://www.ihg.com/holidayinn/hotels/us/en/oakland/sfohs/hoteldetail/directions"
+    },
+    {
+     "label": "Internet Archive copy of the IHG hotel page (2026-12-03)",
+     "url": "https://web.archive.org/web/20261203222723/https://www.ihg.com/holidayinn/hotels/us/en/oakland/sfohs/hoteldetail"
+    }
+   ]
+  },
+  {
+   "name": "Holiday Inn Express & Suites Oakland-Airport",
+   "category": "hotel",
+   "area": "Airport Access Road, Oakland",
+   "address": "66 Airport Access Road, Oakland, CA 94603",
+   "phone": "+1-510-5694400",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/oakland/sfooa/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/oakland/sfooa/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived IHG directions page says the hotel OAK airport shuttle is available upon request from 4:00 AM to 1:00 AM (next day), daily, and that a $10 shuttle fee applies between the hotel and OAK Airport or the rental car center. Pickups are at Terminal 1 (4B) and Terminal 2 (4G).",
+   "offers": [
+    "Airport shuttle on request, 4:00 AM to 1:00 AM ($10 fee)",
+    "Secure outdoor parking with cameras, controlled access"
+   ],
+   "offersNotes": "Archived IHG page: parking at a charge of 20 USD; secure outdoor parking with cameras at $20/day; parking includes in/out privileges (as listed on the archived page).",
+   "visitNotes": "IHG's site did not allow automated retrieval on 2026-12-23, so details come from an Internet Archive copy of the official directions page (2026-05-21); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "Holiday Inn Express & Suites Oakland-Airport official directions page",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/oakland/sfooa/hoteldetail/directions"
+    },
+    {
+     "label": "Internet Archive copy of the official directions page (2026-05-21)",
+     "url": "https://web.archive.org/web/20260521172201/https://www.ihg.com/holidayinnexpress/hotels/us/en/oakland/sfooa/hoteldetail/directions"
+    }
+   ]
+  },
+  {
+   "name": "Courtyard by Marriott Oakland Airport",
+   "category": "hotel",
+   "area": "Hegenberger Road, Oakland; the hotel lists Oakland International Airport as 1.8 miles away",
+   "address": "350 Hegenberger Road, Oakland, CA 94621",
+   "phone": "+1 510-568-7600",
+   "website": "https://www.marriott.com/en-us/hotels/oakap-courtyard-oakland-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/oakap-courtyard-oakland-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Oakland International Airport shuttle as \"Complimentary Scheduled\". Shuttle hours and frequency are not published on that page.",
+   "offers": [
+    "Complimentary scheduled airport shuttle",
+    "On-site parking",
+    "Long term parking listed"
+   ],
+   "offersNotes": "Archived official page: on-site parking daily $20.00; long term parking listed (as listed on the archived page). The page says the hotel does not have electric vehicle charging stations.",
+   "visitNotes": "Marriott's site did not allow automated retrieval on 2026-12-23, so details come from an Internet Archive copy of the official overview page (2026-06-08); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "Courtyard by Marriott Oakland Airport official overview page",
+     "url": "https://www.marriott.com/en-us/hotels/oakap-courtyard-oakland-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official overview page (2026-06-08)",
+     "url": "https://web.archive.org/web/20260608145730/https://www.marriott.com/en-us/hotels/oakap-courtyard-oakland-airport/overview/"
+    }
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Oakland Airport-Alameda",
+   "category": "hotel",
+   "area": "Harbor Bay Parkway, Alameda; the hotel lists Oakland International Airport as 1 mile away",
+   "address": "1700 Harbor Bay Parkway, Alameda, CA 94502",
+   "phone": "+1 510-521-4500",
+   "website": "https://www.hilton.com/en/hotels/oakamhx-hampton-suites-oakland-airport-alameda/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/oakamhx-hampton-suites-oakland-airport-alameda/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Oakland International Airport shuttle as available, fee applies, airport shuttle est. $10. Shuttle hours are not published on that page.",
+   "offers": [
+    "Airport shuttle (fee applies, est. $10)",
+    "On-site self-parking",
+    "EV charging on-site"
+   ],
+   "offersNotes": "Archived official page: self-parking on-site $20.00 per day; valet parking not available; EV charging on-site (as listed on the archived page).",
+   "visitNotes": "Hilton's site did not allow automated retrieval on 2026-12-23, so details come from an Internet Archive copy of the official hotel page (2026-06-11); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-23",
+   "sources": [
+    {
+     "label": "Hampton Inn & Suites Oakland Airport-Alameda official page",
+     "url": "https://www.hilton.com/en/hotels/oakamhx-hampton-suites-oakland-airport-alameda/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-06-11)",
+     "url": "https://web.archive.org/web/20260611044934/https://www.hilton.com/en/hotels/oakamhx-hampton-suites-oakland-airport-alameda/"
+    }
+   ]
+  }
+ ]
+}
