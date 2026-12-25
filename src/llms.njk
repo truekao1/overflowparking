@@ -1,0 +1,29 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+Airport pages list official on-airport lots and verified off-airport shuttle lots, with published daily rates and the date they were checked. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/overflowparking/): overview and the full list of airports covered
+- [Airport parking full: what to do and where to park instead](https://truekao1.github.io/overflowparking/guides/airport-parking-full-what-to-do-and-where-to-park-instead/)
+- [About {{site.name | safe}}](https://truekao1.github.io/overflowparking/about/): how listings are chosen and checked
+
+## Airports
+
+{% for a in airports %}- [{{a.airportCode | safe}} {{a.airportName | safe}} ({{a.city | safe}}, {{a.state | safe}})](https://truekao1.github.io/overflowparking/{{ a.state | lower }}/{{ a.citySlug }}/){% if a.lastUpdated %} - updated {{a.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [EarlyFlightRide](https://truekao1.github.io/earlyflightride/): getting to the airport for a 4 to 6 a.m. flight
+- [RentalCarSoldOut](https://truekao1.github.io/rentalcarsoldout/): airport rental counters, late hours, and backups when cars are gone
+- [LuggageLater](https://truekao1.github.io/luggagelater/): where to leave bags between checkout and a flight or train
+- [BabyGearOnArrival](https://truekao1.github.io/babygearonarrival/): renting cribs, car seats, and strollers at your destination
