@@ -1,0 +1,628 @@
+{
+ "slug": "ca-smf",
+ "city": "Sacramento",
+ "citySlug": "smf",
+ "state": "CA",
+ "stateName": "California",
+ "airportCode": "SMF",
+ "airportName": "Sacramento International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-24",
+ "intro": "This page covers Sacramento International Airport’s (SMF) official parking: Garage 1 (covered, pedestrian bridges to both terminals, $28 maximum per 24 hours), the Daily Lot (shuttle every 15–20 minutes, $19 maximum per 24 hours) and the South, East and West Economy lots (shuttle every 25–30 minutes, $14 maximum per 24 hours), with rates copied on December 24, 2026 from the airport’s official parking page. The airport also lists Garage 2 as now open, west of Terminal B, but does not publish a rate for it on that page, so it is not listed separately. The airport says all parking is first-come, first-served and reservations are not available. We did not find independent off-airport shuttle lots with their own websites for SMF, so the 9 nearby options below are airport-area hotels in Natomas and Woodland whose official pages list an airport shuttle: Holiday Inn Express & Suites Sacramento Airport Natomas (Park, Stay, & GO!), Homewood Suites by Hilton Sacramento Airport-Natomas, Hampton Inn & Suites Sacramento-Airport-Natomas, Aloft Sacramento Airport Natomas, TownePlace Suites Sacramento Airport Natomas, Four Points by Sheraton Sacramento International Airport, Courtyard Sacramento Airport Natomas (Park & Fly rate available), Element Sacramento Airport, and Fairfield Inn & Suites Sacramento Airport Woodland (Park & Fly Package). Hotel brand sites did not allow automated retrieval on December 24, 2026, so hotel details come from Internet Archive copies of the official pages and should be confirmed with each hotel. SpringHill Suites Sacramento Natomas, Residence Inn Sacramento Airport Natomas and Fairfield Inn & Suites Sacramento Airport Natomas say on their archived official pages that they do not provide shuttle service, so they are not listed. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://flysmf.gov/to-and-from/parking",
+ "officialLots": [
+  {
+   "name": "Garage 1",
+   "category": "official",
+   "area": "Covered parking for Terminals A and B, with pedestrian bridges",
+   "address": null,
+   "access": "Walk to the terminals: pedestrian bridges on the 3rd floor to Terminal A and on the 5th floor to Terminal B. The airport says shuttle service is not provided within the garage.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SMF parking page does not publish daily operating hours for this facility (checked 2026-12-24)."
+   },
+   "driveUpDailyMax": "$28 per 24-hour period (after 3 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$2 per 30 minutes or portion thereof, until passing 3 hours",
+   "rateNotes": "Rates as listed on 2026-12-24 on the official SMF parking page. The same page’s FAQ, in its long-term parking answer, still gives older figures (Daily Lot $14 per day, Economy Lot $12 per day); we use the rates in the lot sections, which match the airport’s September 17, 2026 announcement of the new rates ($28 garage, $19 Daily Lot, $14 Economy). The airport says all SMF parking is first-come, first-served and reservations are not available; its September 17, 2026 release says parking reservations are planned to begin in 2027. Lots may fill and close during peak times, and drivers are then directed to another open lot at its posted rate.",
+   "heightRestriction": "Vertical clearance in Garage 1 is 8 feet 2 inches.",
+   "reservationRequired": false,
+   "bookingUrl": "https://flysmf.gov/to-and-from/parking",
+   "visitNotes": "Covered parking. EV charging stations are available near the Terminal A and Terminal B elevators; the FAQ says use of charging stations is free and standard parking fees apply. The airport’s parking page also lists Garage 2 (now open), 5,500 parking spaces west of Terminal B, but does not publish a rate for it, so Garage 2 is not listed separately.",
+   "sources": [
+    {
+     "label": "Official SMF Parking page",
+     "url": "https://flysmf.gov/to-and-from/parking"
+    },
+    {
+     "label": "SMF news release on parking rate changes (September 17, 2026)",
+     "url": "https://flysmf.gov/articles/smf-parking-rate-changes-support-new-garage-and-customer-improvements"
+    }
+   ],
+   "rateAsOf": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Daily Lot",
+   "category": "official",
+   "area": "On Airport Boulevard, prior to the entrance to the garage; the airport groups it with the garage as close parking",
+   "address": null,
+   "access": "Airport shuttle operates every 15–20 minutes. The FAQ says the airport provides free shuttle service 24 hours a day to and from the Daily Lot and the Economy Lot.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SMF parking page does not publish daily operating hours for this facility (checked 2026-12-24)."
+   },
+   "driveUpDailyMax": "$19 per 24-hour period (after 3 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$2 per 30 minutes or portion thereof, until passing 3 hours",
+   "rateNotes": "Rates as listed on 2026-12-24 on the official SMF parking page. Vehicles longer than 21 feet are charged double the posted rate. The same page’s FAQ, in its long-term parking answer, still gives older figures (Daily Lot $14 per day, Economy Lot $12 per day); we use the rates in the lot sections, which match the airport’s September 17, 2026 announcement of the new rates ($28 garage, $19 Daily Lot, $14 Economy). The airport says all SMF parking is first-come, first-served and reservations are not available; its September 17, 2026 release says parking reservations are planned to begin in 2027. Lots may fill and close during peak times, and drivers are then directed to another open lot at its posted rate.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flysmf.gov/to-and-from/parking",
+   "visitNotes": "Four Level 2 EV chargers and one paddle charger available.",
+   "sources": [
+    {
+     "label": "Official SMF Parking page",
+     "url": "https://flysmf.gov/to-and-from/parking"
+    },
+    {
+     "label": "SMF news release on parking rate changes (September 17, 2026)",
+     "url": "https://flysmf.gov/articles/smf-parking-rate-changes-support-new-garage-and-customer-improvements"
+    }
+   ],
+   "rateAsOf": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "South Economy Lot",
+   "category": "official",
+   "area": "South of the airport roadway system. The airport describes the East, South, and West Economy lots as its most affordable long-term option.",
+   "address": null,
+   "access": "Economy lots require shuttle access and have no pedestrian walkway to the terminals. Shuttle runs every 25–30 minutes; the airport says to allow up to 60 minutes from parking to terminal arrival. The FAQ says the airport provides free shuttle service 24 hours a day to and from the Economy Lot.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SMF parking page does not publish daily operating hours for this facility (checked 2026-12-24)."
+   },
+   "driveUpDailyMax": "$14 per 24-hour period (after 3 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$2 per 30 minutes or portion thereof, until passing 3 hours",
+   "rateNotes": "Rates as listed on 2026-12-24 on the official SMF parking page. The same page’s FAQ, in its long-term parking answer, still gives older figures (Daily Lot $14 per day, Economy Lot $12 per day); we use the rates in the lot sections, which match the airport’s September 17, 2026 announcement of the new rates ($28 garage, $19 Daily Lot, $14 Economy). The airport says all SMF parking is first-come, first-served and reservations are not available; its September 17, 2026 release says parking reservations are planned to begin in 2027. Lots may fill and close during peak times, and drivers are then directed to another open lot at its posted rate. When the Economy Lot fills and closes, the FAQ says customers are directed to the Daily Lot and pay the posted rate.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flysmf.gov/to-and-from/parking",
+   "visitNotes": "EV charging: not available.",
+   "sources": [
+    {
+     "label": "Official SMF Parking page",
+     "url": "https://flysmf.gov/to-and-from/parking"
+    },
+    {
+     "label": "SMF news release on parking rate changes (September 17, 2026)",
+     "url": "https://flysmf.gov/articles/smf-parking-rate-changes-support-new-garage-and-customer-improvements"
+    }
+   ],
+   "rateAsOf": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "East Economy Lot",
+   "category": "official",
+   "area": "East of the terminals near Airport Boulevard. The airport describes the East, South, and West Economy lots as its most affordable long-term option.",
+   "address": null,
+   "access": "Economy lots require shuttle access and have no pedestrian walkway to the terminals. Shuttle runs every 25–30 minutes; the airport says to allow up to 60 minutes from parking to terminal arrival. The FAQ says the airport provides free shuttle service 24 hours a day to and from the Economy Lot.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SMF parking page does not publish daily operating hours for this facility (checked 2026-12-24)."
+   },
+   "driveUpDailyMax": "$14 per 24-hour period (after 3 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$2 per 30 minutes or portion thereof, until passing 3 hours",
+   "rateNotes": "Rates as listed on 2026-12-24 on the official SMF parking page. The same page’s FAQ, in its long-term parking answer, still gives older figures (Daily Lot $14 per day, Economy Lot $12 per day); we use the rates in the lot sections, which match the airport’s September 17, 2026 announcement of the new rates ($28 garage, $19 Daily Lot, $14 Economy). The airport says all SMF parking is first-come, first-served and reservations are not available; its September 17, 2026 release says parking reservations are planned to begin in 2027. Lots may fill and close during peak times, and drivers are then directed to another open lot at its posted rate. When the Economy Lot fills and closes, the FAQ says customers are directed to the Daily Lot and pay the posted rate.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flysmf.gov/to-and-from/parking",
+   "visitNotes": "EV charging: not available.",
+   "sources": [
+    {
+     "label": "Official SMF Parking page",
+     "url": "https://flysmf.gov/to-and-from/parking"
+    },
+    {
+     "label": "SMF news release on parking rate changes (September 17, 2026)",
+     "url": "https://flysmf.gov/articles/smf-parking-rate-changes-support-new-garage-and-customer-improvements"
+    }
+   ],
+   "rateAsOf": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "West Economy Lot",
+   "category": "official",
+   "area": "West of the terminals along Airport Boulevard. The airport describes the East, South, and West Economy lots as its most affordable long-term option.",
+   "address": null,
+   "access": "Economy lots require shuttle access and have no pedestrian walkway to the terminals. Shuttle runs every 25–30 minutes; the airport says to allow up to 60 minutes from parking to terminal arrival. The FAQ says the airport provides free shuttle service 24 hours a day to and from the Economy Lot.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official SMF parking page does not publish daily operating hours for this facility (checked 2026-12-24)."
+   },
+   "driveUpDailyMax": "$14 per 24-hour period (after 3 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "$2 per 30 minutes or portion thereof, until passing 3 hours",
+   "rateNotes": "Rates as listed on 2026-12-24 on the official SMF parking page. The same page’s FAQ, in its long-term parking answer, still gives older figures (Daily Lot $14 per day, Economy Lot $12 per day); we use the rates in the lot sections, which match the airport’s September 17, 2026 announcement of the new rates ($28 garage, $19 Daily Lot, $14 Economy). The airport says all SMF parking is first-come, first-served and reservations are not available; its September 17, 2026 release says parking reservations are planned to begin in 2027. Lots may fill and close during peak times, and drivers are then directed to another open lot at its posted rate. When the Economy Lot fills and closes, the FAQ says customers are directed to the Daily Lot and pay the posted rate.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flysmf.gov/to-and-from/parking",
+   "visitNotes": "EV charging: not available.",
+   "sources": [
+    {
+     "label": "Official SMF Parking page",
+     "url": "https://flysmf.gov/to-and-from/parking"
+    },
+    {
+     "label": "SMF news release on parking rate changes (September 17, 2026)",
+     "url": "https://flysmf.gov/articles/smf-parking-rate-changes-support-new-garage-and-customer-improvements"
+    }
+   ],
+   "rateAsOf": "2026-12-24",
+   "lastChecked": "2026-12-24"
+  }
+ ],
+ "listings": [
+  {
+   "name": "Holiday Inn Express & Suites Sacramento Airport Natomas (Park, Stay, & GO!)",
+   "category": "hotel",
+   "area": "Advantage Way, Natomas; IHG says the hotel is approximately 4 miles from SMF",
+   "address": "2981 Advantage Way, Sacramento, CA 95834",
+   "phone": null,
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/sacramento/sacdp/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/sacramento/sacdp/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page promotes a free airport shuttle with its Park, Stay, & Go rate for flights out of SMF. Shuttle times are first come, first served and are scheduled on the day of arrival. The page’s FAQ separately says there is not a complimentary local area shuttle.",
+   "offers": [
+    "Park, Stay, & GO! rate with free airport shuttle and 2 weeks of free parking (1 car per reservation)",
+    "Free breakfast"
+   ],
+   "offersNotes": "Package terms as described on the archived official page.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-12-05); confirm current details with the hotel. The page does not publish a phone number in the text we reviewed.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Holiday Inn Express & Suites Sacramento Airport Natomas official page",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/sacramento/sacdp/hoteldetail"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-12-05)",
+     "url": "https://web.archive.org/web/20261205124047/https://www.ihg.com/holidayinnexpress/hotels/us/en/sacramento/sacdp/hoteldetail"
+    }
+   ]
+  },
+  {
+   "name": "Homewood Suites by Hilton Sacramento Airport-Natomas",
+   "category": "hotel",
+   "area": "Advantage Way, Natomas; the archived Hilton page lists Sacramento International Airport 3 miles away",
+   "address": "3001 Advantage Way, Sacramento, CA 95834",
+   "phone": "+1 916-263-9510",
+   "website": "https://www.hilton.com/en/hotels/saccahw-homewood-suites-sacramento-airport-natomas/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/saccahw-homewood-suites-sacramento-airport-natomas/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle as available and complimentary. Shuttle hours are not published on that page.",
+   "offers": [
+    "Complimentary airport shuttle",
+    "Complimentary self-parking",
+    "EV charging on-site (120V)"
+   ],
+   "offersNotes": "Archived official page: self-parking complimentary; valet parking not available; covered parking not available.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-01-18); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Homewood Suites by Hilton Sacramento Airport-Natomas official page",
+     "url": "https://www.hilton.com/en/hotels/saccahw-homewood-suites-sacramento-airport-natomas/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-01-18)",
+     "url": "https://web.archive.org/web/20260118224928/https://www.hilton.com/en/hotels/saccahw-homewood-suites-sacramento-airport-natomas/"
+    }
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Sacramento-Airport-Natomas",
+   "category": "hotel",
+   "area": "Advantage Way, Natomas, near I-5 and Del Paso Road; the archived Hilton page lists Sacramento International Airport 4 miles away",
+   "address": "3021 Advantage Way, Sacramento, CA 95834",
+   "phone": "+1 916-928-5700",
+   "website": "https://www.hilton.com/en/hotels/sacnnhx-hampton-suites-sacramento-airport-natomas/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/sacnnhx-hampton-suites-sacramento-airport-natomas/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle as available and complimentary. Shuttle hours are not published on that page.",
+   "offers": [
+    "Complimentary airport shuttle",
+    "Complimentary self-parking",
+    "EV charging on-site"
+   ],
+   "offersNotes": "Archived official page: self-parking complimentary; valet parking not available; covered parking not available.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-03-17); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Hampton Inn & Suites Sacramento-Airport-Natomas official page",
+     "url": "https://www.hilton.com/en/hotels/sacnnhx-hampton-suites-sacramento-airport-natomas/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-03-17)",
+     "url": "https://web.archive.org/web/20260317130534/https://www.hilton.com/en/hotels/sacnnhx-hampton-suites-sacramento-airport-natomas/"
+    }
+   ]
+  },
+  {
+   "name": "Aloft Sacramento Airport Natomas",
+   "category": "hotel",
+   "area": "Advantage Way, Natomas; the archived Marriott page lists SMF 5.4 miles from the property",
+   "address": "3041 Advantage Way, Sacramento, CA 95834",
+   "phone": "+1 916-618-0102",
+   "website": "https://www.marriott.com/en-us/hotels/smfnn-aloft-sacramento-airport-natomas/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/smfnn-aloft-sacramento-airport-natomas/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle as complimentary, reservation required, +1 916-618-0102. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary airport shuttle (reservation required)",
+    "Complimentary on-site parking",
+    "Electric car charging station"
+   ],
+   "offersNotes": "Archived official page lists complimentary on-site parking and an electric car charging station.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-01-17); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Aloft Sacramento Airport Natomas official page",
+     "url": "https://www.marriott.com/en-us/hotels/smfnn-aloft-sacramento-airport-natomas/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-01-17)",
+     "url": "https://web.archive.org/web/20260117171212/https://www.marriott.com/en-us/hotels/smfnn-aloft-sacramento-airport-natomas/overview/"
+    }
+   ]
+  },
+  {
+   "name": "TownePlace Suites by Marriott Sacramento Airport Natomas",
+   "category": "hotel",
+   "area": "East Commerce Way, Natomas; the archived Marriott page lists SMF 7.5 miles from the property",
+   "address": "4090 East Commerce Way, Sacramento, CA 95834",
+   "phone": "+1 916-419-8811",
+   "website": "https://www.marriott.com/en-us/hotels/sacta-towneplace-suites-sacramento-airport-natomas/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/sacta-towneplace-suites-sacramento-airport-natomas/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle as complimentary and scheduled, +1 916-419-8811. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary scheduled airport shuttle",
+    "Complimentary on-site parking",
+    "Electric car charging station"
+   ],
+   "offersNotes": "Archived official page lists complimentary on-site parking and an electric car charging station.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-01-22); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "TownePlace Suites Sacramento Airport Natomas official page",
+     "url": "https://www.marriott.com/en-us/hotels/sacta-towneplace-suites-sacramento-airport-natomas/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-01-22)",
+     "url": "https://web.archive.org/web/20260122045107/https://www.marriott.com/en-us/hotels/sacta-towneplace-suites-sacramento-airport-natomas/overview/"
+    }
+   ]
+  },
+  {
+   "name": "Four Points by Sheraton Sacramento International Airport",
+   "category": "hotel",
+   "area": "Duckhorn Drive, Natomas; the archived Marriott page lists SMF 5.8 miles from the property",
+   "address": "4900 Duckhorn Drive, Sacramento, CA 95834",
+   "phone": "+1 916-263-9000",
+   "website": "https://www.marriott.com/en-us/hotels/sacfp-four-points-sacramento-international-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/sacfp-four-points-sacramento-international-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle as complimentary, $0.00 round trip, on request, +1 916-263-9000. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary airport shuttle (on request)",
+    "On-site self-parking",
+    "Long-term parking listed"
+   ],
+   "offersNotes": "Archived official page lists on-site parking and long-term parking. No EV charging, per the archived page.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-07-18); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "feeNotes": "On-site self-parking $15.00 per day (as listed on the archived official page).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Four Points by Sheraton Sacramento International Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/sacfp-four-points-sacramento-international-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-07-18)",
+     "url": "https://web.archive.org/web/20260718025204/https://www.marriott.com/en-us/hotels/sacfp-four-points-sacramento-international-airport/overview/"
+    }
+   ]
+  },
+  {
+   "name": "Courtyard by Marriott Sacramento Airport Natomas",
+   "category": "hotel",
+   "area": "River Plaza Drive, Natomas; the archived Marriott page lists SMF 10.0 miles from the property",
+   "address": "2101 River Plaza Drive, Sacramento, CA 95833",
+   "phone": "+1 916-922-1120",
+   "website": "https://www.marriott.com/en-us/hotels/sacch-courtyard-sacramento-airport-natomas/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/sacch-courtyard-sacramento-airport-natomas/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle as complimentary and scheduled, +1 916-922-1120. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary scheduled airport shuttle",
+    "On-site self-parking",
+    "Park & Fly rate available"
+   ],
+   "offersNotes": "The archived page says a Park & Fly rate and airport shuttle service are available; the Park & Fly rate amount is not published. No EV charging, per the archived page.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-08-16); confirm current details with the hotel.",
+   "feeNotes": "On-site self-parking $10 per day and $70 per week; the parking fee is per vehicle per night for registered guests (as listed on the archived official page).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Courtyard by Marriott Sacramento Airport Natomas official page",
+     "url": "https://www.marriott.com/en-us/hotels/sacch-courtyard-sacramento-airport-natomas/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-08-16)",
+     "url": "https://web.archive.org/web/20260816102602/https://www.marriott.com/en-us/hotels/sacch-courtyard-sacramento-airport-natomas/overview/"
+    }
+   ]
+  },
+  {
+   "name": "Element by Marriott Sacramento Airport",
+   "category": "hotel",
+   "area": "North Freeway Boulevard, Natomas; the archived Marriott page lists SMF 10.2 miles from the property",
+   "address": "3681 North Freeway Boulevard, Sacramento, CA 95834",
+   "phone": "+1 916-419-8663",
+   "website": "https://www.marriott.com/en-us/hotels/sacel-element-sacramento-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/sacel-element-sacramento-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle as complimentary, on request, +1 916-4198663. Shuttle hours are not published.",
+   "offers": [
+    "Complimentary airport shuttle (on request)",
+    "On-site parking",
+    "Electric car charging station"
+   ],
+   "offersNotes": "Archived official page lists on-site parking and an electric car charging station.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-06-07); confirm current details with the hotel. The page does not describe a park-and-fly package.",
+   "feeNotes": "On-site parking $10.00 daily (as listed on the archived official page).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": true,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Element by Marriott Sacramento Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/sacel-element-sacramento-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-06-07)",
+     "url": "https://web.archive.org/web/20260607041532/https://www.marriott.com/en-us/hotels/sacel-element-sacramento-airport/overview/"
+    }
+   ]
+  },
+  {
+   "name": "Fairfield Inn & Suites Sacramento Airport Woodland (Park & Fly Package)",
+   "category": "hotel",
+   "area": "Freeway Drive, Woodland; the archived Marriott page lists SMF 9.4 miles from the property",
+   "address": "2100 Freeway Drive, Woodland, CA 95776",
+   "phone": "+1 530-723-5067",
+   "website": "https://www.marriott.com/en-us/hotels/sacwo-fairfield-inn-and-suites-sacramento-airport-woodland/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/sacwo-fairfield-inn-and-suites-sacramento-airport-woodland/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the Sacramento International Airport shuttle at $10.00 one-way or $20.00 round trip, reservation required, +1 530-723-5067. The hotel description says shuttle pick-up from the airport or drop-off runs between 4am and 11:30pm for $10.00 per room, and that the shuttle seats 6.",
+   "offers": [
+    "Park & Fly Package (Park Here & Fly There) with long-term parking up to 14 days, booked by calling the hotel",
+    "Complimentary self-parking for guests",
+    "Airport shuttle (fee applies)"
+   ],
+   "offersNotes": "The archived page says to book the Park & Fly Package by calling 530-723-5067 for long-term parking up to 14 days. No EV charging, per the archived page.",
+   "visitNotes": "The hotel’s official site did not allow automated retrieval on 2026-12-24, so details come from an Internet Archive copy of the official page (2026-08-15); confirm current details with the hotel.",
+   "feeNotes": "Self-parking complimentary for guests; shuttle $10.00 one-way, $20.00 round trip (as listed on the archived official page).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-24",
+   "sources": [
+    {
+     "label": "Fairfield Inn & Suites Sacramento Airport Woodland official page",
+     "url": "https://www.marriott.com/en-us/hotels/sacwo-fairfield-inn-and-suites-sacramento-airport-woodland/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-08-15)",
+     "url": "https://web.archive.org/web/20260815220532/https://www.marriott.com/en-us/hotels/sacwo-fairfield-inn-and-suites-sacramento-airport-woodland/overview/"
+    }
+   ]
+  }
+ ]
+}
