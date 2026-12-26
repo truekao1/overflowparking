@@ -1,0 +1,689 @@
+{
+ "slug": "mo-mci",
+ "city": "Kansas City",
+ "citySlug": "mci",
+ "state": "MO",
+ "stateName": "Missouri",
+ "airportCode": "MCI",
+ "airportName": "Kansas City International Airport",
+ "focus": "",
+ "lastUpdated": "2026-12-25",
+ "intro": "This page covers Kansas City International Airport’s (MCI) official parking, with rates copied on December 25, 2026 from the airport’s official parking page: Economy Parking ($9.00 per 24-hour period, free shuttle about every twenty minutes, 24/7), the Surface Lot ($22.00 daily max, walking distance to the terminal), Garage Parking ($30.00 daily max, covered, open 24/7/365) and Valet Parking ($40.00 daily max, 24/7/365). Below are 11 other options. Park Air Express, which the airport lists among other parking options, is a valet lot near MCI with a complimentary shuttle. The other 10 are airport-area hotels whose official pages list an airport shuttle: Kansas City Airport Marriott, Fairfield Inn & Suites Kansas City Airport and TownePlace Suites Kansas City Airport (both with Park Here Fly There packages), Holiday Inn Express & Suites Kansas City Airport, Home2 Suites by Hilton KCI Airport, Hilton Garden Inn Kansas City Airport (park and fly), Hampton Inn Kansas City Airport (Park and Fly options), Hilton Kansas City Airport, Orangewood Inn & Suites Kansas City Airport, and Wyndham Garden Kansas City Airport (Park Before You Fly). Park Air Express’s site and the hotel brand sites did not load for automated checks on December 25, 2026, so those details come from Internet Archive copies of the official pages and should be confirmed with each operator. Days Inn by Wyndham Kansas City International Airport says its MCI shuttle is available for an additional fee, and Ramada by Wyndham Platte City KCI Airport is in Platte City, so neither is listed. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+ "officialBookingUrl": "https://flykc.com/parking",
+ "officialLots": [
+  {
+   "name": "Economy Parking",
+   "category": "official",
+   "area": "Economy Parking Lot, entered from Mexico City Avenue or inbound Cookingham Drive",
+   "address": null,
+   "access": "Free shuttle bus service to/from the terminal approximately every twenty minutes, twenty-four hours per day, seven days a week. Travelers wait at the enclosed bus stop shelter nearest their vehicle and board any blue bus on the route; buses load and unload on the Arrivals (lower) level.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official MCI parking page does not publish daily operating hours for the Economy Lot, though it says the Economy shuttle runs twenty-four hours a day, seven days a week (checked 2026-12-25)."
+   },
+   "driveUpDailyMax": "$9.00 per 24-hour period",
+   "prebookRate": null,
+   "hourlyOrIncrement": "The full daily rate accrues at the start of each 24-hour period.",
+   "rateNotes": "Rate as listed on 2026-12-25 on the official MCI parking page.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flykc.com/parking",
+   "visitNotes": "The airport says the Economy Lot has over 15,000 parking spaces and offers electric vehicle charging stations. On-site assistance: 816-243-5544.",
+   "sources": [
+    {
+     "label": "Official MCI Parking page",
+     "url": "https://flykc.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-25",
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Surface Lot",
+   "category": "official",
+   "area": "Surface Lot next to the parking garage, divided into sections A through F",
+   "address": null,
+   "access": "Walk to the terminal: the airport describes the Surface Lot as parking within walking distance to the terminal.",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official MCI parking page does not publish daily operating hours for the Surface Lot (checked 2026-12-25)."
+   },
+   "driveUpDailyMax": "$22.00 (4 – 24 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "First hour $5.00; 1 – 2 hours $10.00; 2 – 3 hours $15.00; 3 – 4 hours $20.00; 4 – 24 hours $22.00 daily max. Each additional day is $5 per hour to the daily max.",
+   "rateNotes": "Rates as listed on 2026-12-25 on the official MCI parking page.",
+   "heightRestriction": null,
+   "reservationRequired": false,
+   "bookingUrl": "https://flykc.com/parking",
+   "visitNotes": "The Surface Lot has 6 EV chargers and 1 EV ADA space in row B2. On-site assistance: 816-243-5544.",
+   "sources": [
+    {
+     "label": "Official MCI Parking page",
+     "url": "https://flykc.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-25",
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Garage Parking",
+   "category": "official",
+   "area": "Parking garage at the terminal, more than 6,000 spaces",
+   "address": null,
+   "access": "Covered parking at the terminal.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The official MCI parking page says the Garage is open 24/7/365."
+   },
+   "driveUpDailyMax": "$30.00 (4 – 24 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "First hour $5.00; 1 – 2 hours $10.00; 2 – 3 hours $15.00; 3 – 4 hours $20.00; 4 – 24 hours $30.00 daily max. Each additional day is $5 per hour to the daily max.",
+   "rateNotes": "Rates as listed on 2026-12-25 on the official MCI parking page.",
+   "heightRestriction": "Garage clearance height is 8’ and stall width is 9’.",
+   "reservationRequired": false,
+   "bookingUrl": "https://flykc.com/parking",
+   "visitNotes": "Covered parking. Roadside signage shows how many spots are available on each level, and red and green overhead lighting indicates open spaces. EV charging spaces are on Level 4 Row E.",
+   "sources": [
+    {
+     "label": "Official MCI Parking page",
+     "url": "https://flykc.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-25",
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Valet Parking",
+   "category": "official",
+   "area": "Valet drop-off just inside the parking garage, across from the check-in hall",
+   "address": null,
+   "access": "Drop-and-go valet: pull up the Departures roadway and veer left into Valet Drive in the parking garage. On return, call 816-243-2019.",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "The official MCI parking page says this valet service is available 24/7/365."
+   },
+   "driveUpDailyMax": "$40.00 (4 – 24 hours)",
+   "prebookRate": null,
+   "hourlyOrIncrement": "0 – 4 hours $20.00; 4 – 24 hours $40.00 daily max. Each additional day is $5 per hour to the daily max.",
+   "rateNotes": "Rates as listed on 2026-12-25 on the official MCI parking page.",
+   "heightRestriction": "Valet clearance height is 8’.",
+   "reservationRequired": false,
+   "bookingUrl": "https://flykc.com/parking",
+   "visitNotes": "The valet assists with luggage, performs a quick visual inspection, collects a phone number and scans the return itinerary.",
+   "sources": [
+    {
+     "label": "Official MCI Parking page",
+     "url": "https://flykc.com/parking"
+    }
+   ],
+   "rateAsOf": "2026-12-25",
+   "lastChecked": "2026-12-25"
+  }
+ ],
+ "listings": [
+  {
+   "category": "offsite",
+   "name": "Park Air Express",
+   "area": "NW Prairie View Road, near MCI; the airport describes it as a full-service parking facility near Kansas City International Airport with convenient access to Interstate 29",
+   "address": "11500 NW Prairie View Road, Kansas City, MO 64153",
+   "phone": "(816) 268-0880",
+   "website": "https://www.parkairexpress.com/",
+   "bookingUrl": "https://www.parkairexpress.com/",
+   "hours": {
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours",
+    "sunday": "Open 24 hours",
+    "notes": "Park Air Express’s archived services page lists “24/7 Valet Parking and Shuttle Bus Service,” and its archived FAQ says shuttle buses run 24 hours a day, 7 days a week."
+   },
+   "shuttle": "Complimentary shuttle service to and from KCI’s terminals; the archived FAQ says shuttle buses run 24 hours a day, 7 days a week, and that on return you call the number on your claim ticket to be picked up. Shuttle drivers assist with luggage.",
+   "offers": [
+    "24/7 valet parking and shuttle bus service",
+    "Covered (indoor) and outdoor parking",
+    "Covered vehicle drop-off area",
+    "Luggage assistance",
+    "EV charging stations (staff plug in the vehicle)",
+    "Express checkout program"
+   ],
+   "offersNotes": "The archived FAQ (2025-01-26) said Park Air Express was open but not taking online or phone reservations, and that indoor parking is first-come, first-served. Valet parking requires leaving a set of working keys.",
+   "visitNotes": "The operator’s own site returned a “Service Unavailable” error on 2026-12-25, so service details come from Internet Archive copies of its official pages (services and FAQ 2025-01-26, rates 2025-03-16). The airport’s official parking page, checked 2026-12-25, still lists Park Air Express among other parking options and describes 24/7 valet parking (covered and uncovered), complimentary shuttle service, luggage handling, a covered drop-off area and EV charging. Professionally operated by SP+, per the archived page.",
+   "feeNotes": "Archived rates page (snapshot 2025-03-16): outdoor $10.00/day, indoor (covered) $20.00/day (as listed on the archived official page). Current rates could not be checked on 2026-12-25.",
+   "flags": {
+    "shuttle": true,
+    "covered": true,
+    "valet": true,
+    "open24Hours": true,
+    "evCharging": true,
+    "authorizedOffAirport": true,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Official MCI Parking page (lists Park Air Express)",
+     "url": "https://flykc.com/parking"
+    },
+    {
+     "label": "Park Air Express official site",
+     "url": "https://www.parkairexpress.com/"
+    },
+    {
+     "label": "Internet Archive copy of Park Air Express services page (2025-01-26)",
+     "url": "https://web.archive.org/web/20250126051807/https://parkairexpress.com/Services.aspx"
+    },
+    {
+     "label": "Internet Archive copy of Park Air Express FAQ (2025-01-26)",
+     "url": "https://web.archive.org/web/20250126060245/https://parkairexpress.com/FAQ.aspx"
+    },
+    {
+     "label": "Internet Archive copy of Park Air Express rates page (2025-03-16)",
+     "url": "https://web.archive.org/web/20250316224913/https://www.parkairexpress.com/Rates.aspx"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Kansas City Airport Marriott",
+   "area": "Brasilia Avenue on the airport grounds; Marriott lists it 1.0 mile from MCI and calls it the only hotel on the grounds of the Kansas City Airport",
+   "address": "775 Brasilia Avenue, Kansas City, MO 64153",
+   "phone": "+1 816-464-2200",
+   "website": "https://www.marriott.com/en-us/hotels/mciap-kansas-city-airport-marriott/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/mciap-kansas-city-airport-marriott/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page advertises a 24/7 complimentary shuttle to and from Kansas City International Airport, listed as complimentary ($0.00 round trip), scheduled.",
+   "offers": [
+    "Complimentary 24/7 airport shuttle to MCI",
+    "On-site parking",
+    "Long-term parking (weekly and monthly rates available; contact hotel)"
+   ],
+   "offersNotes": "The archived page lists on-site parking at $15.00 daily (as listed on the archived official page, snapshot 2026-01-22) and says weekly and monthly rates are available. It does not describe a named park-and-fly package.",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2026-01-22); confirm current details with the hotel.",
+   "feeNotes": "On-site parking $15.00 daily (as listed on the archived official page, snapshot 2026-01-22).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Kansas City Airport Marriott official page",
+     "url": "https://www.marriott.com/en-us/hotels/mciap-kansas-city-airport-marriott/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-01-22)",
+     "url": "https://web.archive.org/web/20260122202759/https://www.marriott.com/en-us/hotels/mciap-kansas-city-airport-marriott/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Fairfield Inn & Suites Kansas City Airport (Park Here Fly There)",
+   "area": "NW Plaza Circle, behind the KCI Expo Center; Marriott lists it 2.0 miles from MCI",
+   "address": "11820 NW Plaza Circle, Kansas City, MO 64153",
+   "phone": "+1 816-464-2424",
+   "website": "https://www.marriott.com/en-us/hotels/mcifa-fairfield-inn-and-suites-kansas-city-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/mcifa-fairfield-inn-and-suites-kansas-city-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the airport shuttle as complimentary ($0.00 round trip), reservation required. It says Park Here Fly There guests are shuttled to and from the airport between 4:00am and 12:00am.",
+   "offers": [
+    "Park Here Fly There package with up to 10 days of long-term parking",
+    "Complimentary on-site parking for registered hotel guests during their stay"
+   ],
+   "offersNotes": "The archived page says free parking is for registered hotel guests during their stay only, and offers Park Here Fly There parking packages for leaving a car at the hotel for up to 10 days.",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2026-05-18); confirm current details with the hotel. The page says the hotel does not have electric vehicle charging stations.",
+   "feeNotes": null,
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Fairfield Inn & Suites Kansas City Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/mcifa-fairfield-inn-and-suites-kansas-city-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-05-18)",
+     "url": "https://web.archive.org/web/20260518123917/https://www.marriott.com/en-us/hotels/mcifa-fairfield-inn-and-suites-kansas-city-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "TownePlace Suites Kansas City Airport (Park Here Fly There)",
+   "area": "NW Plaza Circle; Marriott lists it 2.0 miles from MCI",
+   "address": "11812 NW Plaza Circle, Kansas City, MO 64153",
+   "phone": "+1 816-464-0525",
+   "website": "https://www.marriott.com/en-us/hotels/mcita-towneplace-suites-kansas-city-airport/overview/",
+   "bookingUrl": "https://www.marriott.com/en-us/hotels/mcita-towneplace-suites-kansas-city-airport/overview/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page lists the airport shuttle as complimentary ($0.00 round trip), reservation required. It says Park Here Fly There guests are shuttled to and from the airport between 4:00am and 12:30am.",
+   "offers": [
+    "Park Here Fly There package with up to 10 days of long-term parking",
+    "Complimentary on-site parking for registered hotel guests during their stay"
+   ],
+   "offersNotes": "The archived page says free parking is for registered hotel guests during their stay only, and offers Park Here Fly There parking packages for leaving a car at the hotel for up to 10 days.",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2026-05-20); confirm current details with the hotel. The page says the hotel does not have electric vehicle charging stations.",
+   "feeNotes": null,
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "TownePlace Suites Kansas City Airport official page",
+     "url": "https://www.marriott.com/en-us/hotels/mcita-towneplace-suites-kansas-city-airport/overview/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-05-20)",
+     "url": "https://web.archive.org/web/20260520014534/https://www.marriott.com/en-us/hotels/mcita-towneplace-suites-kansas-city-airport/overview/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Holiday Inn Express & Suites Kansas City Airport",
+   "area": "NW Polo Drive off I-29; IHG says the hotel is about 4 to 5 miles from MCI",
+   "address": "9550 NW Polo Drive, Kansas City, MO 64153",
+   "phone": "+1-816-923-4100",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/kansas-city/mkcai/hoteldetail",
+   "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/kansas-city/mkcai/hoteldetail",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page says the hotel offers free shuttle service from Kansas City International Airport (MCI), at the hotel shuttle lane on the bottom level of the airport. Shuttle hours are not published.",
+   "offers": [
+    "Free airport shuttle service from MCI",
+    "Complimentary parking for hotel guests",
+    "Hotel packages available"
+   ],
+   "offersNotes": "The archived page’s FAQ says complimentary parking is available for hotel guests and mentions that hotel packages are available, without describing a park-and-fly package.",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2026-06-12); confirm current details with the hotel.",
+   "feeNotes": null,
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Holiday Inn Express & Suites Kansas City Airport official IHG page",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/kansas-city/mkcai/hoteldetail"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-06-12)",
+     "url": "https://web.archive.org/web/20260612154535/https://www.ihg.com/holidayinnexpress/hotels/us/en/kansas-city/mkcai/hoteldetail"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Home2 Suites by Hilton KCI Airport",
+   "area": "NW Polo Drive off I-29; Hilton says the hotel is less than five miles from MCI",
+   "address": "9500 NW Polo Drive, Kansas City, MO 64153",
+   "phone": "+1 816-800-5500",
+   "website": "https://www.hilton.com/en/hotels/mcikaht-home2-suites-kci-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/mcikaht-home2-suites-kci-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page says the hotel offers a free shuttle both ways to Kansas City International Airport, and lists the MCI airport shuttle as available and complimentary. Shuttle hours are not published.",
+   "offers": [
+    "Free airport shuttle both ways",
+    "Complimentary self-parking",
+    "Free hot breakfast"
+   ],
+   "offersNotes": "The archived page lists self-parking as complimentary and valet parking as not available. It does not describe a park-and-fly package.",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2025-12-09); confirm current details with the hotel.",
+   "feeNotes": null,
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Home2 Suites by Hilton KCI Airport official page",
+     "url": "https://www.hilton.com/en/hotels/mcikaht-home2-suites-kci-airport/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-12-09)",
+     "url": "https://web.archive.org/web/20251209173143/https://www.hilton.com/en/hotels/mcikaht-home2-suites-kci-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Garden Inn Kansas City Airport",
+   "area": "N Ambassador Drive off I-29; Hilton says the hotel is about four miles from MCI",
+   "address": "10920 N Ambassador Dr, Kansas City, MO 64153",
+   "phone": "+1 816-321-1900",
+   "website": "https://www.hilton.com/en/hotels/mkcargi-hilton-garden-inn-kansas-city-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/mkcargi-hilton-garden-inn-kansas-city-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page says the hotel is about four miles from MCI via free shuttle, with shuttle hours of 4:00AM – 11:00PM.",
+   "offers": [
+    "Free airport shuttle (4AM – 11PM)",
+    "Park and fly parking",
+    "Complimentary self-parking"
+   ],
+   "offersNotes": "The archived page’s parking information says “Park and fly $12.00/day. Shuttle hours 4AM-11PM” (as listed on the archived official page, snapshot 2026-05-19).",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2026-05-19); confirm current details with the hotel.",
+   "feeNotes": "Park and fly $12.00/day (as listed on the archived official page, snapshot 2026-05-19).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Hilton Garden Inn Kansas City Airport official page",
+     "url": "https://www.hilton.com/en/hotels/mkcargi-hilton-garden-inn-kansas-city-airport/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-05-19)",
+     "url": "https://web.archive.org/web/20260519073415/https://www.hilton.com/en/hotels/mkcargi-hilton-garden-inn-kansas-city-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hampton Inn Kansas City Airport",
+   "area": "North Newark Circle off I-29; Hilton lists MCI about 2 miles away",
+   "address": "11212 North Newark Circle, Kansas City, MO 64153",
+   "phone": "+1 816-464-5454",
+   "website": "https://www.hilton.com/en/hotels/mkcathx-hampton-kansas-city-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/mkcathx-hampton-kansas-city-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page says the hotel offers a free airport shuttle, listed for MCI as complimentary, 4:10am – 11:30pm.",
+   "offers": [
+    "Free airport shuttle (4:10am – 11:30pm)",
+    "Park and Fly options (contact hotel)",
+    "Free parking"
+   ],
+   "offersNotes": "The archived page’s parking information says to contact the hotel directly for Park and Fly options.",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2025-07-15); confirm current details with the hotel.",
+   "feeNotes": null,
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Hampton Inn Kansas City Airport official page",
+     "url": "https://www.hilton.com/en/hotels/mkcathx-hampton-kansas-city-airport/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-07-15)",
+     "url": "https://web.archive.org/web/20250715142144/https://www.hilton.com/en/hotels/mkcathx-hampton-kansas-city-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Hilton Kansas City Airport",
+   "area": "NW 112th Street off I-29; Hilton says the hotel is within three miles of MCI",
+   "address": "8801 NW 112th Street, Kansas City, MO 64153",
+   "phone": "+1 816-891-8900",
+   "website": "https://www.hilton.com/en/hotels/mciaphf-hilton-kansas-city-airport/",
+   "bookingUrl": "https://www.hilton.com/en/hotels/mciaphf-hilton-kansas-city-airport/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page says the hotel is within three miles of MCI via its free 24-hour shuttle service; the transportation section lists the MCI shuttle as complimentary and says “Please call for pick up.”",
+   "offers": [
+    "Free 24-hour airport shuttle service",
+    "Self-parking"
+   ],
+   "offersNotes": "The archived page lists self-parking at $12.00 per day (as listed on the archived official page, snapshot 2025-08-09). It does not describe a park-and-fly package.",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2025-08-09); confirm current details with the hotel.",
+   "feeNotes": "Self-parking $12.00 per day (as listed on the archived official page, snapshot 2025-08-09).",
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": false
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Hilton Kansas City Airport official page",
+     "url": "https://www.hilton.com/en/hotels/mciaphf-hilton-kansas-city-airport/"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2025-08-09)",
+     "url": "https://web.archive.org/web/20250809110849/https://www.hilton.com/en/hotels/mciaphf-hilton-kansas-city-airport/"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Orangewood Inn & Suites Kansas City Airport",
+   "area": "NW Plaza Circle; the hotel says it is about 3 miles from MCI",
+   "address": "11828 NW Plaza Circle, Kansas City, MO 64153",
+   "phone": "(816) 464-2423",
+   "website": "https://www.orangewoodkci.com/",
+   "bookingUrl": "https://www.orangewoodkci.com/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The hotel’s official site advertises a free 24-hour airport shuttle, with round-the-clock complimentary shuttle service to and from MCI. Its amenities list also says “Shuttle service to the Airport with Park & Pay.”",
+   "offers": [
+    "Free 24-hour airport shuttle",
+    "Parking for overnight guests and extended stays",
+    "Parking booking page linked from the hotel site (Park & Pay)"
+   ],
+   "offersNotes": "The hotel site links its Parking menu item to orangewoodparking.com, a booking page titled “Orangewood Inn KCI Parking.”",
+   "visitNotes": "Details from the hotel’s own website, checked 2026-12-25.",
+   "feeNotes": null,
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Orangewood Inn & Suites official site",
+     "url": "https://www.orangewoodkci.com/"
+    },
+    {
+     "label": "Orangewood Inn & Suites amenities page",
+     "url": "https://www.orangewoodkci.com/amenities"
+    }
+   ]
+  },
+  {
+   "category": "hotel",
+   "name": "Wyndham Garden Kansas City Airport",
+   "area": "NW 97th Terrace off I-29; Wyndham says the hotel is four miles from MCI",
+   "address": "7600 NW 97th Terrace, Kansas City, MO 64153",
+   "phone": "+1-816-601-0417",
+   "website": "https://www.wyndhamhotels.com/wyndham-garden/kansas-city-missouri/wyndham-garden-kansas-city-airport/overview",
+   "bookingUrl": "https://www.wyndhamhotels.com/wyndham-garden/kansas-city-missouri/wyndham-garden-kansas-city-airport/overview",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "Hotel parking hours are not published as a daily table."
+   },
+   "shuttle": "The archived official page says the hotel offers a paid shuttle to Kansas City International Airport (MCI). Shuttle hours are not published.",
+   "offers": [
+    "Paid airport shuttle to MCI",
+    "Free parking",
+    "Park Before You Fly extended parking (for a fee)"
+   ],
+   "offersNotes": "The archived page says guests can come and go with free parking and “Park Before You Fly for a fee.”",
+   "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-25, so details come from an Internet Archive copy of the official page (2026-06-07); confirm current details with the hotel.",
+   "feeNotes": null,
+   "flags": {
+    "shuttle": true,
+    "covered": false,
+    "valet": false,
+    "open24Hours": false,
+    "evCharging": false,
+    "authorizedOffAirport": false,
+    "hotelParkAndFly": true
+   },
+   "lastChecked": "2026-12-25",
+   "sources": [
+    {
+     "label": "Wyndham Garden Kansas City Airport official page",
+     "url": "https://www.wyndhamhotels.com/wyndham-garden/kansas-city-missouri/wyndham-garden-kansas-city-airport/overview"
+    },
+    {
+     "label": "Internet Archive copy of the official page (2026-06-07)",
+     "url": "https://web.archive.org/web/20260607172447/https://www.wyndhamhotels.com/wyndham-garden/kansas-city-missouri/wyndham-garden-kansas-city-airport/overview"
+    }
+   ]
+  }
+ ]
+}
