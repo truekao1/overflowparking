@@ -1,0 +1,656 @@
+{
+  "slug": "ca-sna",
+  "city": "Santa Ana",
+  "citySlug": "sna",
+  "state": "CA",
+  "stateName": "California",
+  "airportCode": "SNA",
+  "airportName": "John Wayne Airport (Orange County Airport)",
+  "focus": "",
+  "lastUpdated": "2026-12-26",
+  "intro": "This page covers John Wayne Airport’s (SNA, also called Orange County Airport) official parking, with rates copied on December 26, 2026 from the airport’s official parking pages: Terminal Parking ($30 per 24-hour period), the Main Street Parking Lot ($20 daily rate, courtesy shuttle every 15 minutes) and Curbside Valet Parking ($50 daily rate). Below are 10 hotels in Irvine, Santa Ana, Costa Mesa and Newport Beach, all of which the airport lists as providing courtesy shuttle service: Atrium Hotel, Sonesta Irvine John Wayne Airport, Best Western Plus Orange County Airport North, Avenue of the Arts Costa Mesa Hotel, Irvine Marriott, Hilton Irvine/Orange County Airport, Embassy Suites by Hilton Santa Ana Orange County Airport, Embassy Suites by Hilton Irvine Orange County Airport, Renaissance Newport Beach Hotel and Ayres Hotel Costa Mesa/Newport Beach. Details for six of these hotels come from Internet Archive copies of their official pages because the hotel sites did not allow automated retrieval on December 26, 2026; confirm those details with the hotels. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.ocair.com/travelers/parking-transport/parking/",
+  "officialLots": [
+    {
+      "name": "Terminal Parking",
+      "category": "official",
+      "area": "Parking Structures A1, A2, B2 and C",
+      "address": "18601 Airport Way, Santa Ana, CA 92707",
+      "access": "Walk to the terminal: A1 and A2 are adjacent to and directly across from Terminal A, B2 is directly across from Terminal B, and C is adjacent to Terminal C. All parking structures are accessible from the Departure (upper) Level only.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport says parking structures are available 24 hours a day."
+      },
+      "driveUpDailyMax": "$30 per 24-hour period",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$4 per hour up to $30 per 24-hour period",
+      "rateNotes": "Rate as listed on 2026-12-26 on the official Orange County Airport parking pages.",
+      "heightRestriction": "A1 (Upper Level) 7' 10\"; A2 and B2 (Top Level only) 9' 4\"; A2 (Level 1) 8' 2\"; C (Upper Level) 8' 2\". Vehicles taller than 9' 4\" should park in the Main Street Parking lot.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.ocair.com/travelers/parking-transport/parking/terminal-parking/",
+      "visitNotes": "The airport warns that terminal parking structures tend to fill quickly. Oversize vehicles may only park on the top levels of A2 and B2. Complimentary EV charging stations are available in each parking structure. Ticketless entry and exit with the same credit card is available. Customer Relations: (949) 252-5200 ext. 0.",
+      "sources": [
+        {
+          "label": "Official Orange County Airport parking page",
+          "url": "https://www.ocair.com/travelers/parking-transport/parking/"
+        },
+        {
+          "label": "Official SNA Terminal Parking page",
+          "url": "https://www.ocair.com/travelers/parking-transport/parking/terminal-parking/"
+        }
+      ],
+      "rateAsOf": "2026-12-26",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Off-Airport Parking (Main St)",
+      "category": "official",
+      "area": "Main Street Parking Lot, Irvine",
+      "address": "1512 Main Street, Irvine, CA 92614",
+      "access": "Courtesy shuttle service to and from the Riley Terminal every 15 minutes. Shuttle buses are lift-equipped and pick up and drop off at the Ground Transportation Center and designated shelter stops throughout the terminals.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport lists the Main Street lot as open 24 hours."
+      },
+      "driveUpDailyMax": "$20 daily rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$3 per hour, $20 daily rate",
+      "rateNotes": "Rate as listed on 2026-12-26 on the official Orange County Airport parking pages.",
+      "heightRestriction": "The airport directs vehicles taller than 9' 4\" to the Main Street Parking lot; no maximum height for this lot is published.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.ocair.com/travelers/parking-transport/parking/airport-parking-main-st/",
+      "visitNotes": "This lot is listed by the airport as one of its own parking options. The airport lists nine complimentary Level 2 EV charging stations at Main Street.",
+      "sources": [
+        {
+          "label": "Official Orange County Airport parking page",
+          "url": "https://www.ocair.com/travelers/parking-transport/parking/"
+        },
+        {
+          "label": "Official SNA Main Street parking page",
+          "url": "https://www.ocair.com/travelers/parking-transport/parking/airport-parking-main-st/"
+        }
+      ],
+      "rateAsOf": "2026-12-26",
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Curbside Valet Parking",
+      "category": "official",
+      "area": "Departure (upper) Level in front of the Terminal",
+      "address": null,
+      "access": "Valet is located curbside on the Departure (upper) Level between Terminals A and B and Terminal C.",
+      "hours": {
+        "monday": "5:00 AM – 11:00 PM",
+        "tuesday": "5:00 AM – 11:00 PM",
+        "wednesday": "5:00 AM – 11:00 PM",
+        "thursday": "5:00 AM – 11:00 PM",
+        "friday": "5:00 AM – 11:00 PM",
+        "saturday": "5:00 AM – 11:00 PM",
+        "sunday": "5:00 AM – 11:00 PM",
+        "notes": "The airport lists valet hours as 5:00 a.m. to 11:00 p.m. daily."
+      },
+      "driveUpDailyMax": "$50 daily rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$15 per hour, $50 daily rate",
+      "rateNotes": "Rate as listed on 2026-12-26 on the official Orange County Airport parking pages.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.ocair.com/travelers/parking-transport/parking/curbside-valet-parking/",
+      "visitNotes": "FlashValet allows vehicle drop-off and pick-up via text request. On return, you may call ahead to Ace Parking at (949) 252-6260 or 2-4018 from any White Courtesy Phone. If you arrive after 8:00 PM, call the number on the signage at the valet booth. EV charging is not available for vehicles in valet parking.",
+      "sources": [
+        {
+          "label": "Official Orange County Airport parking page",
+          "url": "https://www.ocair.com/travelers/parking-transport/parking/"
+        },
+        {
+          "label": "Official SNA Curbside Valet Parking page",
+          "url": "https://www.ocair.com/travelers/parking-transport/parking/curbside-valet-parking/"
+        }
+      ],
+      "rateAsOf": "2026-12-26",
+      "lastChecked": "2026-12-26"
+    }
+  ],
+  "listings": [
+    {
+      "category": "hotel",
+      "name": "Atrium Hotel",
+      "area": "MacArthur Boulevard, Irvine, near John Wayne Airport",
+      "address": "18700 MacArthur Blvd, Irvine, CA 92612",
+      "phone": "(949) 833-2770",
+      "website": "https://www.atriumhotel.com/",
+      "bookingUrl": "https://www.atriumhotel.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "The airport’s official courtesy hotel shuttles page lists this hotel as providing courtesy shuttle service to and from Orange County Airport. Courtesy shuttles pick up and drop off passengers in the Ground Transportation Center; confirm availability and reservation requirements with the hotel. Shuttle frequency is not published on the hotel pages checked.",
+      "offers": [
+        "Stay, Park & Fly package",
+        "Paid self-parking",
+        "Courtesy airport shuttle listed by the airport"
+      ],
+      "offersNotes": "The hotel’s packages page offers “Stay, Park & Fly”: stay a minimum of 1 night and receive discounted parking at $10 per day for up to 10 days (as listed on 2026-12-26). Its homepage separately advertises “PARK & FLY” with complimentary parking up to 7 nights. Confirm which terms apply when booking.",
+      "visitNotes": "The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Guest self-parking $28 per day; Stay, Park & Fly package: stay a minimum of 1 night and receive discounted parking at $10 per day for up to 10 days (as listed on 2026-12-26).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Atrium Hotel official page",
+          "url": "https://www.atriumhotel.com/"
+        },
+        {
+          "label": "Atrium Hotel packages page",
+          "url": "https://www.atriumhotel.com/packages"
+        },
+        {
+          "label": "Atrium Hotel overview page",
+          "url": "https://www.atriumhotel.com/overview"
+        },
+        {
+          "label": "Atrium Hotel contact page",
+          "url": "https://www.atriumhotel.com/contact-us"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Sonesta Irvine John Wayne Airport",
+      "area": "Von Karman Avenue, Irvine; the hotel says it is 1.5 miles from SNA",
+      "address": "17941 Von Karman Avenue, Irvine, CA 92614",
+      "phone": "(949) 863-1999",
+      "website": "https://www.sonesta.com/hotels/ca12000-sonesta-irvine-john-wayne-airport",
+      "bookingUrl": "https://www.sonesta.com/hotels/ca12000-sonesta-irvine-john-wayne-airport",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary shuttle service to and from the airport, which can be scheduled directly with the hotel. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Complimentary airport shuttle",
+        "On-site self-parking with in/out privileges"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Self-parking: 0–4 hours $10, 4–8 hours $25, overnight $39; parking is not included in the room rate (as listed on 2026-12-26).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Sonesta Irvine John Wayne Airport official page",
+          "url": "https://www.sonesta.com/hotels/ca12000-sonesta-irvine-john-wayne-airport"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Best Western Plus Orange County Airport North",
+      "area": "Hotel Terrace, Santa Ana",
+      "address": "2700 Hotel Terrace, Santa Ana, CA 92705",
+      "phone": "(714) 432-8888",
+      "website": "https://bestwestern-oc.com/",
+      "bookingUrl": "https://bestwestern-oc.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "The hotel says all guests can use its courtesy shuttle service to John Wayne Airport, South Coast Plaza and other Orange County attractions. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Courtesy shuttle to John Wayne Airport",
+        "Free outdoor parking"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Free outdoor parking (as listed on 2026-12-26). The hotel requires a $200 security deposit for each booked room at check-in (as listed on 2026-12-26).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Best Western Plus Orange County Airport North official page",
+          "url": "https://bestwestern-oc.com/"
+        },
+        {
+          "label": "Best Western Plus Orange County Airport North location page",
+          "url": "https://bestwestern-oc.com/location/"
+        },
+        {
+          "label": "Best Western Plus Orange County Airport North amenities page",
+          "url": "https://bestwestern-oc.com/amenities/"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Avenue of the Arts Costa Mesa Hotel",
+      "area": "Avenue of the Arts, Costa Mesa",
+      "address": "3350 Avenue of the Arts, Costa Mesa, CA 92626",
+      "phone": "(714) 751-5100",
+      "website": "https://www.avenueoftheartshotel.com/",
+      "bookingUrl": "https://www.avenueoftheartshotel.com/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "The airport’s official courtesy hotel shuttles page lists this hotel as providing courtesy shuttle service to and from Orange County Airport. Courtesy shuttles pick up and drop off passengers in the Ground Transportation Center; confirm availability and reservation requirements with the hotel. Shuttle frequency is not published on the hotel pages checked.",
+      "offers": [
+        "Self-parking",
+        "Valet parking",
+        "Tesla and EV charging stations",
+        "Courtesy airport shuttle listed by the airport"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Self-parking: first 30 minutes complimentary, hourly $10, daily maximum $40, overnight $40; valet $50. All rates plus applicable taxes (as listed on 2026-12-26).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Avenue of the Arts Costa Mesa Hotel official page",
+          "url": "https://www.avenueoftheartshotel.com/"
+        },
+        {
+          "label": "Avenue of the Arts Costa Mesa Hotel parking page",
+          "url": "https://www.avenueoftheartshotel.com/parking/"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Irvine Marriott",
+      "area": "Von Karman Avenue, Irvine; Marriott lists it 0.8 miles from SNA",
+      "address": "18000 Von Karman Avenue, Irvine, CA 92612",
+      "phone": "(949) 553-0100",
+      "website": "https://www.marriott.com/en-us/hotels/laxir-irvine-marriott/overview/",
+      "bookingUrl": "https://www.marriott.com/en-us/hotels/laxir-irvine-marriott/overview/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary scheduled airport shuttle to and from John Wayne Airport. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Complimentary scheduled airport shuttle",
+        "On-site self-parking",
+        "Long-term parking",
+        "Valet parking",
+        "EV charging stations"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-26, so hotel details come from an Internet Archive copy of the official page (2026-08-07); confirm current details with the hotel. The archived page lists 24 EV charging stations for guests on a first-come basis for a fee. The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Self-parking $32.00 per hour and $45.00 per day; valet parking $52.00 per day; EV charging for guests available for a fee (as listed on the archived official page, snapshot 2026-08-07).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Irvine Marriott official page",
+          "url": "https://www.marriott.com/en-us/hotels/laxir-irvine-marriott/overview/"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        },
+        {
+          "label": "Internet Archive copy of the official page (2026-08-07)",
+          "url": "https://web.archive.org/web/20260807194115/https://www.marriott.com/en-us/hotels/laxir-irvine-marriott/overview/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Hilton Irvine/Orange County Airport",
+      "area": "MacArthur Boulevard, Irvine",
+      "address": "18800 MacArthur Blvd., Irvine, CA 92612",
+      "phone": "(949) 833-9999",
+      "website": "https://www.hilton.com/en/hotels/snaochf-hilton-irvine-orange-county-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/snaochf-hilton-irvine-orange-county-airport/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free shuttle service to John Wayne Airport and destinations within a three-mile radius. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Free airport shuttle",
+        "On-site self-parking with in/out privileges",
+        "Valet parking"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-26, so hotel details come from an Internet Archive copy of the official page (2026-08-08); confirm current details with the hotel. The archived page lists EV charging as nearby, not at the hotel, and says covered parking is not available. The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Self-parking $46.00 per day; valet parking $52.00 (as listed on the archived official page, snapshot 2026-08-08).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Hilton Irvine/Orange County Airport official page",
+          "url": "https://www.hilton.com/en/hotels/snaochf-hilton-irvine-orange-county-airport/"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        },
+        {
+          "label": "Internet Archive copy of the official page (2026-08-08)",
+          "url": "https://web.archive.org/web/20260808182914/https://www.hilton.com/en/hotels/snaochf-hilton-irvine-orange-county-airport/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Embassy Suites by Hilton Santa Ana Orange County Airport",
+      "area": "East Dyer Road, Santa Ana; the hotel says it is 1.5 miles from SNA",
+      "address": "1325 East Dyer Road, Santa Ana, CA 92705",
+      "phone": "(714) 241-3800",
+      "website": "https://www.hilton.com/en/hotels/staeses-embassy-suites-santa-ana-orange-county-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/staeses-embassy-suites-santa-ana-orange-county-airport/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free airport shuttle to John Wayne Airport. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Free airport shuttle",
+        "On-site self-parking with in/out privileges"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-26, so hotel details come from an Internet Archive copy of the official page (2026-07-15); confirm current details with the hotel. The archived page says valet and covered parking are not available and lists EV charging as nearby. The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Self-parking $22.00 per day (as listed on the archived official page, snapshot 2026-07-15).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Embassy Suites by Hilton Santa Ana Orange County Airport official page",
+          "url": "https://www.hilton.com/en/hotels/staeses-embassy-suites-santa-ana-orange-county-airport/"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        },
+        {
+          "label": "Internet Archive copy of the official page (2026-07-15)",
+          "url": "https://web.archive.org/web/20260715064951/https://www.hilton.com/en/hotels/staeses-embassy-suites-santa-ana-orange-county-airport/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Embassy Suites by Hilton Irvine Orange County Airport",
+      "area": "Main Street, Irvine; the hotel says it is less than two miles from SNA",
+      "address": "2120 Main Street, Irvine, CA 92614",
+      "phone": "(949) 553-8332",
+      "website": "https://www.hilton.com/en/hotels/kolcaes-embassy-suites-irvine-orange-county-airport/",
+      "bookingUrl": "https://www.hilton.com/en/hotels/kolcaes-embassy-suites-irvine-orange-county-airport/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free shuttle both ways to John Wayne Airport. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Free airport shuttle",
+        "Covered on-site self-parking with in/out privileges"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-26, so hotel details come from an Internet Archive copy of the official page (2026-08-08); confirm current details with the hotel. The archived page says valet parking is not available and lists a Tesla Supercharging Station in an adjacent parking structure. The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Self-parking $37.00 per day (as listed on the archived official page, snapshot 2026-08-08).",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Embassy Suites by Hilton Irvine Orange County Airport official page",
+          "url": "https://www.hilton.com/en/hotels/kolcaes-embassy-suites-irvine-orange-county-airport/"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        },
+        {
+          "label": "Internet Archive copy of the official page (2026-08-08)",
+          "url": "https://web.archive.org/web/20260808154410/https://www.hilton.com/en/hotels/kolcaes-embassy-suites-irvine-orange-county-airport/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Renaissance Newport Beach Hotel",
+      "area": "MacArthur Boulevard, Newport Beach; Marriott lists it 1.4 miles from SNA",
+      "address": "4500 MacArthur Boulevard, Newport Beach, CA 92660",
+      "phone": "(949) 476-2001",
+      "website": "https://www.marriott.com/en-us/hotels/npbbr-renaissance-newport-beach-hotel/overview/",
+      "bookingUrl": "https://www.marriott.com/en-us/hotels/npbbr-renaissance-newport-beach-hotel/overview/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary airport shuttle to John Wayne Airport. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Complimentary airport shuttle",
+        "On-site parking",
+        "Long-term parking",
+        "Valet parking"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-26, so hotel details come from an Internet Archive copy of the official page (2026-08-15); confirm current details with the hotel. The archived page says the hotel does not have electric vehicle charging stations. The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "On-site parking $45.00 per day; valet parking $63.00 per day, with an additional note giving a valet range of $48–$63 (as listed on the archived official page, snapshot 2026-08-15).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Renaissance Newport Beach Hotel official page",
+          "url": "https://www.marriott.com/en-us/hotels/npbbr-renaissance-newport-beach-hotel/overview/"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        },
+        {
+          "label": "Internet Archive copy of the official page (2026-08-15)",
+          "url": "https://web.archive.org/web/20260815080409/https://www.marriott.com/en-us/hotels/npbbr-renaissance-newport-beach-hotel/overview/"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Ayres Hotel Costa Mesa/Newport Beach",
+      "area": "Bristol Street, Costa Mesa",
+      "address": "325 Bristol St, Costa Mesa, CA 92626",
+      "phone": "(714) 549-0300",
+      "website": "https://www.ayreshotels.com/ayres-hotel-costa-mesa-newport-beach",
+      "bookingUrl": "https://www.ayreshotels.com/ayres-hotel-costa-mesa-newport-beach",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary hotel shuttle service to and from John Wayne Airport. Shuttle frequency and late-night rules are not published.",
+      "offers": [
+        "Complimentary airport shuttle",
+        "Overnight parking",
+        "Electric car charging stations"
+      ],
+      "offersNotes": "The hotel pages checked do not describe a named park-and-fly package.",
+      "visitNotes": "The hotel brand site did not allow automated retrieval on 2026-12-26, so hotel details come from an Internet Archive copy of the official page (2026-07-26); confirm current details with the hotel. The airport’s courtesy hotel shuttles page lists this hotel and asks travelers to confirm that the complimentary service is available and whether advance reservations are required.",
+      "feeNotes": "Overnight parking $24 per night; electric car charging stations, fees apply (as listed on the archived official page, snapshot 2026-07-26).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-26",
+      "sources": [
+        {
+          "label": "Ayres Hotel Costa Mesa/Newport Beach official page",
+          "url": "https://www.ayreshotels.com/ayres-hotel-costa-mesa-newport-beach"
+        },
+        {
+          "label": "Official SNA courtesy hotel shuttles page",
+          "url": "https://www.ocair.com/travelers/parking-transport/transportation/courtesy-hotel-shuttles/"
+        },
+        {
+          "label": "Internet Archive copy of the official page (2026-07-26)",
+          "url": "https://web.archive.org/web/20260726001933/https://www.ayreshotels.com/ayres-hotel-costa-mesa-newport-beach"
+        }
+      ]
+    }
+  ]
+}
