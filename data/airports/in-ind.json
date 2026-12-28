@@ -1,0 +1,536 @@
+{
+  "slug": "in-ind",
+  "city": "Indianapolis",
+  "citySlug": "ind",
+  "state": "IN",
+  "stateName": "Indiana",
+  "airportCode": "IND",
+  "airportName": "Indianapolis International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-27",
+  "intro": "This page covers Indianapolis International Airport’s (IND) official parking, with rates copied on December 27, 2026 from the airport’s official parking pages: Terminal Garage ($23 per day), Economy Lot ($9 per day), Park & Walk ($14 per day) and Valet ($32 per day). The airport says no reservations are needed and all parking is first-come, first-served. Below are one independent covered parking lot, Fast Park & Relax IND, and seven hotels in Indianapolis and Plainfield whose official pages describe parking or airport shuttle service. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.ind.com/parking",
+  "officialLots": [
+    {
+      "name": "Terminal Garage",
+      "category": "official",
+      "area": "Levels 2–5",
+      "address": null,
+      "access": "Walk to the terminal through a climate-controlled sky bridge.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published."
+      },
+      "driveUpDailyMax": "$23 per day",
+      "prebookRate": null,
+      "hourlyOrIncrement": "Hourly parking: $2 per half hour",
+      "rateNotes": "Rate as listed on 2026-12-27 on the official Indianapolis International Airport parking pages.",
+      "heightRestriction": "8 ft 2 in",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.ind.com/parking/terminal-garage",
+      "visitNotes": "Covered parking, with an open-air fifth floor. Hourly parking is on Level 3 and has 24/7 access. EV charging is available on Levels 3, 4 and 5. Car rental is located in the garage. Pay by credit card at pay stations in the Terminal Garage or Ground Transportation Center, or when exiting; cash is accepted at cashier booths.",
+      "sources": [
+        {
+          "label": "Official IND parking page",
+          "url": "https://www.ind.com/parking"
+        },
+        {
+          "label": "Official IND Terminal Garage page",
+          "url": "https://www.ind.com/parking/terminal-garage"
+        }
+      ],
+      "rateAsOf": "2026-12-27",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Economy Lot",
+      "category": "official",
+      "area": "Economy Lot",
+      "address": null,
+      "access": "Free 24/7 shuttle every 5–7 minutes to the Ground Transportation Center. The airport estimates about 15 minutes from car to terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published."
+      },
+      "driveUpDailyMax": "$9 per day",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-27 on the official Indianapolis International Airport parking pages.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.ind.com/parking/economy-lot",
+      "visitNotes": "Nearly 8,000 spaces. The airport says there are no additional fees. Around-the-clock vehicle assistance, including free jump starts and tire inflation: 317-487-5017. Pay by credit card at the Ground Transportation Center or when exiting; cash is accepted at cashier booths.",
+      "sources": [
+        {
+          "label": "Official IND parking page",
+          "url": "https://www.ind.com/parking"
+        },
+        {
+          "label": "Official IND Economy Lot page",
+          "url": "https://www.ind.com/parking/economy-lot"
+        }
+      ],
+      "rateAsOf": "2026-12-27",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Park & Walk",
+      "category": "official",
+      "area": "Park & Walk Lot",
+      "address": null,
+      "access": "Approximately an 8–9 minute walk to the terminal along a lighted path. No shuttle service.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published."
+      },
+      "driveUpDailyMax": "$14 per day",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-27 on the official Indianapolis International Airport parking pages.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.ind.com/parking/park-walk",
+      "visitNotes": "Credit card only; pay at the pay station when exiting. Cash is not accepted. Around-the-clock vehicle assistance: 317-487-5017.",
+      "sources": [
+        {
+          "label": "Official IND parking page",
+          "url": "https://www.ind.com/parking"
+        },
+        {
+          "label": "Official IND Park & Walk page",
+          "url": "https://www.ind.com/parking/park-walk"
+        }
+      ],
+      "rateAsOf": "2026-12-27",
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Valet",
+      "category": "official",
+      "area": "Level 3, Terminal Garage",
+      "address": null,
+      "access": "Drop off keys on Level 3 of the Terminal Garage and walk to the terminal via the pedestrian walkway.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published."
+      },
+      "driveUpDailyMax": "$32 per day",
+      "prebookRate": null,
+      "hourlyOrIncrement": "Minimum $9 per hour",
+      "rateNotes": "Rate as listed on 2026-12-27 on the official Indianapolis International Airport parking pages.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.ind.com/parking/valet",
+      "visitNotes": "Operated by Denison Parking, Inc. Customer service representatives are available 24/7. Complimentary plug-in stations for electric vehicles. Valet phone: 317-487-7275. Pay by credit card at pay stations in the Terminal Garage or Ground Transportation Center, or when exiting; cash is accepted at cashier booths.",
+      "sources": [
+        {
+          "label": "Official IND parking page",
+          "url": "https://www.ind.com/parking"
+        },
+        {
+          "label": "Official IND Valet page",
+          "url": "https://www.ind.com/parking/valet"
+        }
+      ],
+      "rateAsOf": "2026-12-27",
+      "lastChecked": "2026-12-27"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "name": "Fast Park & Relax IND",
+      "area": "Stansted Road, Indianapolis",
+      "address": "8550 Stansted Road, Indianapolis, IN 46241",
+      "phone": "317-241-7275",
+      "website": "https://www.thefastpark.com/airport-parking/indianapolis-ind",
+      "bookingUrl": "https://www.thefastpark.com/airport-parking/indianapolis-ind",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Open and staffed 24/7."
+      },
+      "shuttle": "Free shuttle service. The operator gives an average time of 5 minutes to the airport in normal conditions; shuttle frequency is not published.",
+      "offers": [
+        "Covered long-term parking",
+        "Free airport shuttle",
+        "Online reservations"
+      ],
+      "offersNotes": "The operator describes the facility as 100% covered parking. In certain cases, valet service may be provided at no additional cost.",
+      "visitNotes": "Guests arriving without a reservation are accommodated as space allows. Check availability before arriving.",
+      "feeNotes": "Daily parking rate $10, excluding all applicable taxes and airport fees (as listed on 2026-12-27).",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Fast Park & Relax IND official page",
+          "url": "https://www.thefastpark.com/airport-parking/indianapolis-ind"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Crowne Plaza Indianapolis-Airport",
+      "area": "South High School Road, Indianapolis",
+      "address": "2501 South High School Road, Indianapolis, IN 46241",
+      "phone": "317-244-6861",
+      "website": "https://www.ihg.com/crowneplaza/hotels/us/en/indianapolis/indap/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/crowneplaza/hotels/us/en/indianapolis/indap/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary 24-hour airport shuttle. For pickup, call 317-244-6861 and go to Ground Transportation Zone 2. IND lists this hotel as Crowne Plaza Hotel Indianapolis Airport among hotels offering courtesy shuttle service.",
+      "offers": [
+        "Park, Stay, and Go package",
+        "Complimentary parking for registered overnight guests",
+        "Free 24-hour airport shuttle"
+      ],
+      "offersNotes": "The Park, Stay, and Go package includes 8 days of complimentary parking.",
+      "visitNotes": "Confirm package terms and shuttle arrangements with the hotel.",
+      "feeNotes": "Complimentary parking for registered overnight guests; Park, Stay, and Go package includes 8 days of complimentary parking; $7 per day to park while gone (as listed on 2026-12-27).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Crowne Plaza Indianapolis-Airport official page",
+          "url": "https://www.ihg.com/crowneplaza/hotels/us/en/indianapolis/indap/hoteldetail"
+        },
+        {
+          "label": "Official IND hotel courtesy vehicles page",
+          "url": "https://www.ind.com/transportation-car-rental/hotel-courtesy-vehicles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Holiday Inn Indianapolis Airport",
+      "area": "Stansted Drive, Indianapolis",
+      "address": "8555 Stansted Drive, Indianapolis, IN 46241",
+      "phone": "317-856-6200",
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/indianapolis/indax/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/indianapolis/indax/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary airport shuttle available 24 hours daily, by request only. Call 317-856-6200 for pickup in Zone 2 Ground Transportation. IND lists this hotel as Holiday Inn Airport among hotels offering courtesy shuttle service.",
+      "offers": [
+        "Park, Stay and Fly program",
+        "Paid guest parking",
+        "Free 24-hour airport shuttle",
+        "EV chargers"
+      ],
+      "offersNotes": "The Park, Stay and Fly program is available for a fee to registered hotel guests. The hotel does not publish the program fee.",
+      "visitNotes": "Parking is for registered guests only, with in-and-out privileges. The hotel describes its parking as complimentary in one description, but its parking details list a daily charge; confirm the charge with the hotel.",
+      "feeNotes": "Self-parking $10 per vehicle overnight (as listed on 2026-12-27). Park, Stay and Fly program fee not published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Holiday Inn Indianapolis Airport official page",
+          "url": "https://www.ihg.com/holidayinn/hotels/us/en/indianapolis/indax/hoteldetail"
+        },
+        {
+          "label": "Official IND hotel courtesy vehicles page",
+          "url": "https://www.ind.com/transportation-car-rental/hotel-courtesy-vehicles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Baymont by Wyndham Plainfield/Indianapolis Airport Area",
+      "area": "Gateway Drive, Plainfield",
+      "address": "6010 Gateway Drive, Plainfield, IN 46168",
+      "phone": "317-203-9321",
+      "website": "https://www.wyndhamhotels.com/baymont/plainfield-indiana/baymont-inn-and-suites-plainfield-indianapolis-arpt-area/overview",
+      "bookingUrl": "https://www.wyndhamhotels.com/baymont/plainfield-indiana/baymont-inn-and-suites-plainfield-indianapolis-arpt-area/overview",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free airport shuttle. Shuttle hours and frequency are not published on the hotel page. IND lists this hotel as Baymont Inn & Suites Plainfield among hotels offering courtesy shuttle service.",
+      "offers": [
+        "Park Before You Fly packages",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "The hotel offers Park Before You Fly packages for an extra fee; the fee and package terms are not published.",
+      "visitNotes": "The hotel's page lists phone 317-203-9321, while IND's hotel shuttle list gives 317-837-9000.",
+      "feeNotes": "Park Before You Fly packages are available for an extra fee; amount not published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Baymont by Wyndham Plainfield/Indianapolis Airport Area official page",
+          "url": "https://www.wyndhamhotels.com/baymont/plainfield-indiana/baymont-inn-and-suites-plainfield-indianapolis-arpt-area/overview"
+        },
+        {
+          "label": "Official IND hotel courtesy vehicles page",
+          "url": "https://www.ind.com/transportation-car-rental/hotel-courtesy-vehicles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Holiday Inn Indianapolis - Airport Area N",
+      "area": "Fortune Circle West, Indianapolis",
+      "address": "5601 Fortune Circle West, Indianapolis, IN 46241",
+      "phone": "317-348-0033",
+      "website": "https://www.ihg.com/holidayinn/hotels/us/en/indianapolis/indfc/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinn/hotels/us/en/indianapolis/indfc/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free 24/7 airport shuttle service. Shuttle frequency and pickup location are not published.",
+      "offers": [
+        "Free parking",
+        "Free 24/7 airport shuttle"
+      ],
+      "offersNotes": "The hotel advertises free parking. A separate park-and-fly package is not described on the page checked.",
+      "visitNotes": "The hotel says it is 7 miles from Indianapolis International Airport. Ask the hotel before leaving a vehicle after checkout.",
+      "feeNotes": "Free parking (as listed on 2026-12-27). Terms for parking after checkout are not published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Holiday Inn Indianapolis - Airport Area N official page",
+          "url": "https://www.ihg.com/holidayinn/hotels/us/en/indianapolis/indfc/hoteldetail"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Wyndham Indianapolis Airport",
+      "area": "Executive Drive, Indianapolis",
+      "address": "2544 Executive Drive, Indianapolis, IN 46241",
+      "phone": "317-248-2481",
+      "website": "https://www.wyndhamhotels.com/wyndham/indianapolis-indiana/wyndham-indianapolis-airport/services-amenities",
+      "bookingUrl": "https://www.wyndhamhotels.com/wyndham/indianapolis-indiana/wyndham-indianapolis-airport/services-amenities",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free airport shuttle with limited availability. Contact the hotel upon arrival; alternate transportation may be needed if the shuttle is unavailable. IND lists this hotel as Wyndham Indianapolis West among hotels offering courtesy shuttle service.",
+      "offers": [
+        "Free airport shuttle"
+      ],
+      "offersNotes": "The hotel page checked does not describe a park-and-fly package or publish parking rates.",
+      "visitNotes": "IND lists the same phone number under the name Wyndham Indianapolis West.",
+      "feeNotes": null,
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Wyndham Indianapolis Airport official page",
+          "url": "https://www.wyndhamhotels.com/wyndham/indianapolis-indiana/wyndham-indianapolis-airport/services-amenities"
+        },
+        {
+          "label": "Official IND hotel courtesy vehicles page",
+          "url": "https://www.ind.com/transportation-car-rental/hotel-courtesy-vehicles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Holiday Inn Express Indianapolis Airport",
+      "area": "Cambridge Way, Plainfield",
+      "address": "6296 Cambridge Way, Plainfield, IN 46168",
+      "phone": "317-839-9000",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/plainfield/indsw/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/plainfield/indsw/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "The hotel page says it does not offer a free airport shuttle and says guests leaving a vehicle after checkout can book another form of transportation. IND lists this hotel as Holiday Inn Express Plainfield among hotels offering courtesy shuttle service.",
+      "offers": [
+        "Free guest parking",
+        "Parking after checkout for up to 10 days"
+      ],
+      "offersNotes": "Free surface parking is available while staying at the hotel. Guests can leave their vehicle in the lot for up to 10 days after checkout.",
+      "visitNotes": "Parking is for registered guests only. Confirm current shuttle arrangements because the airport and hotel pages differ.",
+      "feeNotes": "Complimentary parking for hotel guests (as listed on 2026-12-27).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Holiday Inn Express Indianapolis Airport official page",
+          "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/plainfield/indsw/hoteldetail"
+        },
+        {
+          "label": "Official IND hotel courtesy vehicles page",
+          "url": "https://www.ind.com/transportation-car-rental/hotel-courtesy-vehicles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Staybridge Suites Indianapolis-Airport",
+      "area": "Cambridge Way, Plainfield",
+      "address": "6295 Cambridge Way, Plainfield, IN 46168",
+      "phone": "317-839-2700",
+      "website": "https://www.ihg.com/staybridge/hotels/us/en/plainfield/indpf/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/staybridge/hotels/us/en/plainfield/indpf/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "The hotel page says there is no complimentary local area shuttle; it does not publish an airport shuttle schedule. IND lists this hotel as Staybridge Suites Indianapolis Airport among hotels offering courtesy shuttle service.",
+      "offers": [
+        "Free guest parking",
+        "Courtesy airport shuttle listed by the airport"
+      ],
+      "offersNotes": "The hotel page checked does not describe a park-and-fly package.",
+      "visitNotes": "The hotel says it is six miles from Indianapolis International Airport. Confirm shuttle arrangements and ask before leaving a vehicle after checkout.",
+      "feeNotes": "Complimentary on-site parking for hotel guests (as listed on 2026-12-27).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-27",
+      "sources": [
+        {
+          "label": "Staybridge Suites Indianapolis-Airport official page",
+          "url": "https://www.ihg.com/staybridge/hotels/us/en/plainfield/indpf/hoteldetail"
+        },
+        {
+          "label": "Official IND hotel courtesy vehicles page",
+          "url": "https://www.ind.com/transportation-car-rental/hotel-courtesy-vehicles"
+        }
+      ]
+    }
+  ]
+}
