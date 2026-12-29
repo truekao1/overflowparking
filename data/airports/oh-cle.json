@@ -1,0 +1,682 @@
+{
+  "slug": "oh-cle",
+  "city": "Cleveland",
+  "citySlug": "cle",
+  "state": "OH",
+  "stateName": "Ohio",
+  "airportCode": "CLE",
+  "airportName": "Cleveland Hopkins International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-28",
+  "intro": "This page covers six official Cleveland Hopkins International Airport (CLE) parking options, with rates copied on December 28, 2026 from the airport’s official parking page: Smart Garage ($26/day), Brown Lot ($15/day), Blue Lot ($24/day minimum), Premium Reserved Red Lot ($29/day, reservation only), Orange Lot ($21/day minimum) and Curbside Valet ($37/day). Below are four independent shuttle parking lots and six hotels in Cleveland, Brookpark, Middleburg Heights, Fairview Park and North Olmsted, chosen from operator websites and CLE’s hotel shuttle list. La Quinta Cleveland Airport West limits its shuttle to weekday daytime hours; check each schedule before booking. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.clevelandairport.com/parking-transportation/parking-map-locations",
+  "officialLots": [
+    {
+      "name": "Smart Garage",
+      "category": "official",
+      "area": "Attached to the terminal",
+      "address": null,
+      "access": "Attached to the terminal building via a skywalk on level three and a walkway on level one.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport says Cleveland Airport parking is available 24 hours a day, 7 days a week."
+      },
+      "driveUpDailyMax": "$26/day",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$7.00/hour",
+      "rateNotes": "Rate as listed on 2026-12-28 on the official Cleveland Hopkins International Airport parking page.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.clevelandairport.com/book/CLE/Parking?parkingCmd=collectParkingDetails",
+      "visitNotes": "Parking guidance system with electronic signage and LED lights. Pull a ticket on entry; credit card accepted on exit. The airport says you can reserve two hours in advance for a guaranteed spot.",
+      "sources": [
+        {
+          "label": "Official CLE parking map and locations page",
+          "url": "https://www.clevelandairport.com/parking-transportation/parking-map-locations"
+        }
+      ],
+      "rateAsOf": "2026-12-28",
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Brown Lot",
+      "category": "official",
+      "area": "Rocky River Drive",
+      "address": "4960 Rocky River Drive",
+      "access": "Airport shuttle every 15 minutes to and from the Ground Transportation Center.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport says Cleveland Airport parking is available 24 hours a day, 7 days a week."
+      },
+      "driveUpDailyMax": "$15/day",
+      "prebookRate": "$13.00 per day",
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-28 on the official Cleveland Hopkins International Airport parking page.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://parking.clevelandairport.com/book/CLE/Parking?parkingCmd=collectParkingDetails",
+      "visitNotes": "Located just north of the I-480 underpass at the intersection of Rocky River Drive and Brookpark Road. Six bus shelters. Credit card only.",
+      "sources": [
+        {
+          "label": "Official CLE parking map and locations page",
+          "url": "https://www.clevelandairport.com/parking-transportation/parking-map-locations"
+        }
+      ],
+      "rateAsOf": "2026-12-28",
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Blue Lot",
+      "category": "official",
+      "area": "North of the terminal",
+      "address": null,
+      "access": "Covered parking lot on airport property just north of the terminal.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport says Cleveland Airport parking is available 24 hours a day, 7 days a week."
+      },
+      "driveUpDailyMax": "$24.00 daily minimum rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-28 on the official Cleveland Hopkins International Airport parking page.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.clevelandairport.com/parking-transportation/parking-map-locations",
+      "visitNotes": "Enter by turning right onto Park Road from Inner Drive before the arrivals deck, then right into the Blue Lot. Credit card only.",
+      "sources": [
+        {
+          "label": "Official CLE parking map and locations page",
+          "url": "https://www.clevelandairport.com/parking-transportation/parking-map-locations"
+        }
+      ],
+      "rateAsOf": "2026-12-28",
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Premium Reserved Red Lot",
+      "category": "official",
+      "area": "North of the terminal",
+      "address": null,
+      "access": "Covered walkway to the terminal.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport says Cleveland Airport parking is available 24 hours a day, 7 days a week."
+      },
+      "driveUpDailyMax": null,
+      "prebookRate": "$29.00/day",
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-28 on the official Cleveland Hopkins International Airport parking page.",
+      "heightRestriction": null,
+      "reservationRequired": true,
+      "bookingUrl": "https://parking.clevelandairport.com/book/CLE/Parking?parkingCmd=collectParkingDetails",
+      "visitNotes": "Covered surface lot with guaranteed parking. Reservation only. Located across the street from the Blue Lot. Credit card only.",
+      "sources": [
+        {
+          "label": "Official CLE parking map and locations page",
+          "url": "https://www.clevelandairport.com/parking-transportation/parking-map-locations"
+        }
+      ],
+      "rateAsOf": "2026-12-28",
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Orange Lot",
+      "category": "official",
+      "area": "Across Park Road from the Smart Garage",
+      "address": null,
+      "access": "Connected to the Smart Parking Garage via skywalk, with covered access to the terminal.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport says Cleveland Airport parking is available 24 hours a day, 7 days a week."
+      },
+      "driveUpDailyMax": "$21.00 daily minimum rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-28 on the official Cleveland Hopkins International Airport parking page.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.clevelandairport.com/parking-transportation/parking-map-locations",
+      "visitNotes": "Enter by turning left onto Park Road from Inner Drive before the baggage deck. Credit card only.",
+      "sources": [
+        {
+          "label": "Official CLE parking map and locations page",
+          "url": "https://www.clevelandairport.com/parking-transportation/parking-map-locations"
+        }
+      ],
+      "rateAsOf": "2026-12-28",
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Curbside Valet",
+      "category": "official",
+      "area": "Upper roadway by Door 1",
+      "address": null,
+      "access": "Drop off your car at the curbside valet on the upper roadway by Door 1.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The airport says Cleveland Airport parking is available 24 hours a day, 7 days a week."
+      },
+      "driveUpDailyMax": "$37/day",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-28 on the official Cleveland Hopkins International Airport parking page.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.clevelandairport.com/parking-transportation/parking-map-locations",
+      "visitNotes": "24-hour curbside valet parking. For more information, call (216) 862-2738.",
+      "sources": [
+        {
+          "label": "Official CLE parking map and locations page",
+          "url": "https://www.clevelandairport.com/parking-transportation/parking-map-locations"
+        }
+      ],
+      "rateAsOf": "2026-12-28",
+      "lastChecked": "2026-12-28"
+    }
+  ],
+  "listings": [
+    {
+      "category": "offsite",
+      "name": "CLEPark",
+      "area": "Engle Road, Brookpark",
+      "address": "5775 Engle Road, Brookpark, OH",
+      "phone": "216-870-4100",
+      "website": "https://clepark.com/",
+      "bookingUrl": "https://clepark.com/booking",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily operating hours are not published."
+      },
+      "shuttle": "Free airport shuttle. Your check-in time is your shuttle time. Tell the operator in advance if you will be more than 15 minutes early or late. When you return, collect your bags and call; the pickup location changes with the time of day and airport traffic. The operator says it does not meet at the shuttle lot.",
+      "offers": [
+        "Long-term parking",
+        "Free airport shuttle",
+        "Online reservations"
+      ],
+      "offersNotes": "Gated and fenced lot with 24/7 surveillance.",
+      "visitNotes": "Book online with your check-in and check-out dates and times.",
+      "feeNotes": "Daily rates starting at $10.00 (as listed on 2026-12-28).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "CLEPark official page",
+          "url": "https://clepark.com/"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "CLE Airport Express Parking",
+      "area": "Brookpark Road, Cleveland",
+      "address": "18100 Brookpark Road, Cleveland, OH",
+      "phone": "216-212-2727",
+      "website": "https://cleairportexpressparking.com/",
+      "bookingUrl": "https://cleairportexpressparking.com/book-parking",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator says it is open 24/7/365."
+      },
+      "shuttle": "Free private shuttle buses serving all terminals. Your check-in time is your shuttle time. Tell the operator in advance if you will be more than 15 minutes early or late. When you return, collect your bags and call; the pickup location changes with the time of day and airport traffic. The operator says it does not meet at the shuttle lot.",
+      "offers": [
+        "Long-term parking",
+        "Free airport shuttle",
+        "Online reservations",
+        "Auto detailing"
+      ],
+      "offersNotes": "Fenced and gated lot with 24/7 video surveillance.",
+      "visitNotes": "Reserve and pay online through the operator’s website.",
+      "feeNotes": "Daily rates starting at $10.50 (as listed on 2026-12-28).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "CLE Airport Express Parking official page",
+          "url": "https://cleairportexpressparking.com/"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "Airport Fast Park CLE",
+      "area": "Snow Road, Brook Park",
+      "address": "18899 Snow Road, Brook Park, OH 44142",
+      "phone": "216-265-0500",
+      "website": "https://www.thefastpark.com/airport-parking/cleveland-hopkins-cle-afp",
+      "bookingUrl": "https://www.thefastpark.com/airport-parking/cleveland-hopkins-cle-afp",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator says the facility is open and staffed 24/7."
+      },
+      "shuttle": "Free shuttle service. The operator estimates an average 4-minute ride to the airport in normal conditions; shuttle frequency is not published.",
+      "offers": [
+        "Covered long-term parking",
+        "Free airport shuttle",
+        "Online reservations"
+      ],
+      "offersNotes": "Two covered parking structures. In certain cases, valet service may be provided at no additional cost.",
+      "visitNotes": "A staff member directs you to a parking space, and the driver assists with luggage.",
+      "feeNotes": "Daily parking rate $18.00 (as listed on 2026-12-28).",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "Airport Fast Park CLE official page",
+          "url": "https://www.thefastpark.com/airport-parking/cleveland-hopkins-cle-afp"
+        }
+      ]
+    },
+    {
+      "category": "offsite",
+      "name": "2 Birds Shuttle & Detail",
+      "area": "W 150th St, Cleveland",
+      "address": "4226 W 150th St, Cleveland, OH 44135",
+      "phone": "216-905-3680",
+      "website": "https://www.2birdsshuttleanddetail.com/",
+      "bookingUrl": "https://www.2birdsshuttleanddetail.com/reserve",
+      "hours": {
+        "monday": "4:00 AM–1:00 AM",
+        "tuesday": "4:00 AM–1:00 AM",
+        "wednesday": "4:00 AM–1:00 AM",
+        "thursday": "4:00 AM–1:00 AM",
+        "friday": "4:00 AM–1:00 AM",
+        "saturday": "4:00 AM–1:00 AM",
+        "sunday": "4:00 AM–1:00 AM",
+        "notes": "Operating hours listed as Monday–Sunday, 4 a.m.–1 a.m."
+      },
+      "shuttle": "Shuttle included with a paid parking reservation, available 7 days a week. Shuttle frequency and airport pickup location are not published on the pages checked.",
+      "offers": [
+        "Daily and long-term parking",
+        "Free airport shuttle",
+        "Auto detailing"
+      ],
+      "offersNotes": "Secured, monitored lot less than two miles from the airport.",
+      "visitNotes": "Reserve and pay through the operator’s website.",
+      "feeNotes": null,
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "2 Birds Shuttle & Detail official website",
+          "url": "https://www.2birdsshuttleanddetail.com/"
+        },
+        {
+          "label": "2 Birds Shuttle & Detail services",
+          "url": "https://www.2birdsshuttleanddetail.com/services"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Holiday Inn Express Cleveland Airport - Brook Park",
+      "area": "Snow Road, Brook Park",
+      "address": "16330 Snow Road, Brookpark, OH 44142",
+      "phone": "(216) 433-0004",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/brookpark/bokoh/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/brookpark/bokoh/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary airport shuttle daily, 5:00 AM–10:00 PM. From Baggage Claim Carousel #1, follow signs to Hotel Shuttle Pick up Area #9. CLE lists this hotel among hotels with shuttle service to the airport.",
+      "offers": [
+        "Park N Fly package",
+        "Paid self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Buy the Park N Fly package by contacting the front desk. Maximum 7 nights of parking allowed.",
+      "visitNotes": "Parking is for registered guests only. Without a package, guests must remove their vehicle at checkout. The hotel’s introductory description mentions free parking, while its parking details list a daily charge; confirm the charge with the hotel.",
+      "feeNotes": "Self-parking $10 per day (as listed on 2026-12-28). Park N Fly package fee not published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "Holiday Inn Express Cleveland Airport - Brook Park official page",
+          "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/brookpark/bokoh/hoteldetail"
+        },
+        {
+          "label": "Official CLE hotel shuttles page",
+          "url": "https://www.clevelandairport.com/parking-transportation/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Crowne Plaza Cleveland Airport",
+      "area": "Engle Road, Middleburg Heights",
+      "address": "7230 Engle Road, Middleburg Heights, OH 44130",
+      "phone": "(440) 243-4040",
+      "website": "https://www.ihg.com/crowneplaza/hotels/us/en/middleburg-heights/clemh/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/crowneplaza/hotels/us/en/middleburg-heights/clemh/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Complimentary airport shuttle upon request. The hotel describes the shuttle as 24 hours a day, seven days a week, but its detailed schedule lists daily hours of 4:00 AM–11:45 PM; confirm overnight service. From baggage claim, follow signs to the hotel shuttle pick-up area. CLE lists this hotel among hotels with shuttle service to the airport.",
+      "offers": [
+        "Park and fly packages",
+        "Complimentary guest parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "The hotel offers park and fly packages but does not publish package details or fees on the page checked.",
+      "visitNotes": "Confirm package terms with the hotel.",
+      "feeNotes": "Self-parking is complimentary for hotel guests (as listed on 2026-12-28).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "Crowne Plaza Cleveland Airport official page",
+          "url": "https://www.ihg.com/crowneplaza/hotels/us/en/middleburg-heights/clemh/hoteldetail"
+        },
+        {
+          "label": "Official CLE hotel shuttles page",
+          "url": "https://www.clevelandairport.com/parking-transportation/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Wyndham Cleveland Airport",
+      "area": "W 150th St, Cleveland",
+      "address": "4277 W 150th St, Cleveland, OH 44135",
+      "phone": "(216) 252-5333",
+      "website": "https://www.wyndhamhotels.com/wyndham/cleveland-ohio/wyndham-cleveland-airport",
+      "bookingUrl": "https://www.wyndhamhotels.com/wyndham/cleveland-ohio/wyndham-cleveland-airport",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free airport shuttle daily, 7:00 AM–11:00 PM. CLE lists this hotel among hotels with shuttle service to the airport.",
+      "offers": [
+        "Park & Fly options",
+        "Paid parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "The hotel lists paid parking, including Park & Fly options; it does not publish parking rates on the page checked.",
+      "visitNotes": "Confirm parking and package terms with the hotel.",
+      "feeNotes": null,
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "Wyndham Cleveland Airport official page",
+          "url": "https://www.wyndhamhotels.com/wyndham/cleveland-ohio/wyndham-cleveland-airport"
+        },
+        {
+          "label": "Official CLE hotel shuttles page",
+          "url": "https://www.clevelandairport.com/parking-transportation/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "La Quinta Inn & Suites by Wyndham Cleveland - Airport North",
+      "area": "W 150th St, Cleveland",
+      "address": "4222 W 150 St., Cleveland, OH 44135",
+      "phone": "(216) 251-8500",
+      "website": "https://www.wyndhamhotels.com/laquinta/cleveland-ohio/la-quinta-cleveland-airport-north",
+      "bookingUrl": "https://www.wyndhamhotels.com/laquinta/cleveland-ohio/la-quinta-cleveland-airport-north",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free airport shuttle to and from CLE, running daily from 4:00 AM to 12:00 AM. CLE lists this hotel among hotels with shuttle service to the airport.",
+      "offers": [
+        "Stay and Go airport parking",
+        "Free parking during your stay",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Ask the hotel about Stay and Go airport parking rates if you want to leave your car.",
+      "visitNotes": "The hotel publishes free on-site parking during a stay, separately from Stay and Go airport parking.",
+      "feeNotes": "Free on-site parking during your stay (as listed on 2026-12-28). Stay and Go rates are not published.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "La Quinta Inn & Suites by Wyndham Cleveland - Airport North official page",
+          "url": "https://www.wyndhamhotels.com/laquinta/cleveland-ohio/la-quinta-cleveland-airport-north"
+        },
+        {
+          "label": "Official CLE hotel shuttles page",
+          "url": "https://www.clevelandairport.com/parking-transportation/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "Ramada by Wyndham Cleveland Airport West",
+      "area": "Brookpark Rd, Fairview Park",
+      "address": "22115 Brookpark Rd, Fairview Park, OH 44126",
+      "phone": "(440) 734-4500",
+      "website": "https://www.wyndhamhotels.com/ramada/fairview-park-ohio/ramada-cleveland-airport-west",
+      "bookingUrl": "https://www.wyndhamhotels.com/ramada/fairview-park-ohio/ramada-cleveland-airport-west",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Paid airport shuttle. The hotel does not publish the shuttle fee or schedule on the page checked. CLE lists this hotel among hotels with shuttle service to the airport.",
+      "offers": [
+        "Park Before You Fly",
+        "Paid airport shuttle"
+      ],
+      "offersNotes": "Book Park Before You Fly in advance with the front desk.",
+      "visitNotes": "Confirm fees and shuttle arrangements with the hotel before booking.",
+      "feeNotes": null,
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "Ramada by Wyndham Cleveland Airport West official page",
+          "url": "https://www.wyndhamhotels.com/ramada/fairview-park-ohio/ramada-cleveland-airport-west"
+        },
+        {
+          "label": "Official CLE hotel shuttles page",
+          "url": "https://www.clevelandairport.com/parking-transportation/ground-transportation/hotel-shuttles"
+        }
+      ]
+    },
+    {
+      "category": "hotel",
+      "name": "La Quinta Inn & Suites by Wyndham Cleveland Airport West",
+      "area": "Country Club Blvd, North Olmsted",
+      "address": "25105 Ctry Club Blvd., North Olmsted, OH 44070",
+      "phone": "(440) 734-4477",
+      "website": "https://www.wyndhamhotels.com/laquinta/north-olmsted-ohio/la-quinta-cleveland-airport-west",
+      "bookingUrl": "https://www.wyndhamhotels.com/laquinta/north-olmsted-ohio/la-quinta-cleveland-airport-west",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Hotel parking hours are not published as a daily table."
+      },
+      "shuttle": "Free shuttle to CLE Monday–Friday, 8:00 AM–4:00 PM; no shuttle on holidays. CLE lists this hotel among hotels with shuttle service to the airport.",
+      "offers": [
+        "Free on-site parking",
+        "Free weekday airport shuttle"
+      ],
+      "offersNotes": "The page checked does not describe a park-and-fly package or extended parking while traveling.",
+      "visitNotes": "The published shuttle schedule is limited to weekdays; plan other transportation for evenings and weekends.",
+      "feeNotes": "Free on-site parking (as listed on 2026-12-28).",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "lastChecked": "2026-12-28",
+      "sources": [
+        {
+          "label": "La Quinta Inn & Suites by Wyndham Cleveland Airport West official page",
+          "url": "https://www.wyndhamhotels.com/laquinta/north-olmsted-ohio/la-quinta-cleveland-airport-west"
+        },
+        {
+          "label": "Official CLE hotel shuttles page",
+          "url": "https://www.clevelandairport.com/parking-transportation/ground-transportation/hotel-shuttles"
+        }
+      ]
+    }
+  ]
+}
