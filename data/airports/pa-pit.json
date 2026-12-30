@@ -1,0 +1,533 @@
+{
+  "slug": "pa-pit",
+  "city": "Pittsburgh",
+  "citySlug": "pit",
+  "state": "PA",
+  "stateName": "Pennsylvania",
+  "airportCode": "PIT",
+  "airportName": "Pittsburgh International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-29",
+  "intro": "This page covers four official Pittsburgh International Airport (PIT) parking options, with rates copied on December 29, 2026 from the airport’s official parking page: Shuttle Lot ($12/day), Terminal Lot ($28/day), Terminal Garage ($38/day) and PIT Executive (reservation only, as low as $35/day), all before taxes. Below are five independent shuttle parking operators in Coraopolis and Moon Township and three hotels in Pittsburgh that describe park-and-fly packages, chosen from operators’ own websites. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://parkingreservations.flypittsburgh.com/",
+  "officialLots": [
+    {
+      "name": "Shuttle Lot",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Airport parking shuttle to and from the Arrivals (middle) level, by Door 5 outside Baggage Claim. Walking to the pre-security terminal from this lot is not possible.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Lot hours are not separately published. The airport says its parking shuttles operate 24/7/365, including holidays."
+      },
+      "driveUpDailyMax": "$12/day",
+      "prebookRate": "As low as $8/day",
+      "hourlyOrIncrement": "Up to 2 hours $5; up to 3 hours $10; after that $12 daily.",
+      "rateNotes": "Rate as listed on 2026-12-29 on the official Pittsburgh International Airport parking page. All rates exclude 11.5% taxes. “As low as” rates require booking on ParkAtPIT.com at least 7 days in advance.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://parkingreservations.flypittsburgh.com/",
+      "visitNotes": "Shuttles pick up at five shelters about every ten minutes; the ride takes less than ten minutes. Shuttles are wheelchair accessible. Ten free Level I EV charging spaces are available on a first-come basis and cannot be reserved; bring your own cable. Reservations can be changed or canceled any time before the scheduled entry time. Oversized vehicles and trailers are prohibited in on-site lots. Cash is accepted only at Cashier lanes at the exit plazas.",
+      "sources": [
+        {
+          "label": "Official Pittsburgh International Airport parking page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-29",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Terminal Lot",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "3–5 minute walk to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport parking page does not publish daily hours for this lot."
+      },
+      "driveUpDailyMax": "$28/day",
+      "prebookRate": "As low as $24/day",
+      "hourlyOrIncrement": "Up to 2 hours $15; after that $28 daily.",
+      "rateNotes": "Rate as listed on 2026-12-29 on the official Pittsburgh International Airport parking page. All rates exclude 11.5% taxes. “As low as” rates require booking on ParkAtPIT.com at least 7 days in advance.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://parkingreservations.flypittsburgh.com/",
+      "visitNotes": "Pay stations are at the walkway entrances and accept digital payments. Reservations can be changed or canceled any time before the scheduled entry time. Oversized vehicles and trailers are prohibited in on-site lots. Cash is accepted only at Cashier lanes at the exit plazas.",
+      "sources": [
+        {
+          "label": "Official Pittsburgh International Airport parking page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-29",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Terminal Garage",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "3–5 minute walk to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport parking page does not publish daily hours for this lot."
+      },
+      "driveUpDailyMax": "$38/day",
+      "prebookRate": "As low as $28/day",
+      "hourlyOrIncrement": "Up to 30 minutes $8; up to 1 hour $12; up to 2 hours $18; after that $38 daily.",
+      "rateNotes": "Rate as listed on 2026-12-29 on the official Pittsburgh International Airport parking page. All rates exclude 11.5% taxes. “As low as” rates require booking on ParkAtPIT.com at least 7 days in advance.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://parkingreservations.flypittsburgh.com/",
+      "visitNotes": "33 free Level I EV charging spaces (8 on each level), subject to availability and cannot be reserved; bring your own cable. Reservations can be changed or canceled any time before the scheduled entry time. Oversized vehicles and trailers are prohibited in on-site lots. Cash is accepted only at Cashier lanes at the exit plazas.",
+      "sources": [
+        {
+          "label": "Official Pittsburgh International Airport parking page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-29",
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "PIT Executive",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "3–5 minute walk to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport parking page does not publish daily hours for this lot."
+      },
+      "driveUpDailyMax": null,
+      "prebookRate": "As low as $35/day",
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rate as listed on 2026-12-29 on the official Pittsburgh International Airport parking page. All rates exclude 11.5% taxes. “As low as” rates require booking on ParkAtPIT.com at least 7 days in advance.",
+      "heightRestriction": null,
+      "reservationRequired": true,
+      "bookingUrl": "https://parkingreservations.flypittsburgh.com/",
+      "visitNotes": "Reservation only; no drive-up availability. Reservations can be changed or canceled any time before the scheduled entry time. Oversized vehicles and trailers are prohibited in on-site lots. Cash is accepted only at Cashier lanes at the exit plazas.",
+      "sources": [
+        {
+          "label": "Official Pittsburgh International Airport parking page",
+          "url": "https://flypittsburgh.com/pittsburgh-international-airport/parking"
+        }
+      ],
+      "rateAsOf": "2026-12-29",
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "listings": [
+    {
+      "name": "Charlie Brown’s Airport Parking",
+      "category": "offsite",
+      "area": "Coraopolis",
+      "address": "600 Flaugherty Run Rd, Coraopolis, PA 15108",
+      "phone": "412-262-4931",
+      "website": "https://www.charliebrownsairportparking.com/",
+      "bookingUrl": "https://www.charliebrownsairportparking.com/reservation/book/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Open and staffed 24 hours a day, 365 days a year."
+      },
+      "shuttle": "Free on-demand shuttle buses to and from the airport, 24 hours a day. Allow 15 minutes for check-in and transportation to the terminal.",
+      "offers": [
+        "Valet parking",
+        "Free airport shuttle",
+        "EV charging",
+        "Luggage assistance",
+        "Emergency car care"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": true,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Accepts cash, debit and credit cards.",
+      "feeNotes": "$11 daily with reservation (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Charlie Brown’s Airport Parking official website",
+          "url": "https://www.charliebrownsairportparking.com/"
+        },
+        {
+          "label": "Charlie Brown’s how it works",
+          "url": "https://www.charliebrownsairportparking.com/how-it-works/"
+        },
+        {
+          "label": "Charlie Brown’s rates",
+          "url": "https://www.charliebrownsairportparking.com/rates-reservations/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Fast Park & Relax Pittsburgh",
+      "category": "offsite",
+      "area": "Coraopolis",
+      "address": "651 Moon Clinton Road, Coraopolis, PA 15108",
+      "phone": "724-858-3278",
+      "website": "https://www.thefastpark.com/airport-parking/pittsburgh-pit",
+      "bookingUrl": "https://www.thefastpark.com/airport-parking/pittsburgh-pit",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator says this Pittsburgh facility is open and staffed 24/7."
+      },
+      "shuttle": "Free car-to-terminal shuttle. A staff member directs you to a space, and the shuttle driver picks you up at your car and assists with luggage. The operator estimates about 6 minutes to the airport in normal conditions.",
+      "offers": [
+        "Self-parking",
+        "Free airport shuttle",
+        "Luggage assistance",
+        "Emergency car care"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Credit/debit card only.",
+      "feeNotes": "Daily parking rate $9 (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "Fast Park & Relax official Pittsburgh page",
+          "url": "https://www.thefastpark.com/airport-parking/pittsburgh-pit"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "The Parking Spot Pittsburgh",
+      "category": "offsite",
+      "area": "Coraopolis",
+      "address": "701 Flaugherty Run Road, Coraopolis, PA 15108",
+      "phone": "412-262-8188",
+      "website": "https://www.theparkingspot.com/locations/pittsburgh",
+      "bookingUrl": "https://www.theparkingspot.com/locations/pittsburgh",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily operating hours are not published on the Pittsburgh location page."
+      },
+      "shuttle": "Shuttle picks you up at your vehicle and assists with luggage. Shuttle tracking is available in the operator’s app. The page does not state shuttle frequency or whether the shuttle has a separate charge.",
+      "offers": [
+        "Covered indoor parking",
+        "Airport shuttle",
+        "Luggage assistance"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Clearance is 10 feet. Scan a QR code to enter. Reservations can be changed up to 1 hour before the scheduled check-in time.",
+      "feeNotes": "Indoor parking from $11.95/day (as listed on 2026-12-29).",
+      "sources": [
+        {
+          "label": "The Parking Spot official Pittsburgh page",
+          "url": "https://www.theparkingspot.com/locations/pittsburgh"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Globe Airport Parking",
+      "category": "offsite",
+      "area": "Moon Township",
+      "address": "8608 University Blvd, Moon Township, PA 15108",
+      "phone": "(412) 264-4373",
+      "website": "https://www.globeparking.com/",
+      "bookingUrl": "https://reservations.globeparking.com/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator says it is open 24 hours a day, 7 days a week, 365 days a year."
+      },
+      "shuttle": "24/7 shuttle service between the lot and Pittsburgh Airport, with baggage assistance. The operator’s pages checked do not specify a return pickup location or whether the shuttle has a separate charge.",
+      "offers": [
+        "Valet parking",
+        "Airport shuttle",
+        "Car washing",
+        "Auto detailing"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Hand over your keys on arrival. The lot is secured and has cameras. Call the operator to confirm rates and directions.",
+      "feeNotes": "Rates not published on the operator pages checked.",
+      "sources": [
+        {
+          "label": "Globe Airport Parking official website",
+          "url": "https://www.globeparking.com/"
+        },
+        {
+          "label": "Globe Airport Parking information",
+          "url": "https://www.globeparking.com/airport-parking-information"
+        },
+        {
+          "label": "Globe Airport Parking shuttle information",
+          "url": "https://www.globeparking.com/shuttles-from-the-parking-lot"
+        },
+        {
+          "label": "Globe Airport Parking address (ParkingAccess)",
+          "url": "https://parkingaccess.com/airport-parking/lot-globe-airport-parking-pit"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Air Marino Airport Parking",
+      "category": "offsite",
+      "area": "Coraopolis",
+      "address": "800 Flaugherty Run Road, Coraopolis, PA 15108",
+      "phone": "(412) 262-7275",
+      "website": "https://airmarino.com/",
+      "bookingUrl": "https://airmarino.com/reservations.html",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The operator says the lot is staffed 24 hours a day, 365 days a year."
+      },
+      "shuttle": "On-demand vans. After returning, collect your luggage and call the operator; its FAQ says vans pick up outside commercial door #8. Pittsburgh opened a new terminal, so confirm the pickup point when you land. The FAQ does not state whether the shuttle has a separate charge.",
+      "offers": [
+        "Valet parking",
+        "Airport shuttle",
+        "Luggage assistance",
+        "Emergency car care"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Drive-ins are welcome; no reservation fee or prepayment. Pay when you return.",
+      "feeNotes": "Reservation fee: none (as listed on 2026-12-29). Daily parking rate not published on the pages checked.",
+      "sources": [
+        {
+          "label": "Air Marino Airport Parking official website",
+          "url": "https://airmarino.com/"
+        },
+        {
+          "label": "Air Marino Airport Parking FAQ",
+          "url": "https://airmarino.com/faq.html"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Holiday Inn Express & Suites Pittsburgh Airport",
+      "category": "hotel",
+      "area": "Pittsburgh",
+      "address": "5311 Campbells Run Road, Pittsburgh, PA 15205",
+      "phone": "1-412-788-8400",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/pittsburgh/pitex/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/pittsburgh/pitex/hoteldetail/hotel-offers",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The hotel page does not publish separate parking hours. Confirm package availability and shuttle arrangements with the hotel."
+      },
+      "shuttle": "Free airport shuttle every day from 4 AM to midnight. When you land, call the front desk from door 8. Seating is limited and the shuttle is not ADA accessible.",
+      "offers": [
+        "Park and fly",
+        "Free airport shuttle",
+        "Self-parking"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "visitNotes": "The hotel’s offers page lists Park and Fly parking for up to 7 days while you travel. Confirm the package terms when booking.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Holiday Inn Express Pittsburgh Airport official offers",
+          "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/pittsburgh/pitex/hoteldetail/hotel-offers"
+        },
+        {
+          "label": "Holiday Inn Express Pittsburgh Airport official hotel page",
+          "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/pittsburgh/pitex/hoteldetail"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Staybridge Suites Pittsburgh Airport",
+      "category": "hotel",
+      "area": "Pittsburgh",
+      "address": "239 Summit Park Drive, Pittsburgh, PA 15275",
+      "phone": "1-412-505-8218",
+      "website": "https://www.ihg.com/staybridge/hotels/us/en/pittsburgh/pitsu/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/staybridge/hotels/us/en/pittsburgh/pitsu/hoteldetail/directions",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The hotel page does not publish separate parking hours. Confirm package availability and shuttle arrangements with the hotel."
+      },
+      "shuttle": "The hotel describes a free airport shuttle; after landing, go to door number 8 and call the hotel. The same page also contains a conflicting “Shuttle not available” entry, so confirm the shuttle and its hours before booking.",
+      "offers": [
+        "Park and fly",
+        "Airport shuttle",
+        "On-site parking",
+        "On-site valet"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": true,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "visitNotes": "Overnight guests park for free, and the hotel offers Park and Fly packages. The page does not specify how many parking days the packages include.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Staybridge Suites Pittsburgh Airport official parking and directions",
+          "url": "https://www.ihg.com/staybridge/hotels/us/en/pittsburgh/pitsu/hoteldetail/directions"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Wyndham Garden Pittsburgh Airport",
+      "category": "hotel",
+      "area": "Pittsburgh",
+      "address": "One Industry Lane, Pittsburgh, PA 15275",
+      "phone": "724-213-0709",
+      "website": "https://www.wyndhamhotels.com/wyndham-garden/pittsburgh-pennsylvania/wyndham-garden-pittsburgh-airport",
+      "bookingUrl": "https://www.wyndhamhotels.com/wyndham-garden/pittsburgh-pennsylvania/wyndham-garden-pittsburgh-airport",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The hotel page does not publish separate parking hours. Confirm package availability and shuttle arrangements with the hotel."
+      },
+      "shuttle": "Confirm airport transportation and shuttle hours directly with the hotel before booking.",
+      "offers": [
+        "Fly & Park"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": true
+      },
+      "visitNotes": "The hotel offers Fly & Park packages that let you leave your car while you travel. Confirm package terms when booking.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Wyndham Garden Pittsburgh Airport official hotel page",
+          "url": "https://www.wyndhamhotels.com/wyndham-garden/pittsburgh-pennsylvania/wyndham-garden-pittsburgh-airport"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
