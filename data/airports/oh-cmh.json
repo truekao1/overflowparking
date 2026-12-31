@@ -1,0 +1,576 @@
+{
+  "slug": "oh-cmh",
+  "city": "Columbus",
+  "citySlug": "cmh",
+  "state": "OH",
+  "stateName": "Ohio",
+  "airportCode": "CMH",
+  "airportName": "John Glenn Columbus International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-30",
+  "intro": "This page covers five official John Glenn Columbus International Airport (CMH) parking options — the Green lot, Red lot, long-term garage, short-term garage and valet — with rates copied on December 30, 2026. The airport says garage and valet rates increase on January 1, 2027. Also listed are two off-airport parking lots and six airport-area hotels that offer long-term parking or hotel-and-parking packages, chosen from operator websites and one hotel-package booking service. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://flycolumbus.com/passengers/parking-options/",
+  "officialLots": [
+    {
+      "name": "Green lot",
+      "category": "official",
+      "area": "On airport",
+      "address": "3256 E 17th Ave., Columbus, OH 43219",
+      "access": "Airport parking shuttle between the lots and the terminal; shuttles operate 24/7 and run every 15–18 minutes.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport does not publish separate hours for this parking option."
+      },
+      "driveUpDailyMax": "$9 per 24-hour period",
+      "prebookRate": null,
+      "hourlyOrIncrement": "First hour free.",
+      "rateNotes": "Rates as listed on 2026-12-30 on the official John Glenn Columbus International Airport parking page. Applicable fees may apply.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://flycolumbus.com/passengers/parking-options/",
+      "visitNotes": null,
+      "sources": [
+        {
+          "label": "Official John Glenn Columbus International Airport parking page",
+          "url": "https://flycolumbus.com/passengers/parking-options/"
+        }
+      ],
+      "rateAsOf": "2026-12-30",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Red lot",
+      "category": "official",
+      "area": "On airport",
+      "address": "3795 International Gateway, Columbus, OH 43219",
+      "access": "Airport parking shuttle between the lots and the terminal; shuttles operate 24/7 and run every 15–18 minutes.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport does not publish separate hours for this parking option."
+      },
+      "driveUpDailyMax": "$11 per 24-hour period",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rates as listed on 2026-12-30 on the official John Glenn Columbus International Airport parking page. Applicable fees may apply.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://flycolumbus.com/passengers/parking-options/",
+      "visitNotes": null,
+      "sources": [
+        {
+          "label": "Official John Glenn Columbus International Airport parking page",
+          "url": "https://flycolumbus.com/passengers/parking-options/"
+        },
+        {
+          "label": "Official CMH parking amenities page",
+          "url": "https://flycolumbus.com/passengers/parking-amenities/"
+        }
+      ],
+      "rateAsOf": "2026-12-30",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Long-term garage",
+      "category": "official",
+      "area": "On airport",
+      "address": "4600 International Gateway, Columbus, OH 43219",
+      "access": "The covered garage is connected to the airport terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport does not publish separate hours for this parking option."
+      },
+      "driveUpDailyMax": "$24 per 24-hour period",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$7 first hour.",
+      "rateNotes": "Rates as listed on 2026-12-30 on the official John Glenn Columbus International Airport parking page. Applicable fees may apply. Beginning January 1, 2027: $10 first hour and $30 per 24-hour period.",
+      "heightRestriction": "Helix 9 feet; garage level 8 feet.",
+      "reservationRequired": false,
+      "bookingUrl": "https://flycolumbus.com/passengers/parking-options/",
+      "visitNotes": null,
+      "sources": [
+        {
+          "label": "Official John Glenn Columbus International Airport parking page",
+          "url": "https://flycolumbus.com/passengers/parking-options/"
+        },
+        {
+          "label": "Official CMH parking amenities page",
+          "url": "https://flycolumbus.com/passengers/parking-amenities/"
+        }
+      ],
+      "rateAsOf": "2026-12-30",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Short-term garage",
+      "category": "official",
+      "area": "On airport",
+      "address": "4600 International Gateway, Columbus, OH 43219",
+      "access": "The covered garage is connected to the airport terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport does not publish separate hours for this parking option."
+      },
+      "driveUpDailyMax": "$30 per 24-hour period",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$7 first hour.",
+      "rateNotes": "Rates as listed on 2026-12-30 on the official John Glenn Columbus International Airport parking page. Applicable fees may apply. Beginning January 1, 2027: $10 first hour and $36 per 24-hour period.",
+      "heightRestriction": "Helix 9 feet; garage level 8 feet; short-term parking clearance 7 feet.",
+      "reservationRequired": false,
+      "bookingUrl": "https://flycolumbus.com/passengers/parking-options/",
+      "visitNotes": null,
+      "sources": [
+        {
+          "label": "Official John Glenn Columbus International Airport parking page",
+          "url": "https://flycolumbus.com/passengers/parking-options/"
+        }
+      ],
+      "rateAsOf": "2026-12-30",
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Valet parking",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Curbside at the ticketing area.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The airport does not publish separate hours for this parking option."
+      },
+      "driveUpDailyMax": "$30 per 24-hour period",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$18 first hour.",
+      "rateNotes": "Rates as listed on 2026-12-30 on the official John Glenn Columbus International Airport parking page. Applicable fees may apply. Beginning January 1, 2027: $18 first hour and $38 per 24-hour period.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://flycolumbus.com/passengers/parking-options/",
+      "visitNotes": null,
+      "sources": [
+        {
+          "label": "Official John Glenn Columbus International Airport parking page",
+          "url": "https://flycolumbus.com/passengers/parking-options/"
+        }
+      ],
+      "rateAsOf": "2026-12-30",
+      "lastChecked": "2026-12-30"
+    }
+  ],
+  "listings": [
+    {
+      "name": "The Parking Spot Columbus",
+      "category": "offsite",
+      "area": "Columbus",
+      "address": "1399 Stelzer Road, Columbus, OH 43219",
+      "phone": "614-237-6413",
+      "website": "https://www.theparkingspot.com/locations/columbus",
+      "bookingUrl": "https://www.theparkingspot.com/locations/columbus",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The official website lists hours as 24/7."
+      },
+      "shuttle": "Complimentary door-to-door shuttle to and from the airport. Pickup at your vehicle with luggage assistance; on return, go to Ground Transportation and track the shuttle in the app.",
+      "offers": [
+        "Uncovered parking",
+        "Covered parking",
+        "Free airport shuttle",
+        "Luggage assistance"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Covered parking has 9-foot clearance. Take I-670 East to exit 9.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "The Parking Spot Columbus official website",
+          "url": "https://www.theparkingspot.com/locations/columbus"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Park With The Shark",
+      "category": "offsite",
+      "area": "Columbus",
+      "address": "1423 Stelzer Rd, Columbus, OH 43219",
+      "phone": "(614) 299-2244",
+      "website": "https://parkwiththeshark.com/",
+      "bookingUrl": "https://parkwiththeshark.com/schedule/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The official FAQ says the lot is open 24 hours a day, 7 days a week."
+      },
+      "shuttle": "Customers arrange their own transportation to and from the airport, such as Uber, Lyft or taxi.",
+      "offers": [
+        "Uncovered parking",
+        "Covered parking",
+        "Self-parking"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": false,
+        "covered": true,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Reserve on the website, park in an available space and check in. Call ahead for oversized vehicles.",
+      "feeNotes": "Uncovered $2.00/day; covered $5.00/day (as listed on 2026-12-30). Transportation to the airport is separate.",
+      "sources": [
+        {
+          "label": "Park With The Shark official website",
+          "url": "https://parkwiththeshark.com/"
+        },
+        {
+          "label": "Park With The Shark FAQ",
+          "url": "https://parkwiththeshark.com/faq/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Holiday Inn Express & Suites Columbus Airport",
+      "category": "hotel",
+      "area": "Gahanna",
+      "address": "460 Waterbury Court, Gahanna, OH 43230",
+      "phone": "614-428-8678",
+      "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/gahanna/cmhgh/hoteldetail",
+      "bookingUrl": "https://www.ihg.com/holidayinnexpress/hotels/us/en/gahanna/cmhgh/hoteldetail",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily hours are not published on the pages checked."
+      },
+      "shuttle": "Complimentary 24-hour airport shuttle between the hotel and CMH. Call 614-428-8678 to request pickup after landing.",
+      "offers": [
+        "Long-term parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "The hotel offers long-term parking arrangements through a daily parking package. Confirm arrangements with the hotel before leaving your car.",
+      "feeNotes": "Long-term daily parking package $9/day (as listed on 2026-12-30).",
+      "sources": [
+        {
+          "label": "Holiday Inn Express & Suites Columbus Airport official website",
+          "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/gahanna/cmhgh/hoteldetail"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Fairfield Inn & Suites Columbus Airport",
+      "category": "hotel",
+      "area": "Columbus",
+      "address": "4300 International Gateway, Columbus, OH 43219",
+      "phone": "614-237-2100",
+      "website": "https://www.marriott.com/en-us/hotels/cmhaf-fairfield-inn-and-suites-columbus-airport/overview/",
+      "bookingUrl": "https://airportparkingreservations.com/psf/hotel-fairfield-columbus-airport-cmh",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily hours are not published on the pages checked."
+      },
+      "shuttle": "Free on-demand airport shuttle, 24/7.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official CMH airport hotels page",
+          "url": "https://flycolumbus.com/passengers/airport-hotels/"
+        },
+        {
+          "label": "Airport Parking Reservations hotel listing",
+          "url": "https://airportparkingreservations.com/cmh/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/hotel-fairfield-columbus-airport-cmh"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Residence Inn by Marriott Columbus Airport",
+      "category": "hotel",
+      "area": "Columbus",
+      "address": "4294 International Gateway, Columbus, OH 43219",
+      "phone": "614-236-1000",
+      "website": "https://www.marriott.com/en-us/hotels/cmhra-residence-inn-columbus-airport/overview/",
+      "bookingUrl": "https://airportparkingreservations.com/psf/hotel-residence-inn-by-marriott-columbus-airport-cmh",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily hours are not published on the pages checked."
+      },
+      "shuttle": "Free on-demand shuttle, 24/7; schedule at the front desk.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Official CMH airport hotels page",
+          "url": "https://flycolumbus.com/passengers/airport-hotels/"
+        },
+        {
+          "label": "Airport Parking Reservations hotel listing",
+          "url": "https://airportparkingreservations.com/cmh/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/hotel-residence-inn-by-marriott-columbus-airport-cmh"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Courtyard by Marriott Columbus Airport",
+      "category": "hotel",
+      "area": "Columbus",
+      "address": "2901 Airport Drive, Columbus, OH 43219",
+      "phone": null,
+      "website": "https://airportparkingreservations.com/psf/hotel-courtyard-by-marriott-columbus-airport-cmh",
+      "bookingUrl": "https://airportparkingreservations.com/psf/hotel-courtyard-by-marriott-columbus-airport-cmh",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily hours are not published on the pages checked."
+      },
+      "shuttle": "Free shuttle, 24/7, approximately every 20 minutes.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Airport Parking Reservations hotel listing",
+          "url": "https://airportparkingreservations.com/cmh/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/hotel-courtyard-by-marriott-columbus-airport-cmh"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Homewood Suites by Hilton Columbus Airport",
+      "category": "hotel",
+      "area": "Columbus",
+      "address": "2880 Airport Dr, Columbus, OH 43219",
+      "phone": null,
+      "website": "https://airportparkingreservations.com/psf/hotel-homewood-suites-by-hilton-columbus-airport-cmh",
+      "bookingUrl": "https://airportparkingreservations.com/psf/hotel-homewood-suites-by-hilton-columbus-airport-cmh",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily hours are not published on the pages checked."
+      },
+      "shuttle": "Complimentary airport transportation, 24/7, provided as a ride-share arranged by the front desk. Schedule departure transportation one day before departure; on return, call after collecting bags.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Outdoor self-parking",
+        "Complimentary airport transportation"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Airport Parking Reservations hotel listing",
+          "url": "https://airportparkingreservations.com/cmh/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/hotel-homewood-suites-by-hilton-columbus-airport-cmh"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Days Inn by Wyndham Columbus Airport",
+      "category": "hotel",
+      "area": "Columbus",
+      "address": "750 Stelzer Road, Columbus, OH 43219",
+      "phone": "614-238-9010",
+      "website": "https://www.wyndhamhotels.com/days-inn/columbus-ohio/days-inn-columbus-airport",
+      "bookingUrl": "https://airportparkingreservations.com/psf/hotel-days-inn-columbus-airport-cmh",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily hours are not published on the pages checked."
+      },
+      "shuttle": "Free airport shuttle. Airport Parking Reservations lists shuttle hours as 4:00 AM to midnight, with drop-offs at the airport every 60 minutes.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Days Inn by Wyndham official hotel page",
+          "url": "https://www.wyndhamhotels.com/days-inn/columbus-ohio/days-inn-columbus-airport"
+        },
+        {
+          "label": "Airport Parking Reservations hotel listing",
+          "url": "https://airportparkingreservations.com/cmh/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/hotel-days-inn-columbus-airport-cmh"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ]
+}
