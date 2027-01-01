@@ -1,0 +1,457 @@
+{
+  "slug": "fl-rsw",
+  "city": "Fort Myers",
+  "citySlug": "rsw",
+  "state": "FL",
+  "stateName": "Florida",
+  "airportCode": "RSW",
+  "airportName": "Southwest Florida International Airport",
+  "focus": "",
+  "lastUpdated": "2026-12-31",
+  "intro": "This page covers the two official Southwest Florida International Airport (RSW) parking options — the short-term garage and the long-term lot — with rates copied on December 31, 2026. Also listed are one off-airport parking lot, four hotels in Fort Myers and Estero with hotel-and-parking packages, and three hotels where airport parking is offered through a booking service. The off-airport sample comes from the lot operator’s website and third-party booking services. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://www.flylcpa.com/parking/",
+  "officialLots": [
+    {
+      "name": "Short-term Parking Garage",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Short walk to the terminal; the garage is directly across from the terminal building.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Both parking lots are open 24 hours a day, 7 days a week. No reservations are required."
+      },
+      "driveUpDailyMax": "$28 daily maximum",
+      "prebookRate": null,
+      "hourlyOrIncrement": "First 20 minutes free; $4 per hour.",
+      "rateNotes": "Rates as listed on 2026-12-31 on the official Southwest Florida International Airport parking page. Rates include all taxes and fees; prices are subject to change.",
+      "heightRestriction": "8’4″ on the 2nd level of the parking garage.",
+      "reservationRequired": false,
+      "bookingUrl": "https://www.flylcpa.com/parking/",
+      "visitNotes": "The second level is covered and the third level is open air. Electric vehicle charging stations are on the 3rd level. No oversized vehicles. After 60 days, vehicles may be towed at the owner’s expense unless arrangements are made. Contact 239-768-1818 for assistance.",
+      "sources": [
+        {
+          "label": "Official Southwest Florida International Airport parking page",
+          "url": "https://www.flylcpa.com/parking/"
+        }
+      ],
+      "rateAsOf": "2026-12-31",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Long-term Parking Lot",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Complimentary door-to-door airport shuttle between your car and the terminal curb, with luggage assistance.",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Both parking lots are open 24 hours a day, 7 days a week. No reservations are required."
+      },
+      "driveUpDailyMax": "$14 daily maximum",
+      "prebookRate": null,
+      "hourlyOrIncrement": "$2 per hour.",
+      "rateNotes": "Rates as listed on 2026-12-31 on the official Southwest Florida International Airport parking page. Rates include all taxes and fees; prices are subject to change.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://www.flylcpa.com/parking/",
+      "visitNotes": "Surface lot behind the garage. Electric vehicle charging stations are in the first row. Accessible shuttle buses are available; notify the parking attendant when entering. No oversized vehicles. After 60 days, vehicles may be towed at the owner’s expense unless arrangements are made. Contact 239-768-1818 for assistance.",
+      "sources": [
+        {
+          "label": "Official Southwest Florida International Airport parking page",
+          "url": "https://www.flylcpa.com/parking/"
+        }
+      ],
+      "rateAsOf": "2026-12-31",
+      "lastChecked": "2026-12-31"
+    }
+  ],
+  "listings": [
+    {
+      "name": "Ft Myers Airport Parking",
+      "category": "offsite",
+      "area": "Fort Myers",
+      "address": "10431 Radar Court, Ft. Myers, FL 33913",
+      "phone": "(239) 935-7722",
+      "website": "https://ftmyersairportparkingrsw.com/",
+      "bookingUrl": "https://reservations.ftmyersairportparkingrsw.com",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "The official website says the facility is open 24 hours a day."
+      },
+      "shuttle": "Shuttle service to and from RSW airport. The website does not state shuttle frequency or whether the shuttle has a separate charge.",
+      "offers": [
+        "Covered parking",
+        "Valet parking",
+        "Airport shuttle",
+        "Online reservations"
+      ],
+      "offersNotes": null,
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": true,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Check current rates and promotions on the operator’s website before booking.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Ft Myers Airport Parking official website",
+          "url": "https://ftmyersairportparkingrsw.com/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Home2 Suites by Hilton Fort Myers Airport",
+      "category": "hotel",
+      "area": "Fort Myers",
+      "address": "10400 Airkraft Court, Fort Myers, FL 33913",
+      "phone": null,
+      "website": "https://airportparkingreservations.com/psf/hotel-home2-suites-by-hilton-fort-myers-airport-rsw",
+      "bookingUrl": "https://airportparkingreservations.com/psf/hotel-home2-suites-by-hilton-fort-myers-airport-rsw",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked."
+      },
+      "shuttle": "Free on-demand airport shuttle, 7:00 AM–11:00 PM, according to Airport Parking Reservations.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Airport shuttle"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Parking lot surrounds the hotel. Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Airport Parking Reservations RSW hotel packages",
+          "url": "https://airportparkingreservations.com/rsw/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/hotel-home2-suites-by-hilton-fort-myers-airport-rsw"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Spark by Hilton Fort Myers",
+      "category": "hotel",
+      "area": "Fort Myers",
+      "address": "8955 Daniels Parkway, Fort Myers, FL 33912",
+      "phone": null,
+      "website": "https://www.hilton.com/en/hotels/fmydppe-spark-fort-myers/",
+      "bookingUrl": "https://airportparkingreservations.com/psf/hotel-spark-by-hilton-fort-myers-rsw",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked."
+      },
+      "shuttle": "Airport Parking Reservations describes a complimentary airport shuttle. Shuttle hours are not published; confirm the shuttle when booking.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Airport shuttle"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Airport Parking Reservations RSW hotel packages",
+          "url": "https://airportparkingreservations.com/rsw/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/hotel-spark-by-hilton-fort-myers-rsw"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Hampton Inn & Suites Fort Myers-Estero/FGCU",
+      "category": "hotel",
+      "area": "Estero",
+      "address": "10611 Chevrolet Way, Estero, FL 33928",
+      "phone": null,
+      "website": "https://www.hilton.com/en/hotels/fmyethx-hampton-suites-fort-myers-estero-fgcu/",
+      "bookingUrl": "https://airportparkingreservations.com/psf/nrv-hotel-hampton-inn-suites-fort-myers-esterofgcu-rsw",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked."
+      },
+      "shuttle": "Free airport shuttle according to Airport Parking Reservations. Shuttle hours are not published.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Airport shuttle"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Airport Parking Reservations RSW hotel packages",
+          "url": "https://airportparkingreservations.com/rsw/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/nrv-hotel-hampton-inn-suites-fort-myers-esterofgcu-rsw"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Stay Well Inn & Suites Fort Myers Airport",
+      "category": "hotel",
+      "area": "Fort Myers",
+      "address": "9521 Market Place Road, Fort Myers, FL 33912",
+      "phone": null,
+      "website": "https://www.choicehotels.com/en-xl/florida/fort-myers/choice-hotels/fll60",
+      "bookingUrl": "https://airportparkingreservations.com/psf/nrv-hotel-stay-well-inn-suites-rsw",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked."
+      },
+      "shuttle": "Airport Parking Reservations does not list shuttle details for this hotel; confirm transportation before booking.",
+      "offers": [
+        "Hotel stay with airport parking",
+        "Outdoor self-parking"
+      ],
+      "offersNotes": "Airport Parking Reservations lists this hotel as a package deal combining a hotel stay with airport parking.",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Outdoor uncovered self-parking. Collect a long-term parking pass from the hotel front desk. Confirm the number of included parking days and the package terms before booking. Package details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Airport Parking Reservations RSW hotel packages",
+          "url": "https://airportparkingreservations.com/rsw/airport-hotels-with-parking"
+        },
+        {
+          "label": "Airport Parking Reservations hotel details",
+          "url": "https://airportparkingreservations.com/psf/nrv-hotel-stay-well-inn-suites-rsw"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "SpringHill Suites by Marriott Fort Myers Airport",
+      "category": "hotel",
+      "area": "Fort Myers",
+      "address": "9501 Marketplace Rd, Fort Myers, FL 33912",
+      "phone": null,
+      "website": "https://www.marriott.com/en-us/hotels/rswsh-springhill-suites-fort-myers-airport/overview/",
+      "bookingUrl": "https://www.way.com/parking/airport/rsw/lot/15140725/springhill-suites-by-marriott-rsw-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not published on the page checked.",
+      "offers": [
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for RSW airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com RSW airport parking list",
+          "url": "https://www.way.com/rsw"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/rsw/lot/15140725/springhill-suites-by-marriott-rsw-airport-parking/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Courtyard by Marriott Fort Myers at I-75 and Gulf Coast Town Center",
+      "category": "hotel",
+      "area": "Fort Myers",
+      "address": "10050 Gulf Center Drive, Fort Myers, FL 33913",
+      "phone": null,
+      "website": "https://www.marriott.com/en-us/hotels/rswap-courtyard-fort-myers-at-i-75-and-gulf-coast-town-center/overview/",
+      "bookingUrl": "https://www.way.com/parking/airport/rsw/lot/6654532/courtyard-by-marriott-fort-myers-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not published on the page checked.",
+      "offers": [
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for RSW airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com RSW airport parking list",
+          "url": "https://www.way.com/rsw"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/rsw/lot/6654532/courtyard-by-marriott-fort-myers-airport-parking/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Crowne Plaza Ft. Myers Gulf Coast",
+      "category": "hotel",
+      "area": "Fort Myers",
+      "address": "9931 Interstate Commerce Dr, Fort Myers, FL 33913",
+      "phone": null,
+      "website": "https://www.ihg.com/crowneplaza/hotels/us/en/fort-myers/fmyar/hoteldetail/amenities",
+      "bookingUrl": "https://www.way.com/parking/airport/rsw/lot/15506364/crowne-plaza-ft-myers-gulf-coast-rsw-airport-parking/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Way.com lists this parking option as outdoor self park, 24/7."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not published on the page checked.",
+      "offers": [
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for RSW airport parking.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": true,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from the third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com RSW airport parking list",
+          "url": "https://www.way.com/rsw"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/rsw/lot/15506364/crowne-plaza-ft-myers-gulf-coast-rsw-airport-parking/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ]
+}
