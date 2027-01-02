@@ -1,0 +1,579 @@
+{
+  "slug": "tx-sat",
+  "city": "San Antonio",
+  "citySlug": "sat",
+  "state": "TX",
+  "stateName": "Texas",
+  "airportCode": "SAT",
+  "airportName": "San Antonio International Airport",
+  "focus": "",
+  "lastUpdated": "2027-01-01",
+  "intro": "This page covers five official San Antonio International Airport (SAT) parking options — Economy Green, the Long-Term Garage, Short-Term Parking, Preferred Reserve and Fly Away Valet — with rates copied on January 1, 2027. Also listed are 8 San Antonio hotels where airport parking is offered through the third-party booking service Way.com. Some of these parking options do not include an airport shuttle. This is a sample, not every option near the airport. Rates are dated snapshots, not live quotes.",
+  "officialBookingUrl": "https://booking.flysatparking.com/book/SAT/Parking",
+  "officialLots": [
+    {
+      "name": "Economy Green",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Free shuttle service to and from the terminal curbside; listed as 10 minutes to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily operating hours are not published on the official pages checked."
+      },
+      "driveUpDailyMax": "$10 per day drive-up rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rates as listed on 2027-01-01 on the official San Antonio International Airport parking site; current rates took effect November 1, 2026. Additional fees apply, as listed on 2027-01-01: $0 for 0–15 minutes, $0.99 for 16 minutes–3 hours, and $2.99 for more than 3 hours.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://booking.flysatparking.com/book/SAT/Parking",
+      "visitNotes": "The airport parking site describes this as its lowest-priced parking and recommends pre-booking for the lowest available rates.",
+      "sources": [
+        {
+          "label": "Official San Antonio International Airport parking site",
+          "url": "https://www.flysatparking.com/"
+        },
+        {
+          "label": "Official parking option details",
+          "url": "https://www.flysatparking.com/economy-green-lot"
+        }
+      ],
+      "rateAsOf": "2027-01-01",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Long-Term Garage",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Listed as 5 minutes to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily operating hours are not published on the official pages checked."
+      },
+      "driveUpDailyMax": "$20 per day drive-up rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rates as listed on 2027-01-01 on the official San Antonio International Airport parking site; current rates took effect November 1, 2026. Additional fees apply, as listed on 2027-01-01: $0 for 0–15 minutes, $0.99 for 16 minutes–3 hours, and $2.99 for more than 3 hours.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://booking.flysatparking.com/book/SAT/Parking",
+      "visitNotes": "Covered and uncovered parking options, suitable for all lengths of stay.",
+      "sources": [
+        {
+          "label": "Official San Antonio International Airport parking site",
+          "url": "https://www.flysatparking.com/"
+        },
+        {
+          "label": "Official parking option details",
+          "url": "https://www.flysatparking.com/long-term-parking-at-san-antonio-international-airport"
+        }
+      ],
+      "rateAsOf": "2027-01-01",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Short-Term Parking",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Next to the terminal; listed as 3 minutes to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily operating hours are not published on the official pages checked."
+      },
+      "driveUpDailyMax": "$30 per day drive-up rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rates as listed on 2027-01-01 on the official San Antonio International Airport parking site; current rates took effect November 1, 2026. Additional fees apply, as listed on 2027-01-01: $0 for 0–15 minutes, $0.99 for 16 minutes–3 hours, and $2.99 for more than 3 hours.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://booking.flysatparking.com/book/SAT/Parking",
+      "visitNotes": "Designed for brief trips and short-duration parking.",
+      "sources": [
+        {
+          "label": "Official San Antonio International Airport parking site",
+          "url": "https://www.flysatparking.com/"
+        },
+        {
+          "label": "Official parking option details",
+          "url": "https://www.flysatparking.com/short-term-parking-at-san-antonio-international-airport"
+        }
+      ],
+      "rateAsOf": "2027-01-01",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Preferred Reserve",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Short-Term Garage, Level 1, Rows 6A, 6B, 7A and 7B; listed as 3 minutes to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily operating hours are not published on the official pages checked."
+      },
+      "driveUpDailyMax": "$30 per day drive-up rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rates as listed on 2027-01-01 on the official San Antonio International Airport parking site; current rates took effect November 1, 2026. Additional fees apply, as listed on 2027-01-01: $0 for 0–15 minutes, $0.99 for 16 minutes–3 hours, and $2.99 for more than 3 hours.",
+      "heightRestriction": null,
+      "reservationRequired": true,
+      "bookingUrl": "https://booking.flysatparking.com/book/SAT/Parking",
+      "visitNotes": "Exclusively for reservations; provides a guaranteed space.",
+      "sources": [
+        {
+          "label": "Official San Antonio International Airport parking site",
+          "url": "https://www.flysatparking.com/"
+        },
+        {
+          "label": "Official parking option details",
+          "url": "https://www.flysatparking.com/short-term-parking-at-san-antonio-international-airport"
+        }
+      ],
+      "rateAsOf": "2027-01-01",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Fly Away Valet",
+      "category": "official",
+      "area": "On airport",
+      "address": null,
+      "access": "Short-Term Garage, Level 0; listed as 1 minute to the terminal.",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily operating hours are not published on the official pages checked."
+      },
+      "driveUpDailyMax": "$37 per day drive-up rate",
+      "prebookRate": null,
+      "hourlyOrIncrement": null,
+      "rateNotes": "Rates as listed on 2027-01-01 on the official San Antonio International Airport parking site; current rates took effect November 1, 2026. Additional fees apply, as listed on 2027-01-01: $3.99 for valet.",
+      "heightRestriction": null,
+      "reservationRequired": false,
+      "bookingUrl": "https://booking.flysatparking.com/book/SAT/Parking",
+      "visitNotes": "Secured and covered storage of vehicles. Another section of the same official page advertises a special rate of $33 a day plus a $3.99 service fee; confirm the applicable rate before booking.",
+      "sources": [
+        {
+          "label": "Official San Antonio International Airport parking site",
+          "url": "https://www.flysatparking.com/"
+        },
+        {
+          "label": "Official parking option details",
+          "url": "https://www.flysatparking.com/valet"
+        }
+      ],
+      "rateAsOf": "2027-01-01",
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "listings": [
+    {
+      "name": "DoubleTree by Hilton San Antonio Airport",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "611 Northwest Loop 410, San Antonio, TX 78216",
+      "phone": null,
+      "website": "https://www.hilton.com/en/hotels/satatdt-doubletree-san-antonio-airport/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/5069483/doubletree-san-antonio-airport-hotel-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not specified on the pages checked.",
+      "offers": [
+        "Covered self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 1.50 miles from the airport.",
+      "flags": {
+        "shuttle": true,
+        "covered": true,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/5069483/doubletree-san-antonio-airport-hotel-parking/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Courtyard by Marriott San Antonio Airport",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "8615 Broadway St, San Antonio, TX 78217",
+      "phone": null,
+      "website": "https://www.marriott.com/en-us/hotels/satca-courtyard-san-antonio-airport/overview/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/1581233/courtyard-by-marriott-san-antonio-sat-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not specified on the pages checked.",
+      "offers": [
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 1.30 miles from the airport.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/1581233/courtyard-by-marriott-san-antonio-sat-airport-parking/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Red Roof Inn San Antonio - Airport",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "333 Wolfe Rd, San Antonio, TX 78216",
+      "phone": null,
+      "website": "https://www.way.com/parking/airport/sat/lot/6385590/red-roof-inn-sat-airport-parking/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/6385590/red-roof-inn-sat-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Way.com lists this parking option with no airport shuttle. Arrange transportation to the airport before booking.",
+      "offers": [
+        "Outdoor self-parking"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 0.50 miles from the airport.",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/6385590/red-roof-inn-sat-airport-parking/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "La Quinta Inn & Suites by Wyndham San Antonio Airport",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "850 Halm Blvd, San Antonio, TX 78216",
+      "phone": null,
+      "website": "https://www.way.com/parking/airport/sat/lot/8347720/la-quinta-inn-suites-by-wyndham-sat-airport-parking/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/8347720/la-quinta-inn-suites-by-wyndham-sat-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not specified on the pages checked.",
+      "offers": [
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 1.00 miles from the airport.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/8347720/la-quinta-inn-suites-by-wyndham-sat-airport-parking/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Comfort Suites San Antonio Airport North",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "14202 San Pedro Ave, San Antonio, TX 78232",
+      "phone": null,
+      "website": "https://www.way.com/parking/airport/sat/lot/6434149/comfort-suites-airport-north-sat-airport-parking/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/6434149/comfort-suites-airport-north-sat-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Way.com lists its parking option with no airport shuttle. Airport Parking Reservations separately says its Park Sleep Fly packages include complimentary transportation using Yellow Cab, with vouchers provided by the hotel. Confirm transportation for the booking you choose.",
+      "offers": [
+        "Outdoor self-parking"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 3.90 miles from the airport.",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/6434149/comfort-suites-airport-north-sat-airport-parking/"
+        },
+        {
+          "label": "Airport Parking Reservations Comfort Suites packages",
+          "url": "https://airportparkingreservations.com/psf/hotel-comfort-suites-north-sat"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Americas Best Value Inn — San Antonio Airport Parking",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "9903 Interstate 35 North, San Antonio, TX 78233",
+      "phone": null,
+      "website": "https://www.way.com/parking/airport/sat/lot/6434697/americas-best-value-inn-sat-airport-parking/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/6434697/americas-best-value-inn-sat-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Way.com lists this parking option with no airport shuttle. Arrange transportation to the airport before booking.",
+      "offers": [
+        "Outdoor self-parking"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 3.50 miles from the airport.",
+      "flags": {
+        "shuttle": false,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/6434697/americas-best-value-inn-sat-airport-parking/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Days Inn by Wyndham San Antonio Airport",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "542 NE Interstate 410 Loop, San Antonio, TX 78216",
+      "phone": null,
+      "website": "https://www.way.com/parking/airport/sat/lot/13939306/days-inn-by-wyndham-sat-airport-parking/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/13939306/days-inn-by-wyndham-sat-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not specified on the pages checked.",
+      "offers": [
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 1.40 miles from the airport.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/13939306/days-inn-by-wyndham-sat-airport-parking/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Spark by Hilton San Antonio Airport",
+      "category": "hotel",
+      "area": "San Antonio",
+      "address": "8640 Crownhill Blvd, San Antonio, TX 78209",
+      "phone": null,
+      "website": "https://www.way.com/parking/airport/sat/lot/14000545/spark-by-hilton-sat-airport-parking/",
+      "bookingUrl": "https://www.way.com/parking/airport/sat/lot/14000545/spark-by-hilton-sat-airport-parking/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily parking hours are not published on the pages checked. Confirm access with the booking service."
+      },
+      "shuttle": "Free airport shuttle according to Way.com. Shuttle hours and frequency are not specified on the pages checked.",
+      "offers": [
+        "Outdoor self-parking",
+        "Free airport shuttle"
+      ],
+      "offersNotes": "Way.com lists this hotel location for SAT airport parking, 1.30 miles from the airport.",
+      "flags": {
+        "shuttle": true,
+        "covered": false,
+        "valet": false,
+        "open24Hours": false,
+        "evCharging": false,
+        "authorizedOffAirport": false,
+        "hotelParkAndFly": false
+      },
+      "visitNotes": "Confirm parking and shuttle arrangements before booking. Parking details come from a third-party booking service.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Way.com SAT airport parking list",
+          "url": "https://www.way.com/parking/airport/sat/"
+        },
+        {
+          "label": "Way.com parking details",
+          "url": "https://www.way.com/parking/airport/sat/lot/14000545/spark-by-hilton-sat-airport-parking/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ]
+}
